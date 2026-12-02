@@ -186,7 +186,8 @@ kbd {
   font: 600 12px/16px var(--mono);
   white-space: nowrap;
 }
-.btn-main kbd { border-color: transparent; background: rgba(255, 255, 255, 0.22); color: var(--on-accent); }
+/* más oscura que el botón, no más clara: sobre el fondo aclarado el texto blanco no llegaba a 4,5:1 */
+.btn-main kbd { border-color: transparent; background: rgba(0, 0, 0, 0.2); color: var(--on-accent); }
 
 /* punto con el color de un proceso */
 .punto { flex-shrink: 0; display: inline-block; width: 8px; height: 8px; border-radius: 50%; }

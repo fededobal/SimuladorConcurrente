@@ -46,6 +46,7 @@
 .countPop { animation: count-pop 0.28s var(--ease-step); }
 @keyframes count-pop { from { transform: scale(1.35); background: var(--accent-line); } }
 .tab { transition: color 0.15s linear, border-color 0.15s linear; }
+.tabList { display: flex; align-items: stretch; gap: 2px; min-width: 0; }
 .tabsEnd { margin-left: auto; display: flex; align-items: center; }
 
 /* solo se desplaza hacia abajo: lo que no entra de ancho se acomoda adentro de su tarjeta */

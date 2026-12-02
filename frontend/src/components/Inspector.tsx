@@ -9,6 +9,7 @@ import type { BlockedProcess } from '../deadlock';
 import { eventsAbout } from '../monitorDiagram';
 import { groupMonitors } from '../monitorGroups';
 import { slideMs, travelMs } from '../motion';
+import { tabAfterKey } from '../tabKeys';
 import { useChangeCount } from '../useChangeCount';
 import type { LogEntry, MonitorView, ProcessView, ProcRef, Snapshot } from '../types';
 import s from './Inspector.module.css';
@@ -38,6 +39,7 @@ const TAB_LABEL: Record<TabId, string> = {
   processes: 'Procesos',
   output: 'Salida',
 };
+const TAB_IDS = Object.keys(TAB_LABEL) as TabId[];
 
 /**
  * Panel de la derecha. Monitores, Procesos y Salida son pestanas del mismo panel: la salida
@@ -82,6 +84,15 @@ export function Inspector({
       deadlocked={blocked.length > 0} />
   );
 
+  // Flechas, Inicio y Fin cambian de pestaña y llevan el foco a la elegida.
+  const onTabKey = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    const next = tabAfterKey(TAB_IDS, tab, e.key);
+    if (next === null) return;
+    e.preventDefault();
+    setTab(next);
+    e.currentTarget.querySelector<HTMLElement>(`#tab-${next}`)?.focus();
+  };
+
   const counts: Record<TabId, number> = {
     monitors: snapshot?.monitors.length ?? 0,
     processes: processes?.length ?? 0,
@@ -89,17 +100,20 @@ export function Inspector({
   };
 
   return (
-    <aside className={s.inspector} aria-label="Inspector"
+    <section className={s.inspector} aria-label="Inspector"
       style={{ ['--desliz' as string]: `${slideMs(pasoMs)}ms`, ['--viaje' as string]: `${travelMs(pasoMs)}ms` }}>
-      <div className={s.tabs} role="tablist" aria-label="Qué mirar">
-        {(Object.keys(TAB_LABEL) as TabId[]).map((id) => (
-          <button key={id} type="button" role="tab" id={`tab-${id}`} aria-selected={tab === id}
-            aria-controls="inspector-panel"
-            className={`${s.tab}${tab === id ? ` ${s.tabActive}` : ''}`} onClick={() => setTab(id)}>
-            {TAB_LABEL[id]}
-            {snapshot && <Count value={counts[id]} />}
-          </button>
-        ))}
+      <div className={s.tabs}>
+        {/* solo las pestañas van en la lista: el botón de ampliar queda al lado, fuera de ella */}
+        <div className={s.tabList} role="tablist" aria-label="Qué mirar" onKeyDown={onTabKey}>
+          {TAB_IDS.map((id) => (
+            <button key={id} type="button" role="tab" id={`tab-${id}`} aria-selected={tab === id}
+              aria-controls="inspector-panel" tabIndex={tab === id ? 0 : -1}
+              className={`${s.tab}${tab === id ? ` ${s.tabActive}` : ''}`} onClick={() => setTab(id)}>
+              {TAB_LABEL[id]}
+              {snapshot && <Count value={counts[id]} />}
+            </button>
+          ))}
+        </div>
         <div className={s.tabsEnd}>
           <button type="button" className="btn btn-icono btn-plano btn-chico" onClick={onToggleExpand}
             aria-pressed={expanded}
@@ -151,7 +165,7 @@ export function Inspector({
 
         {tab === 'output' && <OutputPanel lines={snapshot?.output ?? []} />}
       </div>
-    </aside>
+    </section>
   );
 }
 

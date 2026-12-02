@@ -47,7 +47,7 @@ export const MonitorCard = memo(function MonitorCard({
   return (
     <section className={s.card} aria-label={`Monitor ${monitor.name}`}>
       <header className={s.head}>
-        <span className={s.name}>{monitor.name}</span>
+        <h2 className={s.name}>{monitor.name}</h2>
         {/* una sola pastilla para libre y ocupado: asi el cambio de color es una transicion */}
         <span className={`${s.pill}${monitor.lockOwner ? ` ${s.pillBusy}` : ''}`}>
           {monitor.lockOwner ? (

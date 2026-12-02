@@ -59,10 +59,11 @@ export function TopBar(p: Props) {
   const otherTheme = p.darkTheme ? 'claro' : 'oscuro';
   return (
     <header className={s.bar}>
-      <div className={s.brand}>
+      {/* el nombre va también como etiqueta: en pantallas angostas el texto se oculta y queda la marca */}
+      <h1 className={s.brand} aria-label="Simulador de Monitores">
         <Logo />
         <span className={s.brandName}>Simulador de Monitores</span>
-      </div>
+      </h1>
 
       {p.programMenu}
 

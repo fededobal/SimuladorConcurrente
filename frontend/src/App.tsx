@@ -279,7 +279,7 @@ export function App() {
         onToggleTheme={theme.toggle}
       />
 
-      <div className={`${s.body}${timelineExpanded ? ` ${s.bodyExpanded}` : ''}${inspectorExpanded ? ` ${s.bodyInspector}` : ''}`}>
+      <main className={`${s.body}${timelineExpanded ? ` ${s.bodyExpanded}` : ''}${inspectorExpanded ? ` ${s.bodyInspector}` : ''}`}>
         <div className={s.main}>
           <EditorPane
             programName={program.name}
@@ -325,7 +325,7 @@ export function App() {
             pasoMs={sim.speed}
             expanded={timelineExpanded} onToggleExpand={() => setTimelineExpanded((e) => !e)} />
         </Dock>
-      </div>
+      </main>
 
       <StatusBar
         cursor={cursor}

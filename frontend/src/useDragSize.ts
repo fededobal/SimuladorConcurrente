@@ -18,6 +18,27 @@ function clamp(axis: DragAxis, size: number): number {
   return Math.round(Math.min(Math.max(size, MIN_SIZE[axis]), total - ROOM[axis]));
 }
 
+/** Valor de un asa para los lectores de pantalla: tamaño actual del panel y sus límites, en px. */
+export interface SeparatorValues {
+  readonly min: number;
+  readonly max: number;
+  readonly now: number;
+}
+
+/**
+ * Valores `aria-value*` del asa de un panel. Un separador que recibe el foco tiene que decir
+ * cuánto vale; el valor es el tamaño del panel, siempre dentro de sus límites aunque el
+ * tamaño automático (una línea de tiempo vacía, una ventana muy chica) quede fuera de ellos.
+ *
+ * @param size tamaño del panel sobre el eje, en px
+ * @param viewport alto o ancho de la ventana, en px
+ */
+export function separatorValues(axis: DragAxis, size: number, viewport: number): SeparatorValues {
+  const min = MIN_SIZE[axis];
+  const max = Math.max(min, Math.round(viewport) - ROOM[axis]);
+  return { min, max, now: Math.min(Math.max(Math.round(size), min), max) };
+}
+
 /** Lo que devuelve el hook: lo consume `Dock`, que dibuja el panel y su asa. */
 export interface DragSize {
   readonly axis: DragAxis;
