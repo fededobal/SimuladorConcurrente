@@ -106,8 +106,12 @@ código Java:
 ```bash
 cd nucleo && mvn test            # tests del núcleo
 cd ../frontend && npm run engine # regenera src/engine/simulador.js
-npm run check                    # lint, tests, tipos, build y prueba del motor compilado
+npm run check                    # lint, tests, tipos, build, prueba del motor compilado y casos
 ```
+
+Los ejercicios de la práctica, de parciales y de las clases se prueban como casos: cada
+`.mon` de `casos/` declara qué tiene que pasar y `node scripts/casos.mjs` lo corre con muchas
+semillas y con las dos políticas de turnos. El formato está en `casos/LEEME.md`.
 
 Las capturas de la guía (`docs/public/capturas`) se regeneran con
 `node scripts/capturas.mjs`, con el simulador levantado.

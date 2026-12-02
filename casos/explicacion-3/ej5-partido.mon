@@ -1,0 +1,44 @@
+// Explicación 3, ejercicio 5: partido de fútbol
+// origen: Explicación 3 de monitores, ejercicio 5 (versión final), con N jugadores en lugar de 22
+// espera: fin
+// final: Cancha.cant == N
+// siempre: Cancha.cant <= N
+// siempre: dormidos(Cancha.espera) <= N
+// salida: "empieza el partido" antes de "termina el partido"
+// salida: "termina el partido" antes de "se retira"
+// constantes: N=1..8
+// Cuando llegaron los N jugadores juegan todos juntos y después se retiran. Ningún jugador
+// se puede ir antes de que termine el partido, tampoco el último en llegar.
+#define N 6
+
+monitor Cancha {
+  int cant = 0;
+  cond espera, inicio;
+
+  procedure llegada() {
+    cant++;
+    if (cant == N) signal(inicio);
+    wait(espera);
+  }
+
+  procedure Iniciar() {
+    if (cant < N) wait(inicio);
+  }
+
+  procedure Terminar() {
+    signal_all(espera);
+  }
+}
+
+process Jugador[id: 0..N-1] {
+  Cancha.llegada();
+  write("Jugador ", id, " se retira");
+}
+
+process Partido {
+  Cancha.Iniciar();
+  write("empieza el partido");
+  delay(5);                       // se juega el partido
+  write("termina el partido");
+  Cancha.Terminar();
+}

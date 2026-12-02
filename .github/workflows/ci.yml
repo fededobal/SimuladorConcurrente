@@ -35,6 +35,11 @@ jobs:
       - run: node scripts/motor-hash.mjs --check
       # Prueba el motor COMPILADO que se publica, no el Java.
       - run: node scripts/smoke-motor.mjs
+      # Tests del corredor de casos (node:test, sin dependencias).
+      - run: node --test
+        working-directory: scripts
+      # Casos de la práctica, de parciales y ejemplos del menú: muchas semillas, las dos políticas.
+      - run: node scripts/casos.mjs --sin-enlaces
 
   frontend:
     name: Frontend (lint + tests + tipos + build)

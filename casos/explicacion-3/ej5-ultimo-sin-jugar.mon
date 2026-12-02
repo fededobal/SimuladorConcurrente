@@ -1,0 +1,39 @@
+// Explicación 3, ejercicio 5: el último jugador se va sin jugar
+// origen: Explicación 3 de monitores, ejercicio 5 (versión intermedia, con el error que marca la clase)
+// defecto: el último jugador en llegar despierta al partido pero no se duerme, y se retira antes de que termine
+// espera: fin
+// final: Cancha.cant == N
+// salida: "termina el partido" antes de "se retira"
+#define N 6
+
+monitor Cancha {
+  int cant = 0;
+  cond espera, inicio;
+
+  procedure llegada() {
+    cant++;
+    if (cant < N) wait(espera)
+    else signal(inicio);
+  }
+
+  procedure Iniciar() {
+    if (cant < N) wait(inicio);
+  }
+
+  procedure Terminar() {
+    signal_all(espera);
+  }
+}
+
+process Jugador[id: 0..N-1] {
+  Cancha.llegada();
+  write("Jugador ", id, " se retira");
+}
+
+process Partido {
+  Cancha.Iniciar();
+  write("empieza el partido");
+  delay(5);                       // se juega el partido
+  write("termina el partido");
+  Cancha.Terminar();
+}

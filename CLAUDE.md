@@ -34,7 +34,9 @@ frontend/docs/.vitepress/  guía: guia.ts (capítulos), markdown.ts, tema y comp
 | Tests del núcleo | `nucleo/` | `mvn -q test` (con JDK 21: si `java` es otra versión, fijar `JAVA_HOME`) |
 | Regenerar motor | `frontend/` | `npm run engine` |
 | Probar motor compilado | `frontend/` | `npm run smoke` |
+| Casos de la práctica, parciales y ejemplos | raíz | `node scripts/casos.mjs` (formato: `casos/LEEME.md`) |
 | Tests de la interfaz (Vitest) | `frontend/` | `npm run test` |
+| Tests de los scripts (`node:test`) | `frontend/` | `npm run test:scripts` |
 | Chequeo completo del front | `frontend/` | `npm run check` |
 | Regenerar las capturas de la guía | raíz | `node scripts/capturas.mjs` (con el simulador levantado) |
 | Control de desborde visual | raíz | `node scripts/desborde.mjs` (con el simulador levantado) |
@@ -48,7 +50,7 @@ frontend/docs/.vitepress/  guía: guia.ts (capítulos), markdown.ts, tema y comp
 3. **Todo commit**: `prefijo(alcance): mensaje`, línea en blanco y descripción siempre que
    se pueda, **más una entrada en `CHANGELOG.md` con autor y fecha**. Skill `commit`.
 4. Todo cambio de comportamiento lleva test (JUnit; y caso en `scripts/smoke-motor.mjs`
-   si el alumno lo ve).
+   si el alumno lo ve). Un ejercicio de la práctica o de un parcial va como caso en `casos/`.
 5. Todo cambio del lenguaje actualiza la referencia y la especificación (EBNF).
 6. Errores que ve el alumno: español, con línea, sin nombres de clases Java. Ninguna
    función de `SimulatorJs` lanza excepción.

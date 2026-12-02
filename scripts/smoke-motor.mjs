@@ -10,6 +10,7 @@
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { readdirSync, readFileSync } from 'node:fs';
+import { runCase } from './casos/check.mjs';
 
 const RAIZ = join(fileURLToPath(new URL('.', import.meta.url)), '..');
 const motor = await import(pathToFileURL(join(RAIZ, 'frontend', 'src', 'engine', 'simulador.js')).href);
@@ -335,10 +336,18 @@ const CANONICOS = [
 
 // Bugs verificados el 18/09/2026 (ver docs/informe-revision.md, seccion 3).
 const CONOCIDOS = [
+  // Auditoría del 02/12/2026: un text no tiene tope de largo. Duplicándolo en un ciclo, cada
+  // estado pesa el doble que el anterior y la pestaña termina sin memoria ("Error interno").
+  // Arreglado cuando el motor corta con un error de ejecución al pasar el máximo.
+  ['un text que crece sin tope corta con error de ejecución',
+    'monitor M { text t = "a"; procedure f() { t = t + t; } }\nprocess P { for (1..18) { M.f(); } }',
+    (r) => r.kinds?.has('ERROR') && !r.excepcion],
 ];
 
 let fallas = 0;
-const mostrar = (r) => r.excepcion ?? r.compilacion ?? JSON.stringify({ finished: r.finished, deadlock: r.deadlock, vars: r.vars });
+// un valor largo (un text que creció) se recorta para que la falla se pueda leer
+const recortar = (_clave, valor) => (typeof valor === 'string' && valor.length > 60 ? `${valor.slice(0, 20)}... (${valor.length} caracteres)` : valor);
+const mostrar = (r) => r.excepcion ?? r.compilacion ?? JSON.stringify({ finished: r.finished, deadlock: r.deadlock, vars: r.vars }, recortar);
 console.log('Canonicos');
 for (const [nombre, code, ok] of CANONICOS) {
   const r = correr(code);
@@ -346,20 +355,18 @@ for (const [nombre, code, ok] of CANONICOS) {
   if (!bien) fallas++;
   console.log(`  ${bien ? 'OK   ' : 'FALLA'} ${nombre}${bien ? '' : '  -> ' + mostrar(r)}`);
 }
-// Los ejemplos de la interfaz: la segunda linea declara lo esperado
-// ("// espera: fin M.x=1 ..." o "// espera: deadlock"), igual que en EjemplosTest.
+// Los ejemplos de la interfaz: sus primeras líneas declaran lo esperado ("// espera: fin
+// M.x=1 ..." o "// espera: deadlock"). El contrato lo lee y lo chequea el corredor de casos
+// (scripts/casos/), el mismo de la práctica y los parciales; acá va una ejecución de cada
+// uno, y `node scripts/casos.mjs` los corre con muchas semillas y las dos políticas.
 console.log('Ejemplos');
 const DIR_EJEMPLOS = join(RAIZ, 'ejemplos');
 for (const archivo of readdirSync(DIR_EJEMPLOS).filter((f) => f.endsWith('.mon')).sort()) {
-  const code = readFileSync(join(DIR_EJEMPLOS, archivo), 'utf8');
-  const [tipo, ...vars] = (code.split('\n')[1] ?? '').replace(/^\/\/\s*espera:\s*/, '').trim().split(/\s+/);
-  const r = correr(code);
-  const bien = tipo === 'deadlock'
-    ? r.deadlock
-    : tipo === 'fin' && r.finished && !r.kinds.has('ERROR')
-      && vars.every((v) => { const [mv, val] = v.split('='); return r.vars[mv] === val; });
+  const informe = runCase(readFileSync(join(DIR_EJEMPLOS, archivo), 'utf8'), { onlySeed: 7, policies: ['RANDOM'] });
+  const bien = informe.status === 'ok';
   if (!bien) fallas++;
-  console.log(`  ${bien ? 'OK   ' : 'FALLA'} ${archivo}${bien ? '' : '  -> ' + mostrar(r)}`);
+  const detalle = [...informe.problems, ...informe.failures.flatMap((f) => f.messages)].join('; ');
+  console.log(`  ${bien ? 'OK   ' : 'FALLA'} ${archivo}${bien ? '' : '  -> ' + detalle}`);
 }
 
 // Paridad del azar (VB-1): misma semilla, mismo entrelazado que la JVM. La traza es la de

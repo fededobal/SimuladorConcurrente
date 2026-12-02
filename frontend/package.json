@@ -13,7 +13,9 @@
     "test": "vitest run",
     "engine": "cd ../nucleo && mvn -q -Pweb -DskipTests package && cd .. && node scripts/motor-hash.mjs --write",
     "smoke": "node ../scripts/smoke-motor.mjs",
-    "check": "node ../scripts/motor-hash.mjs --check && npm run lint && npm run test && npm run build && npm run smoke"
+    "casos": "node ../scripts/casos.mjs",
+    "test:scripts": "cd ../scripts && node --test",
+    "check": "node ../scripts/motor-hash.mjs --check && npm run lint && npm run test && npm run test:scripts && npm run build && npm run smoke && npm run casos"
   },
   "dependencies": {
     "lucide-react": "^0.469.0",

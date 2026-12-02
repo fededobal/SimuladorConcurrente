@@ -1,0 +1,19 @@
+// Título del caso (por ejemplo: Práctica 3, ejercicio 5)
+// origen: de dónde sale el enunciado (práctica, parcial y fecha, clase)
+// espera: fin
+// final: M.total == N
+// siempre: M.total >= 0 and M.total <= N
+// Enunciado, en una o dos líneas, y lo que la solución tiene que garantizar.
+#define N 4
+
+monitor M {
+  int total = 0;
+
+  procedure sumar() {
+    total++;
+  }
+}
+
+process P[id: 0..N-1] {
+  M.sumar();
+}

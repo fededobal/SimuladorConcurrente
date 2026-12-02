@@ -1,0 +1,56 @@
+// Explicación 3, ejercicio 7: dos servidores de análisis
+// origen: Explicación 3 de monitores, ejercicio 7 (versión final, con variables condición privadas)
+// espera: fin salvo Servidor
+// final: largo(Admin.C) == 0
+// siempre: largo(Admin.C) <= N
+// salida: no contiene "ERROR"
+// constantes: N=1..6
+// N clientes piden análisis y dos servidores los resuelven en orden de llegada. Cada cliente
+// tiene que recibir el resultado de su propio pedido. Los ciclos infinitos de los clientes
+// se reemplazan por dos pedidos; los servidores quedan dormidos cuando no hay más.
+#define N 4
+
+monitor Admin {
+  Cola C(int, text);
+  cond espera[N];
+  cond HayPedido;
+  text res[N];
+
+  procedure Pedido(IdC: in int; S: in text; R: out text) {
+    push(C, (IdC, S));
+    signal(HayPedido);
+    wait(espera[IdC]);
+    R = res[IdC];
+  }
+
+  procedure Sig(IdC: out int; S: out text) {
+    while (empty(C)) wait(HayPedido);
+    pop(C, (IdC, S));
+  }
+
+  procedure Resultado(IdC: in int; R: in text) {
+    res[IdC] = R;
+    signal(espera[IdC]);
+  }
+}
+
+process Cliente[id: 0..N-1] {
+  text S, res;
+  for (int k = 1..2) {
+    S = "secuencia " + id + "." + k;
+    Admin.Pedido(id, S, res);
+    if (res == "análisis de " + S) write("Cliente ", id, ": recibí ", res)
+    else write("ERROR: el cliente ", id, " pidió ", S, " y recibió ", res);
+  }
+}
+
+process Servidor[id: 0..1] {
+  text sec, res;
+  int aux;
+  while (true) {
+    Admin.Sig(aux, sec);
+    delay(1);                     // AnalizarSec(sec)
+    res = "análisis de " + sec;
+    Admin.Resultado(aux, res);
+  }
+}

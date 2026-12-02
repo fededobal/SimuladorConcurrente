@@ -302,6 +302,8 @@ Reglas:
   (Federico Dobal, 2026-09-23)
 
 ### Interno
+- Corredor de casos (`node scripts/casos.mjs`): cada `.mon` de `casos/` declara qué tiene que pasar (`espera:`, `siempre:`, `final:`, `salida:`, `constantes:`, `defecto:`) y se corre con muchas semillas y las dos políticas de turnos sobre el motor compilado. Una falla informa la semilla, el comando para repetirla y un enlace que la abre en el simulador. Trae cinco casos de la Explicación 3 y corre también los ejemplos del menú. Sale de la segunda auditoría. (Federico Dobal, 2026-12-02)
+- El smoke del motor lee el contrato de los ejemplos con el corredor de casos. (Federico Dobal, 2026-12-02)
 - Compartir entre el simulador y la guía los colores de los estados de un proceso (`src/states.css`) y el cálculo de los renglones con procesos (`activeLinesOf`). (Federico Dobal, 2026-11-19)
 - Script `scripts/desborde.mjs`: abre el simulador real con programas exigentes (nombres largos, vectores de monitores, colas y arreglos grandes, deadlock) en varios anchos de ventana y de panel, con los menús abiertos, y lista cada elemento cuyo contenido se corta o se sale de su lugar; termina con error si encuentra alguno. (Federico Dobal, 2026-11-19)
 - Partir el componente de la línea de tiempo: la fila (carril de monitor o proceso), el cartel del instante y la medición de texto pasan a archivos propios, sin cambio de comportamiento. (Federico Dobal, 2026-11-19)

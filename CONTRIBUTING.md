@@ -23,7 +23,8 @@ Las convenciones de código están en
    (`npm run engine`). El hook te frena si te olvidás.
 3. **Nada se edita en `simulador.js` a mano.** Nunca.
 4. **Cambio de comportamiento ⇒ test.** JUnit para el núcleo; si el alumno lo ve, además un
-   caso en `scripts/smoke-motor.mjs`.
+   caso en `scripts/smoke-motor.mjs`. Los ejercicios de la práctica y de parciales van como
+   casos en `casos/` (`node scripts/casos.mjs`, formato en `casos/LEEME.md`).
 5. **Cambio del lenguaje ⇒ docs.** Las páginas de `docs/lenguaje/` (la que corresponda y
    `especificacion.md`) en el mismo commit o en el siguiente de la misma rama.
 6. **Decisiones grandes quedan escritas.** Una página en `docs/decisiones/` (ver plantilla).
