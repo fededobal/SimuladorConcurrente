@@ -16,12 +16,13 @@ const paginas = computed(() => {
 </script>
 
 <template>
-  <div v-if="paginas.length > 0" class="relacionadas">
+  <!-- es navegación: con <nav> queda como región y un lector de pantalla puede saltar a ella -->
+  <nav v-if="paginas.length > 0" class="relacionadas" aria-label="Páginas relacionadas">
     <p class="relacionadas-titulo">Relacionadas</p>
     <ul>
       <li v-for="p in paginas" :key="p.enlace">
         <a :href="withBase(p.enlace)"><span class="num">{{ p.numero }}</span> {{ p.titulo }}</a>
       </li>
     </ul>
-  </div>
+  </nav>
 </template>

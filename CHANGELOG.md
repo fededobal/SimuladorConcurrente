@@ -155,6 +155,7 @@ Reglas:
 - Títulos más cortos para los programas del menú "Ejemplos". (Federico Dobal, 2026-09-21)
 
 ### Corregido
+- Accesibilidad en la guía: el bloque «Relacionadas» es una región de navegación («Páginas relacionadas»), así un lector de pantalla lo anuncia y permite saltar a él. Se ve igual. (Federico Dobal, 2026-12-02)
 - Accesibilidad: el asa de la columna de nombres de la línea de tiempo informa también su mínimo y su máximo, como las de los paneles. (Federico Dobal, 2026-12-02)
 - Cuatro errores que pasaban de largo o decían otra cosa: una `cond` declarada en un proceso o en un procedure da «Las cond se declaran entre las variables del monitor» (antes, «Sentencia no válida»); la misma variable en dos parámetros `out` de una llamada es error de compilación; una variable, un parámetro o un iterador no puede llamarse como un monitor; y si todas las familias de procesos quedan vacías (`#define N 0`) el programa no arranca y lo dice, en lugar de terminar en el instante 0 sin avisar. (Federico Dobal, 2026-12-02)
 - Un `text` admite hasta 100 000 caracteres: pasarse es un error de ejecución con su línea («Texto demasiado largo»). Antes, duplicarlo en un ciclo (`t = t + t`) dejaba la pestaña sin memoria. (Federico Dobal, 2026-12-02)
