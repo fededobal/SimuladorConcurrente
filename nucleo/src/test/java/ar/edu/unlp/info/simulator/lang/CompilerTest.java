@@ -393,6 +393,42 @@ class CompilerTest {
                 """));
     }
 
+    /** Auditoría del 02/12/2026: una cond fuera del monitor tenía el mensaje genérico. */
+    @Test
+    void condOutsideMonitorHasItsOwnMessage() {
+        assertTrue(errorOf("process P { cond c; signal(c); }")
+                .contains("Las cond se declaran entre las variables del monitor"));
+        assertTrue(errorOf("""
+                monitor M { procedure f() { cond c; } }
+                process P { M.f(); }
+                """).contains("Las cond se declaran entre las variables del monitor"));
+    }
+
+    /** Auditoría del 02/12/2026: con dos out sobre la misma variable, una escritura se perdía. */
+    @Test
+    void sameVariableCannotReceiveTwoOutParameters() {
+        String monitor = "monitor M { procedure f(a: out int; b: out int) { a = 1; b = 2; } }\n";
+        assertTrue(errorOf(monitor + "process P { int x; M.f(x, x); }")
+                .contains("La variable 'x' recibe dos parámetros out"));
+        assertDoesNotThrow(() -> Compiler.compile(monitor + "process P { int x; int y; M.f(x, y); }"));
+        assertDoesNotThrow(() -> Compiler.compile(monitor + "process P { int a[2]; M.f(a[0], a[1]); }"));
+    }
+
+    /** Auditoría del 02/12/2026: una variable con el nombre de un monitor lo tapaba sin aviso. */
+    @Test
+    void variableCannotHideAMonitor() {
+        String monitor = "monitor M { procedure f() { skip; } }\n";
+        assertTrue(errorOf(monitor + "process P { int M = 3; M.f(); }")
+                .contains("Ya existe un monitor llamado 'M'"));
+        assertTrue(errorOf(monitor + "process P[M: 0..1] { skip; }")
+                .contains("Ya existe un monitor llamado 'M'"));
+        assertTrue(errorOf("""
+                monitor M { procedure f() { skip; } }
+                monitor A { int M = 0; procedure g() { skip; } }
+                process P { A.g(); }
+                """).contains("Ya existe un monitor llamado 'M'"));
+    }
+
     /** D-3: el iterador de un for solo lo cambia el paso del for. */
     @Test
     void forIteratorCannotBeModifiedInBody() {

@@ -22,6 +22,7 @@ Las tablas reúnen los mensajes más frecuentes. Los nombres entre comillas simp
 | `No se permiten variables globales` | Una variable declarada fuera de un monitor y de un proceso | Moverla a un monitor (si es compartida) o a un proceso |
 | `Se esperaba ';' (se encontró 'x')` | Falta `;` al final de la sentencia anterior | Agregar el `;` (solo puede omitirse justo antes de un `else`) |
 | `Se esperaba '}' (se encontró 'fin del archivo')` | Una llave sin cerrar | Cerrar el bloque |
+| `Las cond se declaran entre las variables del monitor` | Una `cond` declarada en un proceso o en un procedure | Declararla junto a las variables permanentes del monitor |
 | `Sentencia no válida` | Una sentencia que el lenguaje no reconoce: un `;` después de la llave de un procedure, `...` como relleno, `--` como comentario | Ver [Notación de la cátedra](/introduccion/notacion-de-la-catedra) |
 | `Se esperaba '=', '++' o '--' (se encontró '(')` | Una llamada a una función que no existe (`UsarCajero()`, `insertar(...)`), un procedure llamado sin el nombre del monitor, o `elseif` | Reemplazar la función según [Notación de la cátedra](/introduccion/notacion-de-la-catedra); llamar con `Monitor.procedure()`; escribir `else if` |
 | `Carácter inesperado '→'` | La flecha de las clases | Quitarla: `if (c) wait(cv);` |
@@ -40,6 +41,7 @@ Las tablas reúnen los mensajes más frecuentes. Los nombres entre comillas simp
 | `Nombre no declarado en este alcance: N` | Un límite escrito con una constante sin declarar | Declararla con `#define N 5` al principio del programa, o usar un número |
 | `'N' es una constante del programa (#define N 5): no se puede usar como nombre ni cambiarle el valor` | Una variable, un proceso o un monitor con el nombre de una constante, o una asignación a ella | Cambiar el nombre; para modificar el valor, editar el `#define` |
 | `Ya existe una variable local llamada 'i': elegí otro nombre para no taparla` | Un nombre repetido en un alcance que ve al anterior | Cambiar uno de los nombres |
+| `Ya existe un monitor llamado 'M': elegí otro nombre` | Una variable, un parámetro o un iterador con el nombre de un monitor | Cambiar el nombre de la variable |
 | `Ya existe un monitor o un process llamado P` | Dos declaraciones de nivel superior con el mismo nombre | Cambiar uno de los nombres |
 | `Procedure duplicado 'f' en el monitor M` | Dos procedures con el mismo nombre | Cambiar uno de los nombres |
 
@@ -61,6 +63,7 @@ Las tablas reúnen los mensajes más frecuentes. Los nombres entre comillas simp
 | `El monitor M no tiene un procedure 'g'` | El procedure no existe o tiene otras mayúsculas | Revisar el nombre |
 | `La llamada a M.f espera 1 argumento(s) y recibió 0` | Cantidad de argumentos distinta de la de parámetros | Ajustar la llamada |
 | `El argumento para el parámetro 'r' (out) debe ser una variable o un elemento de arreglo` | Un valor fijo donde se devuelve un resultado | Pasar una variable |
+| `La variable 'x' recibe dos parámetros out` | La misma variable pasada a dos parámetros `out` de una llamada: uno de los dos resultados se perdería | Pasar una variable distinta a cada `out` |
 | `No se puede asignar a 'a' (es constante, parámetro in o iterador)` | Se modifica un parámetro de entrada | Declararlo `out` o copiarlo a una local |
 | `Los parámetros de distinto grupo se separan con ';' (la coma separa nombres del mismo tipo)` | `(a: in int, b: in int)` | `(a, b: in int)` o `(a: in int; b: in int)` |
 | `El modo inout no existe: un parámetro es in (se lee) u out (se devuelve)` | Modo de otro lenguaje | Usar `in` u `out` |

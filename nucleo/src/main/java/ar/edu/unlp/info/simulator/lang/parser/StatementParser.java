@@ -103,6 +103,10 @@ final class StatementParser {
         if (t.constant() != null) {
             throw tokens.constantAsName(t);
         }
+        if (t.isKeyword("cond")) {
+            // las cond son del monitor: en un proceso o en un procedure no se declaran
+            throw tokens.error("Las cond se declaran entre las variables del monitor");
+        }
         throw tokens.error("Sentencia no válida");
     }
 

@@ -14,7 +14,7 @@ No se puede asignar un valor a un parámetro `in`, al iterador de una familia ni
 de un `for` dentro de su cuerpo.
 
 Ningún nombre puede tapar a otro que ya se ve: una local no puede llamarse como una
-permanente, un parámetro, un iterador, una `cond` u otra local visible. Dos bloques
+permanente, un parámetro, un iterador, una `cond`, un monitor u otra local visible. Dos bloques
 hermanos sí pueden usar el mismo nombre, porque uno no ve al otro:
 
 ```monitores

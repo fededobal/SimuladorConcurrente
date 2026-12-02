@@ -100,7 +100,7 @@ public final class SemanticValidator {
             ExprTyper.expect(p.quant().to(), Type.INT, scope, "La cota de la familia");
             ExprTyper.rejectRandom(p.quant().from(), "el rango de un arreglo de procesos");
             ExprTyper.rejectRandom(p.quant().to(), "el rango de un arreglo de procesos");
-            scope.declare(p.quant().iterator(), new Symbol(new VarType(Type.INT, false), true,
+            declare(scope, p.quant().iterator(), new Symbol(new VarType(Type.INT, false), true,
                     "el iterador de la familia", null), p.line());
         }
         checkBlock(p.body(), scope);
@@ -261,11 +261,17 @@ public final class SemanticValidator {
                     + " espera " + pd.params().size() + " argumento(s) y recibió "
                     + call.args().size(), call.line());
         }
+        // dos out sobre la misma variable: una de las dos escrituras se pierde
+        Set<String> outTargets = new HashSet<>();
         for (int i = 0; i < pd.params().size(); i++) {
             Param param = pd.params().get(i);
             Expr arg = call.args().get(i);
             if (param.isOutput()) {
                 checkOutArgument(param, arg, scope, call.line());
+                if (arg instanceof Expr.VarRef v && !outTargets.add(v.name())) {
+                    throw new CompilationException("La variable '" + v.name()
+                            + "' recibe dos parámetros out", call.line());
+                }
             } else {
                 ExprTyper.checkAssignable(param.type(), arg, scope, param.name(), call.line());
             }
@@ -316,8 +322,12 @@ public final class SemanticValidator {
 
     // ---------------------------------------------------------------- nombres
 
-    /** Declara una variable controlando que no tape a otra ni a una cond del monitor. */
+    /** Declara una variable controlando que no tape a otra, a un monitor ni a una cond. */
     private void declare(Scope scope, String name, Symbol sym, int line) {
+        if (monitors.containsKey(name)) {
+            throw new CompilationException("Ya existe un monitor llamado '" + name
+                    + "': elegí otro nombre", line);
+        }
         if (scope.monitor != null && monitors.get(scope.monitor).conds().containsKey(name)) {
             throw new CompilationException("Ya existe una variable condición llamada '" + name
                     + "': elegí otro nombre", line);

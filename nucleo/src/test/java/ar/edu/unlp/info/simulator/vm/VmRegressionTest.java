@@ -190,6 +190,23 @@ class VmRegressionTest {
         assertDoesNotThrow(() -> TestSupport.compileAndBuild("process P[i: 1..5000] { skip; }", 0));
     }
 
+    /** Auditoría del 02/12/2026: con #define N 0 el programa terminaba sin procesos y sin avisar. */
+    @Test
+    void emptyFamiliesLeaveTheProgramWithoutProcesses() {
+        RuntimeError none = assertThrows(RuntimeError.class, () -> TestSupport.compileAndBuild("""
+                #define N 0
+                process P[i: 0..N-1] { skip; }
+                """, 0));
+        assertTrue(none.getMessage().contains("El programa debe tener al menos un proceso"),
+                none.getMessage());
+        // una familia vacía junto a otro proceso sigue valiendo
+        assertDoesNotThrow(() -> TestSupport.compileAndBuild("""
+                #define N 0
+                process P[i: 0..N-1] { skip; }
+                process Q { skip; }
+                """, 0));
+    }
+
     @Test
     void longArrayIsAbbreviatedWhenShown() {
         VirtualMachine vm = TestSupport.compileAndBuild("""

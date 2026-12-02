@@ -128,6 +128,11 @@ final class ProgramLoader {
                         pd.quant().iterator(), i));
             }
         }
+        // con #define N 0 todas las familias pueden quedar vacías: sin esto, termina sin avisar
+        if (processes.isEmpty()) {
+            throw new RuntimeError("El programa debe tener al menos un proceso",
+                    defs.get(0).line());
+        }
         return processes;
     }
 

@@ -14,7 +14,8 @@ Un programa tiene dos tipos de declaraciones de nivel superior, en cualquier ord
 1. **Monitores**: `monitor Nombre { ... }`.
 2. **Procesos**: `process Nombre { ... }` o `process Nombre[i: desde..hasta] { ... }`.
 
-Debe haber **al menos un proceso**. **No existen las variables globales**: toda variable se
+Debe haber **al menos un proceso**, también después de expandir las familias (con
+`#define N 0`, `process P[i: 0..N-1]` no tiene ninguno). **No existen las variables globales**: toda variable se
 declara dentro de un monitor (permanente) o dentro de un proceso (local). El estado
 compartido, por lo tanto, solo puede vivir dentro de un monitor.
 
@@ -103,7 +104,8 @@ monitor Nombre {
 }
 ```
 
-- Las variables permanentes y las `cond` solo son visibles dentro del monitor.
+- Las variables permanentes y las `cond` solo son visibles dentro del monitor. Una `cond` se
+  declara entre las variables del monitor, no en un proceso ni en un procedure.
 - **Arreglo de monitores:** `monitor Escritorio[id: 0..2] { ... }` declara un monitor por
   índice, cada uno con su propio estado, `cond` y cola de entrada. `id` es una constante
   `int` visible en todo el monitor. Se llama con `Escritorio[expr].procedure(...)`; el índice
@@ -134,14 +136,14 @@ procedure nombre(p1, p2: modo tipo; p3: modo tipo; ...) {
 
 - **Modos de parámetro:** `in` (por defecto, solo lectura), `out` (se copia al argumento del
   llamador al retornar; el argumento debe ser una variable/elemento de arreglo, no una
-  expresión).
+  expresión). Dos parámetros `out` de una misma llamada no pueden recibir la misma variable.
 - Si el modo se omite: `procedure op(x: int)` equivale a `procedure op(x: in int)`.
 - Sin valor de retorno: los resultados salen por parámetros `out`.
 - Dentro del cuerpo se ven: parámetros, variables locales del procedure, variables
   permanentes del monitor. **No** se ven las locales del `process`
   que llamó.
-- Ningún nombre puede tapar a otro visible (permanente, parámetro, iterador, `cond` u otra
-  local).
+- Ningún nombre puede tapar a otro visible (permanente, parámetro, iterador, `cond`, monitor
+  u otra local).
 - Un procedure no puede llamar a otro de su propio monitor. Puede llamar a otro monitor con
   **llamada cerrada**: conserva el suyo hasta que la llamada termina por completo
   (llamada cerrada).

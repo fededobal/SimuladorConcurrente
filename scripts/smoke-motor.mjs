@@ -337,6 +337,22 @@ const CANONICOS = [
     monitor M { text t = "a"; procedure f() { t = t + t; } }
     process P { for (1..18) { M.f(); } }`,
     (r) => r.kinds?.has('ERROR') && !r.excepcion],
+  // Auditoría del 02/12/2026: cuatro errores que antes no se informaban o decían otra cosa.
+  ['una cond en un proceso tiene su propio mensaje', `
+    process P { cond c; signal(c); }`,
+    (r) => !!r.compilacion?.includes('Las cond se declaran entre las variables del monitor') && r.linea === 2],
+  ['la misma variable en dos out es error de compilacion', `
+    monitor M { procedure f(a: out int; b: out int) { a = 1; b = 2; } }
+    process P { int x; M.f(x, x); }`,
+    (r) => !!r.compilacion?.includes("La variable 'x' recibe dos parámetros out")],
+  ['una variable no puede llamarse como un monitor', `
+    monitor M { procedure f() { skip; } }
+    process P { int M = 3; M.f(); }`,
+    (r) => !!r.compilacion?.includes("Ya existe un monitor llamado 'M'")],
+  ['familias vacias dejan el programa sin procesos', `
+    #define N 0
+    process P[i: 0..N-1] { skip; }`,
+    (r) => !!r.compilacion?.includes('El programa debe tener al menos un proceso')],
 ];
 
 // Bugs verificados el 18/09/2026 (ver docs/informe-revision.md, seccion 3).

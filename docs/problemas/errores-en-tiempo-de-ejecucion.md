@@ -32,4 +32,5 @@ del primer instante:
 |---|---|
 | `Error al inicializar: La inicialización del monitor M no terminó después de 100000 pasos: revisá si tiene un ciclo infinito` | Un ciclo sin fin en las sentencias sueltas del monitor |
 | `Error al inicializar: Demasiados procesos: el simulador admite hasta 5000 en total` | Familias de procesos demasiado grandes |
+| `Error al inicializar: El programa debe tener al menos un proceso` | Todas las familias de procesos quedan vacías, por ejemplo con `#define N 0` y `process P[i: 0..N-1]` |
 | `Error al inicializar: Demasiados monitores en M: el simulador admite hasta 1000 por arreglo` | Arreglo de monitores demasiado grande |
