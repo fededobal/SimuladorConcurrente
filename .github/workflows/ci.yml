@@ -42,7 +42,7 @@ jobs:
       - run: node scripts/casos.mjs --sin-enlaces
 
   frontend:
-    name: Frontend (lint + tests + tipos + build)
+    name: Frontend (lint + tests + tipos + build + punta a punta)
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -58,3 +58,5 @@ jobs:
       - run: npm run lint
       - run: npm run test
       - run: npm run build
+      # La interfaz compilada, usada como un alumno en el Chrome que trae el runner.
+      - run: node ../scripts/e2e.mjs

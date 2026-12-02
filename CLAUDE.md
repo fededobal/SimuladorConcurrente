@@ -37,6 +37,7 @@ frontend/docs/.vitepress/  guía: guia.ts (capítulos), markdown.ts, tema y comp
 | Casos de la práctica, parciales y ejemplos | raíz | `node scripts/casos.mjs` (formato: `casos/LEEME.md`) |
 | Tests de la interfaz (Vitest) | `frontend/` | `npm run test` |
 | Tests de los scripts (`node:test`) | `frontend/` | `npm run test:scripts` |
+| Pruebas de punta a punta de la interfaz | `frontend/` | `npm run e2e` (necesita Chrome; ver `scripts/navegador.mjs`) |
 | Chequeo completo del front | `frontend/` | `npm run check` |
 | Regenerar las capturas de la guía | raíz | `node scripts/capturas.mjs` (con el simulador levantado) |
 | Control de desborde visual | raíz | `node scripts/desborde.mjs` (con el simulador levantado) |

@@ -113,6 +113,9 @@ Los ejercicios de la práctica, de parciales y de las clases se prueban como cas
 `.mon` de `casos/` declara qué tiene que pasar y `node scripts/casos.mjs` lo corre con muchas
 semillas y con las dos políticas de turnos. El formato está en `casos/LEEME.md`.
 
+La interfaz se prueba de punta a punta con `npm run e2e` (desde `frontend/`): compila el
+simulador, lo abre en un Chrome sin ventana y lo usa con teclas, clics y enlaces.
+
 Las capturas de la guía (`docs/public/capturas`) se regeneran con
 `node scripts/capturas.mjs`, con el simulador levantado.
 

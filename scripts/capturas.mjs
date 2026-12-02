@@ -6,28 +6,19 @@
 //      node scripts/capturas.mjs barra editor  solo esas
 //
 // Variables: URL (por defecto http://localhost:5173) y CHROME (ruta de un Chrome o Chromium;
-// por defecto, el que descarga Playwright en ~/Library/Caches/ms-playwright).
+// por defecto, el de Playwright o uno instalado: ver scripts/navegador.mjs).
 //
 // Cada captura abre un programa por enlace, con semilla y turnos fijos, y da una cantidad de
 // pasos: como la ejecucion es determinista, la imagen sale igual cada vez. Se sacan en tema
 // claro y a doble densidad.
-import { spawn } from 'node:child_process';
-import { existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { homedir, tmpdir } from 'node:os';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { openPage, sleep as esperar } from './navegador.mjs';
 
 const RAIZ = join(fileURLToPath(new URL('.', import.meta.url)), '..');
 const DESTINO = join(RAIZ, 'docs', 'public', 'capturas');
 const URL_BASE = process.env.URL ?? 'http://localhost:5173';
-
-function chrome() {
-  if (process.env.CHROME) return process.env.CHROME;
-  const cache = join(homedir(), 'Library', 'Caches', 'ms-playwright');
-  const dir = existsSync(cache) ? readdirSync(cache).filter((d) => /^chromium-\d+$/.test(d)).sort().pop() : undefined;
-  if (!dir) throw new Error('No se encontró Chromium: indicá la ruta con CHROME=...');
-  return join(cache, dir, 'chrome-mac-arm64', 'Google Chrome for Testing.app', 'Contents', 'MacOS', 'Google Chrome for Testing');
-}
 
 /** Un ejemplo del menu, sin la linea "// espera:" (como lo muestra el editor). */
 function ejemplo(archivo) {
@@ -129,9 +120,9 @@ const CAPTURAS = {
   'editor-estados': { programa: { nombre: 'Impresora compartida', codigo: IMPRESORA, semilla: 7 }, pasos: 9, recorte: 'section[aria-label="Editor"]', alto: 1180 },
   'editor-error': { programa: { nombre: BUFFER.nombre, codigo: SIN_PUNTO_Y_COMA, semilla: 48213 }, pasos: 1, recorte: 'section[aria-label="Editor"]', alto: 700 },
   'editor-error-ejecucion': { programa: { nombre: 'Registro', codigo: FUERA_DE_RANGO, semilla: 48213, turnos: 'ronda' }, pasos: 30, recorte: 'section[aria-label="Editor"]', alto: 600 },
-  monitores: { programa: BANCO, pasos: 14, recorte: 'aside[aria-label="Inspector"]', alto: 1000 },
-  procesos: { programa: BANCO, pasos: 14, antes: "document.getElementById('tab-processes').click()", recorte: 'aside[aria-label="Inspector"]' },
-  salida: { programa: CAJERO, pasos: 200, antes: "document.getElementById('tab-output').click()", recorte: 'aside[aria-label="Inspector"]', alto: 620 },
+  monitores: { programa: BANCO, pasos: 14, recorte: 'section[aria-label="Inspector"]', alto: 1000 },
+  procesos: { programa: BANCO, pasos: 14, antes: "document.getElementById('tab-processes').click()", recorte: 'section[aria-label="Inspector"]' },
+  salida: { programa: CAJERO, pasos: 200, antes: "document.getElementById('tab-output').click()", recorte: 'section[aria-label="Inspector"]', alto: 620 },
   'linea-de-tiempo': {
     programa: BANCO, pasos: 22, recorte: 'section[aria-label="Línea de tiempo"]',
     // clic en el instante 10: el cartel aparece al lado del puntero
@@ -140,7 +131,7 @@ const CAPTURAS = {
       p.dispatchEvent(new MouseEvent('click', { bubbles: true, clientX: r.left + nombres + 9.5 * 26, clientY: r.top + 150 })); })()`,
   },
   'selector-de-monitores': {
-    programa: BANCO, pasos: 14, recorte: 'aside[aria-label="Inspector"]', alto: 900,
+    programa: BANCO, pasos: 14, recorte: 'section[aria-label="Inspector"]', alto: 900,
     // el vector Escritorio arriba de todo, con su selector abierto
     antes: `(() => { const v = document.querySelector('section[aria-label^="Vector de monitores"]');
       v.scrollIntoView({ block: 'start' }); v.querySelector('button[aria-haspopup]').click(); })()`,
@@ -153,42 +144,12 @@ const CAPTURAS = {
   programas: { programa: CAJERO, pasos: 0, antes: `document.querySelector('button[aria-label^="Programa:"]').click()`, alto: 640, ancho: 760 },
 };
 
-const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
-
-async function conectar(puerto) {
-  for (let i = 0; i < 60; i++) {
-    try {
-      const paginas = await (await fetch(`http://127.0.0.1:${puerto}/json`)).json();
-      const pagina = paginas.find((t) => t.type === 'page');
-      if (pagina) return new WebSocket(pagina.webSocketDebuggerUrl);
-    } catch { /* todavia no levanto */ }
-    await esperar(100);
-  }
-  throw new Error('Chromium no levantó');
-}
-
 async function capturar(nombre, { programa, pasos, antes, recorte, numeros, ancho = 1280, alto = 780 }) {
-  const puerto = 9300 + Math.floor(Math.random() * 500);
-  const navegador = spawn(chrome(), [
-    '--headless=new', `--remote-debugging-port=${puerto}`, `--user-data-dir=${mkdtempSync(join(tmpdir(), 'capturas-'))}`,
-    '--hide-scrollbars', 'about:blank',
-  ], { stdio: 'ignore' });
+  // a doble densidad y sin barras de desplazamiento
+  const pagina = await openPage({ width: ancho, height: alto, scale: 2, args: ['--hide-scrollbars'] });
   try {
-    const ws = await conectar(puerto);
-    await new Promise((r) => ws.addEventListener('open', r));
-    let id = 0;
-    const pendientes = new Map();
-    ws.addEventListener('message', (m) => {
-      const d = JSON.parse(m.data);
-      if (d.id && pendientes.has(d.id)) { pendientes.get(d.id)(d); pendientes.delete(d.id); }
-    });
-    const cdp = (method, params = {}) => new Promise((r) => {
-      const n = ++id; pendientes.set(n, r); ws.send(JSON.stringify({ id: n, method, params }));
-    });
-    const evaluar = async (expression) => (await cdp('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true })).result?.result?.value;
+    const { cdp, evaluate: evaluar } = pagina;
 
-    await cdp('Page.enable');
-    await cdp('Emulation.setDeviceMetricsOverride', { width: ancho, height: alto, deviceScaleFactor: 2, mobile: false });
     await cdp('Page.addScriptToEvaluateOnNewDocument', {
       source: "try { localStorage.setItem('vitepress-theme-appearance', 'light'); } catch (e) {}",
     });
@@ -212,11 +173,10 @@ async function capturar(nombre, { programa, pasos, antes, recorte, numeros, anch
       clip = { ...r, scale: 1 };
     }
     const imagen = await cdp('Page.captureScreenshot', { format: 'png', ...(clip && { clip }) });
-    writeFileSync(join(DESTINO, `${nombre}.png`), Buffer.from(imagen.result.data, 'base64'));
+    writeFileSync(join(DESTINO, `${nombre}.png`), Buffer.from(imagen.data, 'base64'));
     console.log(`  ${nombre}.png`);
-    ws.close();
   } finally {
-    navegador.kill();
+    await pagina.close();
   }
 }
 
@@ -226,7 +186,7 @@ async function capturar(nombre, { programa, pasos, antes, recorte, numeros, anch
  */
 const NUMERAR = `(() => {
   const zonas = [['header', 0.66, 23], ['section[aria-label="Editor"]', 0.8, 150],
-    ['aside[aria-label="Inspector"]', 0.88, 150], ['section[aria-label="Línea de tiempo"]', 0.7, 120],
+    ['section[aria-label="Inspector"]', 0.88, 150], ['section[aria-label="Línea de tiempo"]', 0.7, 120],
     ['footer', 0.62, 13]];
   zonas.forEach(([selector, fx, dy], i) => {
     const r = document.querySelector(selector).getBoundingClientRect();

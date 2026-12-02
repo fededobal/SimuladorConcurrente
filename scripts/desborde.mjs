@@ -9,26 +9,17 @@
 //      node scripts/desborde.mjs --capturas <dir>   ademas guarda una imagen de cada uno
 //
 // Variables: URL (por defecto http://localhost:5173), CHROME (ruta de un Chrome o Chromium;
-// por defecto, el que descarga Playwright en ~/Library/Caches/ms-playwright), ALTO (alto de
+// por defecto, el de Playwright o uno instalado: ver scripts/navegador.mjs), ALTO (alto de
 // la ventana, 780 por defecto) y RECORTE (selector del elemento que se guarda en la captura).
 //
 // Termina con codigo 1 si encuentra algo. Que se considera desborde esta en DETECTAR.
-import { spawn } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { homedir, tmpdir } from 'node:os';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { openPage, sleep as esperar } from './navegador.mjs';
 
 const RAIZ = join(fileURLToPath(new URL('.', import.meta.url)), '..');
 const URL_BASE = process.env.URL ?? 'http://localhost:5173';
-
-function chrome() {
-  if (process.env.CHROME) return process.env.CHROME;
-  const cache = join(homedir(), 'Library', 'Caches', 'ms-playwright');
-  const dir = existsSync(cache) ? readdirSync(cache).filter((d) => /^chromium-\d+$/.test(d)).sort().pop() : undefined;
-  if (!dir) throw new Error('No se encontró Chromium: indicá la ruta con CHROME=...');
-  return join(cache, dir, 'chrome-mac-arm64', 'Google Chrome for Testing.app', 'Contents', 'MacOS', 'Google Chrome for Testing');
-}
 
 /** Un ejemplo del menu, sin la linea "// espera:" (como lo muestra el editor). */
 function ejemplo(archivo) {
@@ -128,7 +119,7 @@ const NOMBRES_ANGOSTOS = ASA('Cambiar el ancho de la columna de nombres', 'Arrow
 const AMPLIAR_LINEA = `document.querySelector('button[aria-label="Ampliar la línea de tiempo"]').click()`;
 const AMPLIAR_INSPECTOR = `document.querySelector('button[aria-label="Ampliar el panel"]').click()`;
 /** Abre todos los "+n más" y "ver más" del inspector. */
-const ABRIR_TODO = `[...document.querySelectorAll('aside[aria-label="Inspector"] button[aria-expanded="false"]')]
+const ABRIR_TODO = `[...document.querySelectorAll('section[aria-label="Inspector"] button[aria-expanded="false"]')]
   .filter((b) => !b.hasAttribute('aria-haspopup')).forEach((b) => b.click())`;
 /** Abre un menu de la barra o del encabezado del editor. */
 const MENU_PASO = `document.querySelector('button[aria-label="Avanzar un proceso elegido"]').click()`;
@@ -265,48 +256,17 @@ const DETECTAR = `(() => {
 
 // --- navegador ---
 
-const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 /** Alto de la ventana si el escenario no fija uno; con ALTO=2000 las capturas muestran un panel entero. */
 const ALTO = Number(process.env.ALTO ?? 780);
 
-async function conectar(puerto) {
-  for (let i = 0; i < 60; i++) {
-    try {
-      const paginas = await (await fetch(`http://127.0.0.1:${puerto}/json`)).json();
-      const pagina = paginas.find((t) => t.type === 'page');
-      if (pagina) return new WebSocket(pagina.webSocketDebuggerUrl);
-    } catch { /* todavia no levanto */ }
-    await esperar(100);
-  }
-  throw new Error('Chromium no levantó');
-}
-
 async function revisar({ nombre, programa, pasos, antes = [], ancho = 1280, alto = ALTO }, carpeta) {
-  const puerto = 9300 + Math.floor(Math.random() * 500);
-  const navegador = spawn(chrome(), [
-    '--headless=new', `--remote-debugging-port=${puerto}`, `--user-data-dir=${mkdtempSync(join(tmpdir(), 'desborde-'))}`,
-    'about:blank',
-  ], { stdio: 'ignore' });
+  const pagina = await openPage({ width: ancho, height: alto });
   try {
-    const ws = await conectar(puerto);
-    await new Promise((r) => ws.addEventListener('open', r));
-    let id = 0;
-    const pendientes = new Map();
-    ws.addEventListener('message', (m) => {
-      const d = JSON.parse(m.data);
-      if (d.id && pendientes.has(d.id)) { pendientes.get(d.id)(d); pendientes.delete(d.id); }
-    });
-    const cdp = (method, params = {}) => new Promise((r) => {
-      const n = ++id; pendientes.set(n, r); ws.send(JSON.stringify({ id: n, method, params }));
-    });
+    const { cdp } = pagina;
     const evaluar = async (expression) => {
-      const r = await cdp('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
-      if (r.result?.exceptionDetails) throw new Error(`${nombre}: ${r.result.exceptionDetails.exception?.description ?? 'error en la página'}`);
-      return r.result?.result?.value;
+      try { return await pagina.evaluate(expression); } catch (e) { throw new Error(`${nombre}: ${e.message}`); }
     };
 
-    await cdp('Page.enable');
-    await cdp('Emulation.setDeviceMetricsOverride', { width: ancho, height: alto, deviceScaleFactor: 1, mobile: false });
     await cdp('Page.navigate', { url: `${URL_BASE}/${enlace(programa)}` });
     await esperar(1500);
     for (let i = 0; i < pasos; i++) {
@@ -328,12 +288,11 @@ async function revisar({ nombre, programa, pasos, antes = [], ancho = 1280, alto
         clip = { ...r, scale: 1 };
       }
       const imagen = await cdp('Page.captureScreenshot', { format: 'png', ...(clip && { clip }) });
-      writeFileSync(join(carpeta, `${nombre.replace(/\s+/g, '-')}.png`), Buffer.from(imagen.result.data, 'base64'));
+      writeFileSync(join(carpeta, `${nombre.replace(/\s+/g, '-')}.png`), Buffer.from(imagen.data, 'base64'));
     }
-    ws.close();
     return hallazgos;
   } finally {
-    navegador.kill();
+    await pagina.close();
   }
 }
 

@@ -15,6 +15,7 @@
     "smoke": "node ../scripts/smoke-motor.mjs",
     "casos": "node ../scripts/casos.mjs",
     "test:scripts": "cd ../scripts && node --test",
+    "e2e": "npm run build && node ../scripts/e2e.mjs",
     "check": "node ../scripts/motor-hash.mjs --check && npm run lint && npm run test && npm run test:scripts && npm run build && npm run smoke && npm run casos"
   },
   "dependencies": {
