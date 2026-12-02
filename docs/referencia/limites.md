@@ -5,6 +5,7 @@
 | Procesos en total | 5000 | No arranca: `Demasiados procesos` |
 | Monitores por arreglo de monitores | 1000 | No arranca: `Demasiados monitores en M` |
 | Elementos de un arreglo | De 0 a 100 000 | Error de ejecución: `Tamaño de arreglo inválido` |
+| Caracteres de un `text` | 100 000 | Error de ejecución: `Texto demasiado largo` |
 | Pasos del código de inicialización de un monitor | 100 000 | No arranca: `La inicialización del monitor M no terminó` |
 | Niveles de anidamiento de bloques y paréntesis | 100 | Error de compilación |
 | Operaciones encadenadas en una expresión | 200 | Error de compilación |

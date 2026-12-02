@@ -10,6 +10,9 @@ import java.util.function.Function;
  */
 public final class ExprEvaluator {
 
+    /** Largo máximo de un text: el mismo tope que los elementos de un arreglo. */
+    static final int MAX_TEXT_LENGTH = 100_000;
+
     private final Function<String, Value> resolver;
     /** De donde sale el azar de {@code random}; null donde no se puede usar (cotas y tamanos). */
     private final SeededRandom random;
@@ -131,7 +134,12 @@ public final class ExprEvaluator {
         return switch (b.op()) {
             case "+" -> {
                 if (l instanceof Value.TextVal || r instanceof Value.TextVal) {
-                    yield new Value.TextVal(l.asText() + r.asText());
+                    String text = l.asText() + r.asText();
+                    // sin tope, "t = t + t" en un ciclo duplica el estado en cada vuelta
+                    if (text.length() > MAX_TEXT_LENGTH) {
+                        throw RuntimeError.textTooLong(MAX_TEXT_LENGTH, b.line());
+                    }
+                    yield new Value.TextVal(text);
                 }
                 yield arith(l, r, Double::sum, Math::addExact, b.line());
             }

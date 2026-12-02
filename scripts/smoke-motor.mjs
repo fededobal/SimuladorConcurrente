@@ -332,16 +332,15 @@ const CANONICOS = [
   ['indice mayor que un int no se trunca (VI-4)', `
     process P { int a[3]; int r; r = a[4294967296]; }`,
     (r) => r.finished && r.kinds.has('ERROR')],
+  // Auditoría del 02/12/2026: duplicar un text en un ciclo dejaba la pestaña sin memoria.
+  ['un text que crece sin tope corta con error de ejecución', `
+    monitor M { text t = "a"; procedure f() { t = t + t; } }
+    process P { for (1..18) { M.f(); } }`,
+    (r) => r.kinds?.has('ERROR') && !r.excepcion],
 ];
 
 // Bugs verificados el 18/09/2026 (ver docs/informe-revision.md, seccion 3).
 const CONOCIDOS = [
-  // Auditoría del 02/12/2026: un text no tiene tope de largo. Duplicándolo en un ciclo, cada
-  // estado pesa el doble que el anterior y la pestaña termina sin memoria ("Error interno").
-  // Arreglado cuando el motor corta con un error de ejecución al pasar el máximo.
-  ['un text que crece sin tope corta con error de ejecución',
-    'monitor M { text t = "a"; procedure f() { t = t + t; } }\nprocess P { for (1..18) { M.f(); } }',
-    (r) => r.kinds?.has('ERROR') && !r.excepcion],
 ];
 
 let fallas = 0;

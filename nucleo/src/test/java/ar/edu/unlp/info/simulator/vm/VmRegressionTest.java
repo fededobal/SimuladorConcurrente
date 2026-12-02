@@ -32,6 +32,40 @@ class VmRegressionTest {
         assertEquals(vm.instant(), vm.allLogs().get(EventLog.MAX_ENTRIES - 1).instant());
     }
 
+    /** Auditoría del 02/12/2026: un text duplicado en un ciclo dejaba la pestaña sin memoria. */
+    @Test
+    void textThatGrowsWithoutLimitIsRuntimeError() {
+        RunResult r = TestSupport.run("""
+                monitor M {
+                    text t = "a";
+                    procedure f() { t = t + t; }
+                }
+                process P { while (true) { M.f(); } }
+                process Q { skip; }
+                """, SchedulingPolicy.ROUND_ROBIN, 1, 500);
+        assertTrue(r.finished(), "el proceso con el error termina y el otro sigue");
+        String error = r.vm().snapshot().processes().get(0).error();
+        assertTrue(error != null && error.contains("Texto demasiado largo"), error);
+        // 2^16 = 65536 caracteres entran; la vuelta siguiente pasa el tope y no se guarda
+        assertEquals(65536, TestSupport.finalVar(r, "M", "t").length());
+        // el error soltó el monitor
+        assertEquals(null, TestSupport.monitor(r.vm().snapshot(), "M").lockOwner());
+    }
+
+    @Test
+    void textUpToTheLimitIsAllowed() {
+        RunResult r = TestSupport.run("""
+                monitor M {
+                    text t = "ab";
+                    procedure f() { for (1..15) { t = t + t; } }
+                }
+                process P { M.f(); }
+                """, SchedulingPolicy.ROUND_ROBIN, 1, 500);
+        assertTrue(r.finished());
+        assertEquals(65536, TestSupport.finalVar(r, "M", "t").length());
+        assertTrue(r.logs().stream().noneMatch(l -> l.kind().equals("ERROR")));
+    }
+
     @Test
     void errorInsideMonitorReleasesLock() {
         RunResult r = TestSupport.run("""

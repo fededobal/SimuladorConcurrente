@@ -18,6 +18,11 @@ public class RuntimeError extends RuntimeException {
         return new RuntimeError("Desborde de entero: el resultado no entra en un int", line);
     }
 
+    /** Un text que al concatenar pasa el largo máximo. */
+    public static RuntimeError textTooLong(int max, int line) {
+        return new RuntimeError("Texto demasiado largo: un text admite hasta " + max + " caracteres", line);
+    }
+
     /** Resultado double infinito o indefinido (NaN). */
     public static RuntimeError notRepresentable(int line) {
         return new RuntimeError("Resultado no representable: la cuenta con double se desborda "
