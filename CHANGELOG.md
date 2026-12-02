@@ -267,6 +267,7 @@ Reglas:
 - Quitar las skills de terceros "caveman" y sus copias duplicadas. (Federico Dobal, 2026-09-18)
 
 ### Documentación
+- Capturas de la guía con la tecla F5 nueva del botón Ejecutar: la barra, la pantalla completa, el primer programa y el deadlock. (Federico Dobal, 2026-12-02)
 - Guía: páginas del panel de monitores (vectores de monitores y su selector, topes de las listas, nombres largos), de la línea de tiempo (cartel con un clic, columna de nombres ajustable) y de los procedimientos que las usan; captura nueva del selector y capturas regeneradas con el ejemplo del banco actual y los nombres nuevos de las zonas. (Federico Dobal, 2026-11-19)
 - Guía alineada con el material de la cátedra (`docs/clases-materia/`), que pasa a ser la fuente de verdad del proyecto en lugar del resumen de `docs/monitores/`: se usan sus términos (*deadlock*, *busy waiting*, *passing the condition*, variables condición privadas, proceso dormido); la espera con `while` deja de presentarse como regla absoluta y se explica cuándo un `if` es correcto y cuándo falla; la tabla de notación se corrige (la equivalencia de `insertar` atendía primero al más joven). Páginas nuevas: Constantes; ADR 0009 (constantes del programa) y 0010 (orden de la `ColaOrdenada`). La página de diagnóstico pasa a `/operacion/deadlock`. Capturas regeneradas con los ejemplos nuevos. (Federico Dobal, 2026-11-18)
 - Capturas de la guía regeneradas con el botón de ampliar de la línea de tiempo y la tabla de variables nueva. (Federico Dobal, 2026-11-17)
