@@ -307,6 +307,7 @@ Reglas:
   (Federico Dobal, 2026-09-23)
 
 ### Interno
+- La versión de Node queda fijada en 20, la del CI: `.nvmrc` en la raíz y `engines` en `frontend/package.json`. (Federico Dobal, 2026-12-02)
 - ESLint revisa también los scripts de la raíz (`scripts/*.mjs`, como Node puro) con `npm run lint:scripts`, que forma parte de `npm run lint`. (Federico Dobal, 2026-12-02)
 - Pruebas de punta a punta de la interfaz (`npm run e2e`): 14 flujos en un Chrome sin ventana sobre el simulador compilado, sin dependencias nuevas, con el tema del sistema claro u oscuro. `scripts/navegador.mjs` busca Chrome en macOS, Linux y Windows y lo maneja por tuberías, así que corre con Node 20; lo comparten `capturas.mjs` y `desborde.mjs`. (Federico Dobal, 2026-12-02)
 - Corredor de casos (`node scripts/casos.mjs`): cada `.mon` de `casos/` declara qué tiene que pasar (`espera:`, `siempre:`, `final:`, `salida:`, `constantes:`, `defecto:`) y se corre con muchas semillas y las dos políticas de turnos sobre el motor compilado. Una falla informa la semilla, el comando para repetirla y un enlace que la abre en el simulador. Trae cinco casos de la Explicación 3 y corre también los ejemplos del menú. Sale de la segunda auditoría. (Federico Dobal, 2026-12-02)
