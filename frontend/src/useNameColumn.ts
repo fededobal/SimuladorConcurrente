@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { clampNameWidth } from './timelineLayout';
+import { clampNameWidth, nameWidthRange } from './timelineLayout';
 
 /** Cuanto cambia el ancho con cada flecha del teclado, en px. */
 const KEY_STEP = 16;
@@ -26,6 +26,7 @@ export function useNameColumn(auto: number, available: number): NameColumn {
   const [dragging, setDragging] = useState(false);
   const drag = useRef<{ from: number; width: number } | null>(null);
   const width = clampNameWidth(chosen ?? auto, available);
+  const range = nameWidthRange(available);
 
   const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     if (e.button !== 0) return;
@@ -53,6 +54,8 @@ export function useNameColumn(auto: number, available: number): NameColumn {
     'aria-orientation': 'vertical',
     'aria-label': 'Cambiar el ancho de la columna de nombres',
     'aria-valuenow': width,
+    'aria-valuemin': range.min,
+    'aria-valuemax': range.max,
     title: 'Arrastrar para cambiar el ancho de los nombres (doble clic: ancho automático)',
     tabIndex: 0,
     onPointerDown,

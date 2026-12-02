@@ -347,9 +347,15 @@ const TESTS = [
     const app = await open();
     const handles = await app.evaluate(`[...document.querySelectorAll('[role=separator][tabindex="0"]')].map((s) => ({
       label: s.getAttribute('aria-label'), now: s.getAttribute('aria-valuenow'),
+      min: s.getAttribute('aria-valuemin'), max: s.getAttribute('aria-valuemax'),
     }))`);
     assert.ok(handles.length >= 2);
-    for (const handle of handles) assert.match(handle.now ?? '', /^\d+$/, `${handle.label} informa su valor`);
+    for (const handle of handles) {
+      assert.match(handle.now ?? '', /^\d+$/, `${handle.label} informa su valor`);
+      // el valor, el mínimo y el máximo: un lector de pantalla dice cuánto falta para cada borde
+      assert.ok(Number(handle.min) <= Number(handle.now) && Number(handle.now) <= Number(handle.max),
+        `${handle.label} informa su mínimo y su máximo (${handle.min} ≤ ${handle.now} ≤ ${handle.max})`);
+    }
 
     const read = () => app.evaluate(`(() => {
       const s = document.querySelector('[role=separator][aria-label="Cambiar el ancho del inspector"]');

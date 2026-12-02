@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { VisibleState } from './processStates';
 import type { TimelineColumn } from './timeline';
 import {
-  cardPosition, clampNameWidth, labelsOf, NAME_W_MAX, NAME_W_MIN, ownerSegmentsOf, segmentsOf, visibleRows,
+  cardPosition, clampNameWidth, labelsOf, nameWidthRange, NAME_W_MAX, NAME_W_MIN, ownerSegmentsOf, segmentsOf, visibleRows,
 } from './timelineLayout';
 
 function column(instant: number, state: VisibleState, where: string | null, owner: number | null): TimelineColumn {
@@ -93,6 +93,18 @@ describe('visibleRows', () => {
     expect(range.first).toBe(0);
     expect(range.end).toBeGreaterThan(10);
     expect(range.end).toBeLessThan(100);
+  });
+});
+
+describe('nameWidthRange', () => {
+  it('isTheRangeThatClampNameWidthApplies', () => {
+    expect(nameWidthRange(400)).toEqual({ min: NAME_W_MIN, max: 240 });
+    expect(nameWidthRange(3000)).toEqual({ min: NAME_W_MIN, max: NAME_W_MAX });
+    expect(nameWidthRange(0)).toEqual({ min: NAME_W_MIN, max: NAME_W_MAX });
+  });
+
+  it('neverHasAMaximumBelowTheMinimum', () => {
+    expect(nameWidthRange(180)).toEqual({ min: NAME_W_MIN, max: NAME_W_MIN });
   });
 });
 

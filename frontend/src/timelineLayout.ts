@@ -118,15 +118,20 @@ export const NAME_W_AUTO_MAX = 300;
 const MIN_GRID = 160;
 
 /**
- * El ancho pedido para la columna de nombres llevado a sus limites: ni tan angosta que no
- * se lea nada, ni tan ancha que no queden instantes a la vista.
+ * Límites del ancho de la columna de nombres: ni tan angosta que no se lea nada, ni tan
+ * ancha que no queden instantes a la vista. Los informa también el asa que la cambia.
  *
  * @param available ancho visible de la linea de tiempo, en px (0 si todavia no se midio)
  */
-export function clampNameWidth(width: number, available: number): number {
+export function nameWidthRange(available: number): { min: number; max: number } {
   const room = available > 0 ? available - MIN_GRID : NAME_W_MAX;
-  const max = Math.max(NAME_W_MIN, Math.min(NAME_W_MAX, room));
-  return Math.round(Math.min(Math.max(width, NAME_W_MIN), max));
+  return { min: NAME_W_MIN, max: Math.round(Math.max(NAME_W_MIN, Math.min(NAME_W_MAX, room))) };
+}
+
+/** El ancho pedido para la columna de nombres llevado a sus límites ({@link nameWidthRange}). */
+export function clampNameWidth(width: number, available: number): number {
+  const { min, max } = nameWidthRange(available);
+  return Math.round(Math.min(Math.max(width, min), max));
 }
 
 // --- cartel del instante ---
