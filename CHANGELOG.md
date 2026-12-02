@@ -81,6 +81,7 @@ Reglas:
   en orden de llegada. (Federico Dobal, 2026-09-23)
 
 ### Cambiado
+- El JavaScript del simulador se publica en tres archivos (React, motor e interfaz): después de una publicación, quien ya lo usó baja solo la interfaz, 46 kB comprimidos en lugar de 180. (Federico Dobal, 2026-12-02)
 - Inspector: el botón de su esquina lo amplía como a la línea de tiempo: queda más ancho y a toda la altura, delante de la línea de tiempo, que sigue a la vista debajo del editor, hasta volverlo a su lugar con el mismo botón o con Escape. Antes solo se ensanchaba y la línea de tiempo lo cortaba por abajo. (Federico Dobal, 2026-11-19)
 - Línea de tiempo: al pasar el mouse por un instante el puntero cambia a la mano y la columna se resalta más, sin ningún texto emergente; lo que pasó se lee en el cartel que abre el clic. (Federico Dobal, 2026-11-19)
 - Línea de tiempo: el cartel de un instante aparece al hacer clic en él, no al pasar el mouse, y acompaña al puntero corrido hacia un costado, así no tapa lo que se está mirando; se cierra con otro clic en el mismo instante o con Escape. Pasar el mouse solo resalta la columna. (Federico Dobal, 2026-11-19)
