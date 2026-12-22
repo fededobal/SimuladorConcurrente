@@ -42,6 +42,8 @@ interface Props {
   readonly onPause: () => void;
   readonly onStep: (processId?: number) => void;
   readonly onPrepare: () => void;
+  /** Marca o desmarca al proceso como el proximo en entrar al monitor por el que compite. */
+  readonly onChooseEntrant: (processId: number) => void;
   readonly onStop: () => void;
   readonly onReplay: () => void;
   readonly onSpeed: (speed: number) => void;
@@ -83,7 +85,7 @@ export function TopBar(p: Props) {
           <SkipForward size={14} /> Paso
         </button>
         <StepMenu className={`btn ${s.caret}`} processes={p.processes} disabled={p.running}
-          onOpen={p.onPrepare} onStep={p.onStep} />
+          onOpen={p.onPrepare} onStep={p.onStep} onChooseEntrant={p.onChooseEntrant} />
         <span className={s.sep} aria-hidden="true" />
         <button className="btn btn-icono" onClick={p.onStop} disabled={!p.active}
           aria-label="Detener" title="Detener y volver al principio del programa (Shift+F5)">

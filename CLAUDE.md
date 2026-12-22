@@ -76,7 +76,8 @@ Decisiones vigentes: *signal and continue* en monitores; la espera se puede escr
 `while` o con `if` (el `if` falla a propósito cuando otro se adelanta al despertado); un
 instante puede avanzar varios procesos (`ADVANCE_PROBABILITY`); no hay variables globales,
 y las cantidades como `N` son constantes del compilador (`#define N 5`, ADR 0009); al
-liberarse un monitor entra uno de la cola al azar (ADR 0006); llamadas cerradas entre
+liberarse un monitor entra uno de la cola al azar, salvo que el usuario haya elegido cuál
+desde el menú de Paso (ADR 0006 y 0011); llamadas cerradas entre
 monitores (ADR 0007); `delay` se mide en instantes (ADR 0008); una `ColaOrdenada` ordena de
 menor a mayor o, con `desc`, de mayor a menor (ADR 0010); tipos controlados al compilar
 (solo `int`→`double` y número→`text`); el azar sale de `vm/SeededRandom` para que la JVM y

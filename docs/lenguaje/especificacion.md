@@ -239,14 +239,14 @@ Precedencia (de menor a mayor): `or` → `and` → `not` → comparación → `+
 - **Un instante = un turno del scheduler.** Con la política `random`, cada proceso listo
   entra al turno con probabilidad `ADVANCE_PROBABILITY` (80 %) y al menos uno avanza; con
   `round-robin`, avanzan todos los listos, por turno. Cada proceso del turno ejecuta una
-  sentencia observable. El núcleo permite además avanzar un único proceso elegido, que la
-  interfaz todavía no ofrece.
+  sentencia observable. El usuario puede además avanzar un único proceso elegido.
 - **Exclusión mutua implícita:** a lo sumo un proceso dentro de cada monitor.
   - `Monitor.op(args)` con el monitor libre: el proceso entra y ejecuta el cuerpo.
   - Con el monitor ocupado: el proceso queda en la cola de entrada, compitiendo.
   - Al liberarse el monitor (retorno, `wait`, llamada a otro monitor o error), un proceso de
     la cola de entrada, elegido al azar, lo toma en ese mismo instante y el resto sigue
-    esperando. No se respeta el orden de llegada.
+    esperando. No se respeta el orden de llegada. Si el usuario marcó de antemano a uno de
+    la cola, entra ese en lugar del sorteo (ADR 0011).
   - Al retornar del procedure: se copian los `out` y se libera el monitor.
   - Llamada desde un procedure de A a un procedure de B: el proceso conserva A, entra a B
     (o espera en su cola de entrada) y, si hace `wait` en B, libera solo B. Al retornar

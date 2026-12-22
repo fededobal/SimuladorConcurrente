@@ -1,79 +1,79 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #63ec55175c2b9df1
-step 1 ENTER P[4]: entra a M.f | BLOCKED P[1]: espera para entrar a M.f | BLOCKED P[2]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #1dab2540243d9af1
-step 2 ERROR P[4]: error de ejecución - Índice 4 fuera de rango para 'a' (tamaño 3) | RELEASE P[4]: libera M al terminar con error | ENTER P[1]: entra a M.f | BLOCKED P[3]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #b35c920af24b6cef
-step 3 ASSIGN P[1]: a[1] = 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #317d72e38427d3b2
-step 4 RETURN P[1]: retorna de M.f, libera el monitor | ENTER P[3]: entra a M.f | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #7833694b4a7e779c
-step 5 TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #1c9c8446ed705f1e
-step 6 ERROR P[3]: error de ejecución - Índice 3 fuera de rango para 'a' (tamaño 3) | RELEASE P[3]: libera M al terminar con error | ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #4e9237f7a9117395
-step 7 ASSIGN P[2]: a[2] = 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #04fc3dfbb0ef8f9c
-step 8 RETURN P[2]: retorna de M.f, libera el monitor | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #2ed492ac11c40dfc
-step 9 TERMINATED P[2]: termina | {"finished":true,"deadlock":false,"instant":9,"waiting":false} #b0940e555347cdf2
-state #68b968435c0c18b1
+create {"finished":false,"deadlock":false} #473bca3c7df0e7bb
+step 1 ENTER P[4]: entra a M.f | BLOCKED P[1]: espera para entrar a M.f | BLOCKED P[2]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #b02a71d5ba1cd766
+step 2 ERROR P[4]: error de ejecución - Índice 4 fuera de rango para 'a' (tamaño 3) | RELEASE P[4]: libera M al terminar con error | ENTER P[1]: entra a M.f | BLOCKED P[3]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #28388130cbd2047e
+step 3 ASSIGN P[1]: a[1] = 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #e39711af121e133c
+step 4 RETURN P[1]: retorna de M.f, libera el monitor | ENTER P[3]: entra a M.f | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #2edd7ebdb39d4511
+step 5 TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #aabf3e3e14591691
+step 6 ERROR P[3]: error de ejecución - Índice 3 fuera de rango para 'a' (tamaño 3) | RELEASE P[3]: libera M al terminar con error | ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #9cf81c3dad77f582
+step 7 ASSIGN P[2]: a[2] = 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #ea7226d2badde2b4
+step 8 RETURN P[2]: retorna de M.f, libera el monitor | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #a691f82ebabd7529
+step 9 TERMINATED P[2]: termina | {"finished":true,"deadlock":false,"instant":9,"waiting":false} #a68b79cf11da2237
+state #be28656f7637c9e6
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #cac8363e8d470797
-step 1 #482fee03eaab1960
-step 2 #68da7afae18e35ba
-step 3 #ccc5cf14fcc5d16f
-step 4 #a0591485217212ab
-step 5 #4fb06f6a5f1f57e0
-step 6 #4a629d3f9dfe308f
-step 7 #dafe252fc725d29d
-step 8 #75a74bec3602636a
-state #116d819e8c7f0537
+create {"finished":false,"deadlock":false} #f7da7ddfdd45eaff
+step 1 #0a5efaaae5cd42c7
+step 2 #f846c8bf5e34241b
+step 3 #3d40e1f4f787abf8
+step 4 #2f4c456def19872d
+step 5 #7c66b8bcc9b625d3
+step 6 #4f779b3d3fb99d8a
+step 7 #3608a71dbd38ee87
+step 8 #790c4883e1164d77
+state #14a2577040902db8
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #9f86ec19ca118e32
-step 1 #00191bf86f1f61d4
-step 2 #62bbac70d4d8c040
-step 3 #afdd46a6b6a6bd95
-step 4 #58771c8b434576dd
-step 5 #4e683abbc433899a
-step 6 #5519167796c04507
-step 7 #04fc3dfbb0ef8f9c
-step 8 #2ed492ac11c40dfc
-step 9 #b0940e555347cdf2
-state #c514f2076e46b60f
+create {"finished":false,"deadlock":false} #26ceaf2338de51d1
+step 1 #430dc93b00276e1e
+step 2 #2839e754265e0574
+step 3 #049490e0d67db474
+step 4 #39094a9f78b2d2ec
+step 5 #81b65aab7710ca9b
+step 6 #4b09c897d82719e7
+step 7 #ea7226d2badde2b4
+step 8 #a691f82ebabd7529
+step 9 #a68b79cf11da2237
+state #b8726b45c5a7c86b
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #63ec55175c2b9df1
-step 1 ENTER P[1]: entra a M.f | BLOCKED P[2]: espera para entrar a M.f | BLOCKED P[3]: espera para entrar a M.f | BLOCKED P[4]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #d04cc18f29203dcc
-step 2 ASSIGN P[1]: a[1] = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #3c3d9d575ff3df86
-step 3 RETURN P[1]: retorna de M.f, libera el monitor | ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #3952797abc4a40b8
-step 4 ASSIGN P[2]: a[2] = 1 | TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #533b4ba3d6ff49b6
-step 5 RETURN P[2]: retorna de M.f, libera el monitor | ENTER P[4]: entra a M.f | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #13abd93024275cf5
-step 6 ERROR P[4]: error de ejecución - Índice 4 fuera de rango para 'a' (tamaño 3) | RELEASE P[4]: libera M al terminar con error | ENTER P[3]: entra a M.f | TERMINATED P[2]: termina | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #bfe4e43b535665cf
-step 7 ERROR P[3]: error de ejecución - Índice 3 fuera de rango para 'a' (tamaño 3) | RELEASE P[3]: libera M al terminar con error | {"finished":true,"deadlock":false,"instant":7,"waiting":false} #508d85ef386d05c5
-state #4b5538b302cafb6d
+create {"finished":false,"deadlock":false} #473bca3c7df0e7bb
+step 1 ENTER P[1]: entra a M.f | BLOCKED P[2]: espera para entrar a M.f | BLOCKED P[3]: espera para entrar a M.f | BLOCKED P[4]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #6722c0e0ac6109ee
+step 2 ASSIGN P[1]: a[1] = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #4b844d637e88b6d5
+step 3 RETURN P[1]: retorna de M.f, libera el monitor | ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #ff7bec2a15d6fc04
+step 4 ASSIGN P[2]: a[2] = 1 | TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #aa85cba265bf18a2
+step 5 RETURN P[2]: retorna de M.f, libera el monitor | ENTER P[4]: entra a M.f | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #9a94784d1c6c2e69
+step 6 ERROR P[4]: error de ejecución - Índice 4 fuera de rango para 'a' (tamaño 3) | RELEASE P[4]: libera M al terminar con error | ENTER P[3]: entra a M.f | TERMINATED P[2]: termina | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #41fb3c305d78dc10
+step 7 ERROR P[3]: error de ejecución - Índice 3 fuera de rango para 'a' (tamaño 3) | RELEASE P[3]: libera M al terminar con error | {"finished":true,"deadlock":false,"instant":7,"waiting":false} #d2fb63e5b82ab5f1
+state #c3f8210d80c91848
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #cac8363e8d470797
-step 1 #d04cc18f29203dcc
-step 2 #3c3d9d575ff3df86
-step 3 #3952797abc4a40b8
-step 4 #533b4ba3d6ff49b6
-step 5 #d6aa1a71e1e46427
-step 6 #0f178af37ac8a56c
-step 7 #8cdcf3219d7b1567
-state #0dbfe8a4a0162f4b
+create {"finished":false,"deadlock":false} #f7da7ddfdd45eaff
+step 1 #6722c0e0ac6109ee
+step 2 #4b844d637e88b6d5
+step 3 #ff7bec2a15d6fc04
+step 4 #aa85cba265bf18a2
+step 5 #99967a37ca2afc6b
+step 6 #29b02f5723e76798
+step 7 #f8f10a203f864778
+state #ad67c1cd09d6abeb
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #9f86ec19ca118e32
-step 1 #d04cc18f29203dcc
-step 2 #3c3d9d575ff3df86
-step 3 #bc06b0d26cff592c
-step 4 #fa60e50e27d96d67
-step 5 #10f12faa11107a61
-step 6 #4f040caf9e2e83da
-step 7 #2a171228e550c0d2
-state #ca0375f8560d7016
+create {"finished":false,"deadlock":false} #26ceaf2338de51d1
+step 1 #6722c0e0ac6109ee
+step 2 #4b844d637e88b6d5
+step 3 #8116bd93bfbeb3e3
+step 4 #b72467c3eb4fb510
+step 5 #242eae9c789b3394
+step 6 #f6e00a3b1bcf0784
+step 7 #8cc7cf45d901493f
+state #863dba3073c73e7d
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #63ec55175c2b9df1
-step 1 ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #35ff8723832aed9a
-step 2 BLOCKED P[3]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #3abe30a326bc8e31
-step 3 BLOCKED P[4]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #499357009053e458
-step 4 BLOCKED P[1]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #4268d749ff683228
-step 5 ASSIGN P[2]: a[2] = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #8eb23cf450d7536b
-step 6 RETURN P[2]: retorna de M.f, libera el monitor | ENTER P[4]: entra a M.f | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #de6aa5d0a7986e6e
-step 7 ERROR P[4]: error de ejecución - Índice 4 fuera de rango para 'a' (tamaño 3) | RELEASE P[4]: libera M al terminar con error | ENTER P[3]: entra a M.f | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #262366fd99651de3
-step 8 TERMINATED P[2]: termina | ERROR P[3]: error de ejecución - Índice 3 fuera de rango para 'a' (tamaño 3) | RELEASE P[3]: libera M al terminar con error | ENTER P[1]: entra a M.f | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #59f81bb20cb28adb
-step 9 ASSIGN P[1]: a[1] = 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #9d83b55964c16710
-step 10 RETURN P[1]: retorna de M.f, libera el monitor | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #71fc624992b5f04b
-step 11 TERMINATED P[1]: termina | {"finished":true,"deadlock":false,"instant":11,"waiting":false} #abe2dc8e6619bb06
-state #1a9c272820ebf4a2
+create {"finished":false,"deadlock":false} #473bca3c7df0e7bb
+step 1 ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #c085b0e7298de39a
+step 2 BLOCKED P[3]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #cccd4b403338c473
+step 3 BLOCKED P[4]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #6661f633fe3fc3ee
+step 4 BLOCKED P[1]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #4ec2c02de898d95a
+step 5 ASSIGN P[2]: a[2] = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #5613bd643514991f
+step 6 RETURN P[2]: retorna de M.f, libera el monitor | ENTER P[4]: entra a M.f | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #9395f95cc8b81d03
+step 7 ERROR P[4]: error de ejecución - Índice 4 fuera de rango para 'a' (tamaño 3) | RELEASE P[4]: libera M al terminar con error | ENTER P[3]: entra a M.f | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #d5217d96a6bd055b
+step 8 TERMINATED P[2]: termina | ERROR P[3]: error de ejecución - Índice 3 fuera de rango para 'a' (tamaño 3) | RELEASE P[3]: libera M al terminar con error | ENTER P[1]: entra a M.f | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #5386d65c48a06351
+step 9 ASSIGN P[1]: a[1] = 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #b5346b828461f7a8
+step 10 RETURN P[1]: retorna de M.f, libera el monitor | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #d2346c352b42cf19
+step 11 TERMINATED P[1]: termina | {"finished":true,"deadlock":false,"instant":11,"waiting":false} #e96cb1987b5733cd
+state #0b2934d74d275343

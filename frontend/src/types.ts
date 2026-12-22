@@ -54,6 +54,8 @@ export interface ProcessView {
   holding: string[];
   /** Instantes que le quedan demorado por un delay (0: sigue en el proximo), o null si no lo esta. */
   delayRemaining: number | null;
+  /** true si el usuario lo eligio para entrar primero al monitor por el que compite (ADR 0011). */
+  chosenToEnter: boolean;
 }
 
 export interface OutputLine {
@@ -83,6 +85,14 @@ export interface LogEntry {
 export interface SimulationCreated {
   id: string;
   seed: number;
+  snapshot: Snapshot;
+  finished: boolean;
+  deadlock: boolean;
+}
+
+/** Respuesta de elegir quien entra al monitor: el estado con la eleccion, en el mismo instante. */
+export interface EntrantChoice {
+  instant: number;
   snapshot: Snapshot;
   finished: boolean;
   deadlock: boolean;

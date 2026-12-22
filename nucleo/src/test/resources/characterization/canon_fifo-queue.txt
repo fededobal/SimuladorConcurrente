@@ -1,255 +1,255 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #c96db4a51e06477a
-step 1 ENTER Prod: entra a BufferN.poner | BLOCKED Cons: espera para entrar a BufferN.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #83c4a2993a1798fe
-step 2 PUSH Prod: push(items, 10) | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #2575acf193e03917
-step 3 SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #f000d28961f31917
-step 4 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #5f15a40725f138ea
-step 5 ASSIGN Prod: i++ => 2 | DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #9228f4c65e15ae5d
-step 6 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 10 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #d7178e9fc213dcbc
-step 7 ASSIGN Cons: suma = 10 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #31ba4838d44162b1
-step 8 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #ffc2324044215cad
-step 9 PUSH Prod: push(items, 20) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #c853d3a76e498cc9
-step 10 ASSIGN Cons: i++ => 2 | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #49c51729ba9c583b
-step 11 RETURN Prod: retorna de BufferN.poner, libera el monitor | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #d4028587e79455f7
-step 12 ENTER Cons: entra a BufferN.sacar | ASSIGN Prod: i++ => 3 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #96b7fb18cc945d6d
-step 13 DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #087e1917b45edb0d
-step 14 POP Cons: pop(items) => 20 | BLOCKED Prod: espera para entrar a BufferN.poner | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #abfd770e540617c3
-step 15 ASSIGN Cons: suma = 30 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #5db770745e6ded65
-step 16 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #2f4e88f85bbb4643
-step 17 PUSH Prod: push(items, 30) | ASSIGN Cons: i++ => 3 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #55205c3d92e92a1e
-step 18 BLOCKED Cons: espera para entrar a BufferN.sacar | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #f62f77b9d827ab64
-step 19 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #c4c1d92068ac9fff
-step 20 ASSIGN Prod: i++ => 4 | DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #15910d7c05da7f11
-step 21 POP Cons: pop(items) => 30 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #b46e76f180787165
-step 22 BLOCKED Prod: espera para entrar a BufferN.poner | ASSIGN Cons: suma = 60 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #7d35a31afbbcaa69
-step 23 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #dda2988bc631839e
-step 24 ASSIGN Cons: i++ => 4 | PUSH Prod: push(items, 40) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #b1444b5ccfa9da4e
-step 25 SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | BLOCKED Cons: espera para entrar a BufferN.sacar | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #89a68609d9664e5f
-step 26 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #847b0bf132eefcb2
-step 27 DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #2580ecaad258b6cd
-step 28 POP Cons: pop(items) => 40 | ASSIGN Prod: i++ => 5 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #72093b38fdf18e2b
-step 29 TERMINATED Prod: termina | ASSIGN Cons: suma = 100 | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #e480d64dece7a5bf
-step 30 RETURN Cons: retorna de BufferN.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #078eea0a615296b8
-step 31 ASSIGN Cons: i++ => 5 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #ab9c9c69c13481c9
-step 32 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":32,"waiting":false} #8f8568fbe11e129b
-state #4f1a8b99804f4d35
+create {"finished":false,"deadlock":false} #fd2f1f4cbc6ab56c
+step 1 ENTER Prod: entra a BufferN.poner | BLOCKED Cons: espera para entrar a BufferN.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #66905fdb05341270
+step 2 PUSH Prod: push(items, 10) | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #58d62a672565e185
+step 3 SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #b745828a887914bd
+step 4 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #cc3513722328faf6
+step 5 ASSIGN Prod: i++ => 2 | DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #d64dba5c3076d9e7
+step 6 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 10 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #2107a478cc056bc5
+step 7 ASSIGN Cons: suma = 10 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #18a17a2ced28de81
+step 8 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #509c12649e492f51
+step 9 PUSH Prod: push(items, 20) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #f2ee44f22a763d81
+step 10 ASSIGN Cons: i++ => 2 | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #ff3518c7cec740a3
+step 11 RETURN Prod: retorna de BufferN.poner, libera el monitor | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #3314a42c0cf5183e
+step 12 ENTER Cons: entra a BufferN.sacar | ASSIGN Prod: i++ => 3 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #6f4a333fdf11ef52
+step 13 DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #65d0a6aae686483e
+step 14 POP Cons: pop(items) => 20 | BLOCKED Prod: espera para entrar a BufferN.poner | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #2afd33dc8893f359
+step 15 ASSIGN Cons: suma = 30 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #5ccaf384c6551339
+step 16 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #ebb0024b5c71924a
+step 17 PUSH Prod: push(items, 30) | ASSIGN Cons: i++ => 3 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #d306c2f4179ceb75
+step 18 BLOCKED Cons: espera para entrar a BufferN.sacar | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #1aeefd4544d221d7
+step 19 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #7f711ec695f750e6
+step 20 ASSIGN Prod: i++ => 4 | DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #142ccb61aada07e4
+step 21 POP Cons: pop(items) => 30 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #2f9896f063f25700
+step 22 BLOCKED Prod: espera para entrar a BufferN.poner | ASSIGN Cons: suma = 60 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #257bc84d1768cb1a
+step 23 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #6e146edb4d4ca23a
+step 24 ASSIGN Cons: i++ => 4 | PUSH Prod: push(items, 40) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #94c939df6875085f
+step 25 SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | BLOCKED Cons: espera para entrar a BufferN.sacar | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #f789c6fe2f8c7994
+step 26 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #dea9c51e77beada4
+step 27 DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #2bb856a98dfc6aa6
+step 28 POP Cons: pop(items) => 40 | ASSIGN Prod: i++ => 5 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #6af03a7f23e93f84
+step 29 TERMINATED Prod: termina | ASSIGN Cons: suma = 100 | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #3fe85e959e5dc00b
+step 30 RETURN Cons: retorna de BufferN.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #71575df33e7296e9
+step 31 ASSIGN Cons: i++ => 5 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #f0b07096d5b6246a
+step 32 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":32,"waiting":false} #3a16ed155c42027b
+state #d97d4f5ba0e7be94
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #633ec0b1ffc5304e
-step 1 #43ce7443ef17c938
-step 2 #618bef958d1d498d
-step 3 #c52c21c352d0cb16
-step 4 #b93dca41a92e8b93
-step 5 #5589d4b833c503ba
-step 6 #c779eab987d974bc
-step 7 #acab75ac2da385b1
-step 8 #5fb6cb32c8ea0d18
-step 9 #51fdc6e043e0812f
-step 10 #d3653ce148286504
-step 11 #189854fefa301ab5
-step 12 #bec676f3f93e5911
-step 13 #5505b967304a1bef
-step 14 #76ad708ad075bde8
-step 15 #3eb38abcb95bd676
-step 16 #ccf0ffc3074b2e43
-step 17 #e915756aad44abcd
-step 18 #9b1624ea4c733484
-step 19 #e30b33407154b851
-step 20 #3da9079e058fbcd5
-step 21 #edae66a85ef9b08c
-step 22 #746ceb5ceed2fcf1
-step 23 #6d577caf01653662
-step 24 #132afecd1c160a3a
-step 25 #7db6dae7ff2e439b
-step 26 #4d9aa07e97c8fbaa
-step 27 #d76f92a6ad7e2a73
-step 28 #d03f4e29c477b938
-step 29 #59bfe64ee027de8c
-step 30 #64e8687b63deab2f
-step 31 #e5b7878b035dc2da
-step 32 #2b40113854315872
-step 33 #752c62e6715b4219
-step 34 #096a15fb94d0d1e9
-step 35 #6f16480598f9ac10
-step 36 #c187cad325fc0a94
-state #55255d271c626cf7
+create {"finished":false,"deadlock":false} #836f62b1736cb70b
+step 1 #664a75527a9bf252
+step 2 #bbe75e3f27a5e0a1
+step 3 #0fccfe18b54a30a1
+step 4 #76616340a5f6f295
+step 5 #06fa827432a8fc9c
+step 6 #04664007983adddd
+step 7 #92191602e8b4a023
+step 8 #7c04209e9d3ae12a
+step 9 #1b91cf27230ce755
+step 10 #6e9799edad548722
+step 11 #c83ee7a9ab701d3b
+step 12 #4260483095e9b961
+step 13 #95c690cb34344c37
+step 14 #66ee1eae3e98188b
+step 15 #ca5dff83394819e0
+step 16 #22589ee27bfbb273
+step 17 #e518a1256dec69c0
+step 18 #cc220e9bef48d48a
+step 19 #2778ab4416c35902
+step 20 #bc2a76e7b5418547
+step 21 #405d72bd97092805
+step 22 #b1d734393ec9176a
+step 23 #5f9b6b99f7bf874c
+step 24 #7529e6c216199ac0
+step 25 #b11946b4a3bb6356
+step 26 #235b00cef758ba2a
+step 27 #b5e5537447565a4d
+step 28 #88dcacd656599020
+step 29 #28eec1a686fafbdf
+step 30 #d4160e0f12d92f47
+step 31 #65e1dda771baea79
+step 32 #81f2f03f0f07945b
+step 33 #c999d0394f541dab
+step 34 #9deb908ab2031030
+step 35 #9e8febdf8453dafa
+step 36 #c484d7b867e864d1
+state #ab8301600227539e
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #75e0752866cfa121
-step 1 #83c4a2993a1798fe
-step 2 #2575acf193e03917
-step 3 #f000d28961f31917
-step 4 #5f15a40725f138ea
-step 5 #9228f4c65e15ae5d
-step 6 #568c8ac6a56abdd3
-step 7 #6da0d969d9a1a2d5
-step 8 #adba833d53858690
-step 9 #ba667f4a4ad67ed7
-step 10 #ffe3e80ca11b3331
-step 11 #0e945ea01f74f4de
-step 12 #2df17e2fc21e73f1
-step 13 #d393179bfd266d3d
-step 14 #1a070ce0b379ca5f
-step 15 #62f1148bf9ba1f09
-step 16 #6b3d42233756ad3d
-step 17 #e9c0ba7d748160e1
-step 18 #744d2125d7a0e57c
-step 19 #0c144c81b937d910
-step 20 #faeac9e5cdd452bd
-step 21 #3375707977c1c89e
-step 22 #9041950e67311743
-step 23 #3c0b90b2de706729
-step 24 #605c5a8affa1f6ae
-step 25 #c1d717e110039f7f
-step 26 #b7c6c616a8e77b75
-step 27 #68be3f606af1ce23
-step 28 #f993995a59a88483
-step 29 #e36f462760cec4c7
-step 30 #20209c6aed82900b
-step 31 #341219a386819eda
-step 32 #5bedcf6cdbfe1029
-step 33 #20b2e5ee6854f221
-step 34 #1d49aac8d342fca8
-state #d98729e409e01129
+create {"finished":false,"deadlock":false} #2a36591e3ec4da17
+step 1 #66905fdb05341270
+step 2 #58d62a672565e185
+step 3 #b745828a887914bd
+step 4 #cc3513722328faf6
+step 5 #d64dba5c3076d9e7
+step 6 #903f05ac4af18345
+step 7 #f1bcfade91e84f64
+step 8 #bbc947290ed360bc
+step 9 #ce9f32ceae898186
+step 10 #7f254afe672c5b61
+step 11 #97b5b0125773cf09
+step 12 #6c8773002d1428f4
+step 13 #42a0afae088cee6f
+step 14 #fa1cb6d7f7edcc9e
+step 15 #789fe4995ee63901
+step 16 #cc170d2077f8c68f
+step 17 #cc460f864ef01be5
+step 18 #e8427c8a0c40cd35
+step 19 #4ffac572491e2caa
+step 20 #c7a4f6cd29d4712c
+step 21 #7742b12f72ead151
+step 22 #44ffdedb3b4c82a6
+step 23 #70f72c2839381701
+step 24 #4d3e746834b8c213
+step 25 #2dfa098c525834e7
+step 26 #fe5e86084bfc2812
+step 27 #00150a5e38793d87
+step 28 #aa775371309fa6c8
+step 29 #1ba36af6d35dcda0
+step 30 #f300960eef43938b
+step 31 #c115478fe347f342
+step 32 #78095db351ae0c03
+step 33 #7ed4f79032a9151f
+step 34 #d87134bded483624
+state #f2d3098b4fb28c4a
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #c96db4a51e06477a
-step 1 ENTER Prod: entra a BufferN.poner | BLOCKED Cons: espera para entrar a BufferN.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #83c4a2993a1798fe
-step 2 PUSH Prod: push(items, 10) | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #2575acf193e03917
-step 3 SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #f000d28961f31917
-step 4 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #5f15a40725f138ea
-step 5 DECL Cons: int x = 0 | ASSIGN Prod: i++ => 2 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #efd119141bce82e9
-step 6 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 10 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #d7178e9fc213dcbc
-step 7 ASSIGN Cons: suma = 10 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #31ba4838d44162b1
-step 8 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #ffc2324044215cad
-step 9 PUSH Prod: push(items, 20) | ASSIGN Cons: i++ => 2 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #3b400742cea96278
-step 10 BLOCKED Cons: espera para entrar a BufferN.sacar | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #e1cf348ce250f9a4
-step 11 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #45d7b3012d696cc7
-step 12 DECL Cons: int x = 0 | ASSIGN Prod: i++ => 3 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #cca47568887827e9
-step 13 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 20 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #2c3f5b6589b466e4
-step 14 ASSIGN Cons: suma = 30 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #d7f33b36358717a8
-step 15 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #8bc745384853daaa
-step 16 PUSH Prod: push(items, 30) | ASSIGN Cons: i++ => 3 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #cb5599554a9b97f1
-step 17 BLOCKED Cons: espera para entrar a BufferN.sacar | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #c1a8897a733136d5
-step 18 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #0cc3f6a760d7f938
-step 19 DECL Cons: int x = 0 | ASSIGN Prod: i++ => 4 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #3f982c0bc068880a
-step 20 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 30 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #fc17ace0a22ccd9b
-step 21 ASSIGN Cons: suma = 60 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #01c4e77d919eb7ec
-step 22 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #3dcf85c5a265d186
-step 23 PUSH Prod: push(items, 40) | ASSIGN Cons: i++ => 4 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #5edee8553e8d74d5
-step 24 BLOCKED Cons: espera para entrar a BufferN.sacar | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #c0f73d4d86748589
-step 25 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #087e235405538088
-step 26 DECL Cons: int x = 0 | ASSIGN Prod: i++ => 5 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #b5e7944566652e53
-step 27 TERMINATED Prod: termina | POP Cons: pop(items) => 40 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #347f5c771d1cfa72
-step 28 ASSIGN Cons: suma = 100 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #258e77aec2f982a4
-step 29 RETURN Cons: retorna de BufferN.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #ed29c92eaa5fd7a0
-step 30 ASSIGN Cons: i++ => 5 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #695285ec14a4d279
-step 31 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":31,"waiting":false} #a22b04b4adbd3f38
-state #4255f5ff65bd26e8
+create {"finished":false,"deadlock":false} #fd2f1f4cbc6ab56c
+step 1 ENTER Prod: entra a BufferN.poner | BLOCKED Cons: espera para entrar a BufferN.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #66905fdb05341270
+step 2 PUSH Prod: push(items, 10) | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #58d62a672565e185
+step 3 SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #b745828a887914bd
+step 4 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #cc3513722328faf6
+step 5 DECL Cons: int x = 0 | ASSIGN Prod: i++ => 2 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #f3bf9d19fcc76a74
+step 6 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 10 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #2107a478cc056bc5
+step 7 ASSIGN Cons: suma = 10 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #18a17a2ced28de81
+step 8 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #509c12649e492f51
+step 9 PUSH Prod: push(items, 20) | ASSIGN Cons: i++ => 2 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #e2f9411252a08f7e
+step 10 BLOCKED Cons: espera para entrar a BufferN.sacar | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #4878a8aa266b2b5c
+step 11 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #8d616f72a9f3ae2a
+step 12 DECL Cons: int x = 0 | ASSIGN Prod: i++ => 3 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #7c2779c0fb2c6a9a
+step 13 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 20 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #cc68d2eec9a73a36
+step 14 ASSIGN Cons: suma = 30 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #f2e120c4ae1e60ba
+step 15 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #55281e14e4bb7359
+step 16 PUSH Prod: push(items, 30) | ASSIGN Cons: i++ => 3 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #6e7d1eb99076efe2
+step 17 BLOCKED Cons: espera para entrar a BufferN.sacar | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #34d39dd262d73e37
+step 18 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #65f5c10da74bf92e
+step 19 DECL Cons: int x = 0 | ASSIGN Prod: i++ => 4 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #d1c3f00fad01202a
+step 20 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 30 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #3e18ac7690d79d07
+step 21 ASSIGN Cons: suma = 60 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #88d9ee4431e6d93a
+step 22 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #fcc651fc83d3535f
+step 23 PUSH Prod: push(items, 40) | ASSIGN Cons: i++ => 4 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #9d636f03eb79228a
+step 24 BLOCKED Cons: espera para entrar a BufferN.sacar | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #379278f7b948dca9
+step 25 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #c8b67c4a9b4adf14
+step 26 DECL Cons: int x = 0 | ASSIGN Prod: i++ => 5 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #b251819914bf89c7
+step 27 TERMINATED Prod: termina | POP Cons: pop(items) => 40 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #5396a716bf861a01
+step 28 ASSIGN Cons: suma = 100 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #7a7bf47ddbff5140
+step 29 RETURN Cons: retorna de BufferN.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #10b7d4596bd913c6
+step 30 ASSIGN Cons: i++ => 5 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #8dac4f58ac24056a
+step 31 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":31,"waiting":false} #6c1b4767cc9651ef
+state #8a2472a0f0f84d31
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #633ec0b1ffc5304e
-step 1 #83c4a2993a1798fe
-step 2 #2575acf193e03917
-step 3 #f000d28961f31917
-step 4 #5f15a40725f138ea
-step 5 #efd119141bce82e9
-step 6 #d7178e9fc213dcbc
-step 7 #31ba4838d44162b1
-step 8 #ffc2324044215cad
-step 9 #3b400742cea96278
-step 10 #e1cf348ce250f9a4
-step 11 #45d7b3012d696cc7
-step 12 #cca47568887827e9
-step 13 #2c3f5b6589b466e4
-step 14 #d7f33b36358717a8
-step 15 #8bc745384853daaa
-step 16 #cb5599554a9b97f1
-step 17 #c1a8897a733136d5
-step 18 #0cc3f6a760d7f938
-step 19 #3f982c0bc068880a
-step 20 #fc17ace0a22ccd9b
-step 21 #01c4e77d919eb7ec
-step 22 #3dcf85c5a265d186
-step 23 #5edee8553e8d74d5
-step 24 #c0f73d4d86748589
-step 25 #087e235405538088
-step 26 #b5e7944566652e53
-step 27 #347f5c771d1cfa72
-step 28 #258e77aec2f982a4
-step 29 #ed29c92eaa5fd7a0
-step 30 #695285ec14a4d279
-step 31 #a22b04b4adbd3f38
-state #4255f5ff65bd26e8
+create {"finished":false,"deadlock":false} #836f62b1736cb70b
+step 1 #66905fdb05341270
+step 2 #58d62a672565e185
+step 3 #b745828a887914bd
+step 4 #cc3513722328faf6
+step 5 #f3bf9d19fcc76a74
+step 6 #2107a478cc056bc5
+step 7 #18a17a2ced28de81
+step 8 #509c12649e492f51
+step 9 #e2f9411252a08f7e
+step 10 #4878a8aa266b2b5c
+step 11 #8d616f72a9f3ae2a
+step 12 #7c2779c0fb2c6a9a
+step 13 #cc68d2eec9a73a36
+step 14 #f2e120c4ae1e60ba
+step 15 #55281e14e4bb7359
+step 16 #6e7d1eb99076efe2
+step 17 #34d39dd262d73e37
+step 18 #65f5c10da74bf92e
+step 19 #d1c3f00fad01202a
+step 20 #3e18ac7690d79d07
+step 21 #88d9ee4431e6d93a
+step 22 #fcc651fc83d3535f
+step 23 #9d636f03eb79228a
+step 24 #379278f7b948dca9
+step 25 #c8b67c4a9b4adf14
+step 26 #b251819914bf89c7
+step 27 #5396a716bf861a01
+step 28 #7a7bf47ddbff5140
+step 29 #10b7d4596bd913c6
+step 30 #8dac4f58ac24056a
+step 31 #6c1b4767cc9651ef
+state #8a2472a0f0f84d31
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #75e0752866cfa121
-step 1 #83c4a2993a1798fe
-step 2 #2575acf193e03917
-step 3 #f000d28961f31917
-step 4 #5f15a40725f138ea
-step 5 #efd119141bce82e9
-step 6 #d7178e9fc213dcbc
-step 7 #31ba4838d44162b1
-step 8 #ffc2324044215cad
-step 9 #3b400742cea96278
-step 10 #e1cf348ce250f9a4
-step 11 #45d7b3012d696cc7
-step 12 #cca47568887827e9
-step 13 #2c3f5b6589b466e4
-step 14 #d7f33b36358717a8
-step 15 #8bc745384853daaa
-step 16 #cb5599554a9b97f1
-step 17 #c1a8897a733136d5
-step 18 #0cc3f6a760d7f938
-step 19 #3f982c0bc068880a
-step 20 #fc17ace0a22ccd9b
-step 21 #01c4e77d919eb7ec
-step 22 #3dcf85c5a265d186
-step 23 #5edee8553e8d74d5
-step 24 #c0f73d4d86748589
-step 25 #087e235405538088
-step 26 #b5e7944566652e53
-step 27 #347f5c771d1cfa72
-step 28 #258e77aec2f982a4
-step 29 #ed29c92eaa5fd7a0
-step 30 #695285ec14a4d279
-step 31 #a22b04b4adbd3f38
-state #4255f5ff65bd26e8
+create {"finished":false,"deadlock":false} #2a36591e3ec4da17
+step 1 #66905fdb05341270
+step 2 #58d62a672565e185
+step 3 #b745828a887914bd
+step 4 #cc3513722328faf6
+step 5 #f3bf9d19fcc76a74
+step 6 #2107a478cc056bc5
+step 7 #18a17a2ced28de81
+step 8 #509c12649e492f51
+step 9 #e2f9411252a08f7e
+step 10 #4878a8aa266b2b5c
+step 11 #8d616f72a9f3ae2a
+step 12 #7c2779c0fb2c6a9a
+step 13 #cc68d2eec9a73a36
+step 14 #f2e120c4ae1e60ba
+step 15 #55281e14e4bb7359
+step 16 #6e7d1eb99076efe2
+step 17 #34d39dd262d73e37
+step 18 #65f5c10da74bf92e
+step 19 #d1c3f00fad01202a
+step 20 #3e18ac7690d79d07
+step 21 #88d9ee4431e6d93a
+step 22 #fcc651fc83d3535f
+step 23 #9d636f03eb79228a
+step 24 #379278f7b948dca9
+step 25 #c8b67c4a9b4adf14
+step 26 #b251819914bf89c7
+step 27 #5396a716bf861a01
+step 28 #7a7bf47ddbff5140
+step 29 #10b7d4596bd913c6
+step 30 #8dac4f58ac24056a
+step 31 #6c1b4767cc9651ef
+state #8a2472a0f0f84d31
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #c96db4a51e06477a
-step 1 ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #43ce7443ef17c938
-step 2 BLOCKED Prod: espera para entrar a BufferN.poner | WAIT Cons: wait(noVacio) - libera el monitor y se demora | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #26604de90268f9a3
-step 3 PUSH Prod: push(items, 10) | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #6ef93458f5b7c60a
-step 4 SIGNAL Prod: signal(noVacio) - despierta a Cons (compite por el monitor) | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #a8011cceca573851
-step 5 RETURN Prod: retorna de BufferN.poner, libera el monitor | REENTER Cons: reingresa a BufferN | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #f53bc500a9488f1f
-step 6 ASSIGN Prod: i++ => 2 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #de2c19f81344ee34
-step 7 BLOCKED Prod: espera para entrar a BufferN.poner | DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #17a8d1f1be02484f
-step 8 POP Cons: pop(items) => 10 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #9eadd3a10c7f0e5c
-step 9 ASSIGN Cons: suma = 10 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #ef0898f52dd9a7c9
-step 10 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #e20fc5825245a4b6
-step 11 ASSIGN Cons: i++ => 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #ecc8d775e64de7a4
-step 12 PUSH Prod: push(items, 20) | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #9494c87eb088b29e
-step 13 BLOCKED Cons: espera para entrar a BufferN.sacar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #1dcd81e4aac0802c
-step 14 SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #1238432e63045cda
-step 15 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #5f54c04080377a61
-step 16 ASSIGN Prod: i++ => 3 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #50ab0cdd2e4ee88e
-step 17 DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #4e88e848ce1c4c41
-step 18 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 20 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #a3c269de462b8d44
-step 19 ASSIGN Cons: suma = 30 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #0da36eee810bc22c
-step 20 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #3003d43c7c6406d6
-step 21 ASSIGN Cons: i++ => 3 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #35209514fc0ee40e
-step 22 BLOCKED Cons: espera para entrar a BufferN.sacar | PUSH Prod: push(items, 30) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #cf6f9dcb2c9ca83c
-step 23 SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #f68c6a1858304905
-step 24 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #6c1b7508e3c97e32
-step 25 DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #0ea2da0385ee22a6
-step 26 ASSIGN Prod: i++ => 4 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #6ea6fcf3ef0418c4
-step 27 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 30 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #e2697ada944517c9
-step 28 ASSIGN Cons: suma = 60 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #66707365bbfa123e
-step 29 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #4bf14e62cac4c0f6
-step 30 PUSH Prod: push(items, 40) | ASSIGN Cons: i++ => 4 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #ee6e8879f736794a
-step 31 BLOCKED Cons: espera para entrar a BufferN.sacar | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #b007d01132a28c9c
-step 32 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #4d4281990d66aa34
-step 33 DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #64a8bbc761650eb8
-step 34 ASSIGN Prod: i++ => 5 | POP Cons: pop(items) => 40 | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #5833feee8179d8f3
-step 35 TERMINATED Prod: termina | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #502e4e6ce611f018
-step 36 ASSIGN Cons: suma = 100 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #c83d7aef246b722f
-step 37 RETURN Cons: retorna de BufferN.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #cf209ebf5f0171a7
-step 38 ASSIGN Cons: i++ => 5 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #25247488c222a195
-step 39 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":39,"waiting":false} #97dc1041a786b8ed
-state #c0284cdde1d4a4a0
+create {"finished":false,"deadlock":false} #fd2f1f4cbc6ab56c
+step 1 ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #664a75527a9bf252
+step 2 BLOCKED Prod: espera para entrar a BufferN.poner | WAIT Cons: wait(noVacio) - libera el monitor y se demora | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #837783e32c7385f0
+step 3 PUSH Prod: push(items, 10) | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #dc2cd8e00b526d8e
+step 4 SIGNAL Prod: signal(noVacio) - despierta a Cons (compite por el monitor) | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #e907871a7ef51ba8
+step 5 RETURN Prod: retorna de BufferN.poner, libera el monitor | REENTER Cons: reingresa a BufferN | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #248be9bdb0eddda2
+step 6 ASSIGN Prod: i++ => 2 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #40df751923c954f7
+step 7 BLOCKED Prod: espera para entrar a BufferN.poner | DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #e2fe3de06891e03e
+step 8 POP Cons: pop(items) => 10 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #eeec707eca6ae849
+step 9 ASSIGN Cons: suma = 10 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #fb49d673338c8b01
+step 10 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #339569708ecc7465
+step 11 ASSIGN Cons: i++ => 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #6dcfe2a51eecc813
+step 12 PUSH Prod: push(items, 20) | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #bcb54104b5aefe85
+step 13 BLOCKED Cons: espera para entrar a BufferN.sacar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #ccfb95d774cb19a8
+step 14 SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #fc8a04a74ce224de
+step 15 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #a6f0a4c1642a7c54
+step 16 ASSIGN Prod: i++ => 3 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #4dad4d979d657dcf
+step 17 DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #eff859c79cdf91c5
+step 18 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 20 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #0e95042c3ac65e60
+step 19 ASSIGN Cons: suma = 30 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #6af6c56f2d951e50
+step 20 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #0a5d3bcd2aecc4ca
+step 21 ASSIGN Cons: i++ => 3 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #6b09f178bcab4101
+step 22 BLOCKED Cons: espera para entrar a BufferN.sacar | PUSH Prod: push(items, 30) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #81fe793bea29b331
+step 23 SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #22c3d1dcf79a5615
+step 24 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #04cbb7f38fc0144f
+step 25 DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #e8276ef69eaa00b6
+step 26 ASSIGN Prod: i++ => 4 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #008e22959b269df6
+step 27 BLOCKED Prod: espera para entrar a BufferN.poner | POP Cons: pop(items) => 30 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #df0ff2b729ea7ad7
+step 28 ASSIGN Cons: suma = 60 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #a945414c8fc14b15
+step 29 RETURN Cons: retorna de BufferN.sacar, libera el monitor | ENTER Prod: entra a BufferN.poner | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #a9638d03993d6110
+step 30 PUSH Prod: push(items, 40) | ASSIGN Cons: i++ => 4 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #379634f627afeea4
+step 31 BLOCKED Cons: espera para entrar a BufferN.sacar | SIGNAL Prod: signal(noVacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #861f0341385e0e6f
+step 32 RETURN Prod: retorna de BufferN.poner, libera el monitor | ENTER Cons: entra a BufferN.sacar | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #1b13c7d46b066a1a
+step 33 DECL Cons: int x = 0 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #f0db503647011930
+step 34 ASSIGN Prod: i++ => 5 | POP Cons: pop(items) => 40 | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #e217a4c7c0e8ce08
+step 35 TERMINATED Prod: termina | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #052405d33eb71fcb
+step 36 ASSIGN Cons: suma = 100 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #d2befabe470d0f1e
+step 37 RETURN Cons: retorna de BufferN.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #28b8cd15c50d284f
+step 38 ASSIGN Cons: i++ => 5 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #579603f67447be18
+step 39 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":39,"waiting":false} #1582dd05e053cefd
+state #dfd539a504ffc5fc

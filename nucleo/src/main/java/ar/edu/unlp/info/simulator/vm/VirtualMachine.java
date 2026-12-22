@@ -273,6 +273,20 @@ public final class VirtualMachine {
 
     // ================================================================= estado / snapshots
 
+    /**
+     * Marca al proceso para que sea el proximo en entrar al monitor por el que compite, o lo
+     * desmarca (ADR 0011). Es una decision del usuario, no un paso: no avanza el instante ni
+     * registra eventos.
+     *
+     * @return false si no hay un proceso con ese id esperando en una cola de entrada
+     */
+    public boolean toggleChosenEntrant(int processId) {
+        for (Process p : processes) {
+            if (p.id() == processId) return monitorProtocol.toggleChosenEntrant(p);
+        }
+        return false;
+    }
+
     public boolean isFinished() {
         return processes.stream().allMatch(Process::isFinished);
     }

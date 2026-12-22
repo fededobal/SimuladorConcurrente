@@ -1,487 +1,487 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #616bf42467b9c35c
-step 1 DECL Servidor: text sec =  | DECL Cliente[2]: text S =  | DECL Cliente[3]: text S =  | DECL Cliente[0]: text S =  | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #8812c74c07449b6c
-step 2 DECL Cliente[3]: text res =  | DECL Cliente[2]: text res =  | DECL Servidor: text res =  | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #58e78f95cce5bd93
-step 3 ASSIGN Cliente[2]: S = secuencia 2 | ASSIGN Cliente[3]: S = secuencia 3 | DECL Servidor: int aux = 0 | DECL Cliente[0]: text res =  | DECL Cliente[1]: text S =  | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #c189822c100a8520
-step 4 ASSIGN Cliente[0]: S = secuencia 0 | DECL Cliente[1]: text res =  | ENTER Servidor: entra a Admin.Sig | BLOCKED Cliente[2]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #a7ddb2a28a46510c
-step 5 BLOCKED Cliente[0]: espera para entrar a Admin.Pedido | WAIT Servidor: wait(HayPedido) - libera el monitor y se demora | ENTER Cliente[0]: entra a Admin.Pedido | BLOCKED Cliente[3]: espera para entrar a Admin.Pedido | ASSIGN Cliente[1]: S = secuencia 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #e16bb5d70095e063
-step 6 BLOCKED Cliente[1]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #be6d9f39f59e3427
-step 7 PUSH Cliente[0]: push(C, (0, secuencia 0)) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #e2ba217d18bc6e3b
-step 8 SIGNAL Cliente[0]: signal(HayPedido) - despierta a Servidor (compite por el monitor) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #2000693ed4a6bb51
-step 9 WAIT Cliente[0]: wait(espera) - libera el monitor y se demora | REENTER Servidor: reingresa a Admin | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #1c52a7873079d63c
-step 10 POP Servidor: pop(C) => (0, secuencia 0) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #a1751c3a1f8b7629
-step 11 RETURN Servidor: retorna de Admin.Sig, libera el monitor | ENTER Cliente[2]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #c19b97ffbcecfeab
-step 12 PUSH Cliente[2]: push(C, (2, secuencia 2)) | DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #054db44aecec0eeb
-step 13 SIGNAL Cliente[2]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #e2a1ab8a0fb88130
-step 14 WAIT Cliente[2]: wait(espera) - libera el monitor y se demora | ENTER Cliente[3]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #dc6aea76fdf3c2bd
-step 15 ASSIGN Servidor: res = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #87158db0283aa0a4
-step 16 PUSH Cliente[3]: push(C, (3, secuencia 3)) | BLOCKED Servidor: espera para entrar a Admin.Resultado | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #67b0af6ee6181a23
-step 17 SIGNAL Cliente[3]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #9d699a9e325e8bb7
-step 18 WAIT Cliente[3]: wait(espera) - libera el monitor y se demora | ENTER Cliente[1]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #8873b49562b106e1
-step 19 PUSH Cliente[1]: push(C, (1, secuencia 1)) | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #77f953e5a80ed533
-step 20 SIGNAL Cliente[1]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #5b6b9ab62d0a6552
-step 21 WAIT Cliente[1]: wait(espera) - libera el monitor y se demora | ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #72e0870f6109f20b
-step 22 ASSIGN Servidor: res[0] = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #52d08b2cd5c478bb
-step 23 SIGNAL Servidor: signal(espera) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #64e5487aa1f7ace4
-step 24 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[0]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #300090ca1e3f4bf9
-step 25 ASSIGN Servidor: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #1a62bc9d7bb7d483
-step 26 ASSIGN Cliente[0]: R = secuencia 0 analizada | BLOCKED Servidor: espera para entrar a Admin.Sig | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #236c09b0925af214
-step 27 RETURN Cliente[0]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #1ec4e6519bfb519a
-step 28 WRITE Cliente[0]: write(Cliente 0: recibí secuencia 0 analizada) | POP Servidor: pop(C) => (2, secuencia 2) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #7e59afa8614be0d8
-step 29 TERMINATED Cliente[0]: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #1dd029e713673624
-step 30 RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #46341dcbad55458d
-step 31 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":31,"waiting":true} #fbfd1be7cbabb81d
-step 32 {"finished":false,"deadlock":false,"instant":32,"waiting":true} #4395ac36b2a765b3
-step 33 {"finished":false,"deadlock":false,"instant":33,"waiting":true} #c7c42c0c993b7602
-step 34 ASSIGN Servidor: res = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #8957771a443e968a
-step 35 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #302ebfaff5773472
-step 36 ASSIGN Servidor: res[2] = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #d3902f404ebb070f
-step 37 SIGNAL Servidor: signal(espera) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #95194e49b0599ea7
-step 38 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[2]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #cf4162ca6ef86794
-step 39 ASSIGN Servidor: for#1++ => 3 | ASSIGN Cliente[2]: R = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #1e949b6cfe41124f
-step 40 RETURN Cliente[2]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #63a1b57d9f8ba97b
-step 41 POP Servidor: pop(C) => (3, secuencia 3) | WRITE Cliente[2]: write(Cliente 2: recibí secuencia 2 analizada) | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #b4e5928d6b636155
-step 42 TERMINATED Cliente[2]: termina | RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #83e62dfdcf5152d2
-step 43 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":43,"waiting":true} #280805518cd3272b
-step 44 {"finished":false,"deadlock":false,"instant":44,"waiting":true} #3153996d74ec90b0
-step 45 {"finished":false,"deadlock":false,"instant":45,"waiting":true} #87f7c10270a91ff6
-step 46 ASSIGN Servidor: res = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #f086e48dd4945ea8
-step 47 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #b477e19a2b4c8009
-step 48 ASSIGN Servidor: res[3] = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #48c60e4cdc0ff40e
-step 49 SIGNAL Servidor: signal(espera) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #d6b10662b4b53c97
-step 50 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[3]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #c4593a2eed1563a5
-step 51 ASSIGN Servidor: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #c11391c4c965bf0d
-step 52 ASSIGN Cliente[3]: R = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #fdb3d47d8036abea
-step 53 BLOCKED Servidor: espera para entrar a Admin.Sig | RETURN Cliente[3]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #8870c5722665d765
-step 54 WRITE Cliente[3]: write(Cliente 3: recibí secuencia 3 analizada) | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #9cafbafb862ab09e
-step 55 TERMINATED Cliente[3]: termina | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #4eb5152ee2792765
-step 56 POP Servidor: pop(C) => (1, secuencia 1) | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #3126d46535ea32f6
-step 57 RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #eb8363b124b23253
-step 58 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":58,"waiting":true} #8c38017104b8f4c9
-step 59 {"finished":false,"deadlock":false,"instant":59,"waiting":true} #ecde61dc61896278
-step 60 {"finished":false,"deadlock":false,"instant":60,"waiting":true} #3696c177c2f63580
-step 61 ASSIGN Servidor: res = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #c4ab9e91529b9e76
-step 62 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #2edc0bc6d8934a73
-step 63 ASSIGN Servidor: res[1] = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #87eb297863a75dd5
-step 64 SIGNAL Servidor: signal(espera) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #763f2e8d14aa1225
-step 65 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[1]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #2944ca991a74b100
-step 66 ASSIGN Cliente[1]: R = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #e68ad5d2665261e0
-step 67 RETURN Cliente[1]: retorna de Admin.Pedido, libera el monitor | ASSIGN Servidor: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #edcfae1e4535576a
-step 68 TERMINATED Servidor: termina | WRITE Cliente[1]: write(Cliente 1: recibí secuencia 1 analizada) | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #d3504455effaaa19
-step 69 TERMINATED Cliente[1]: termina | {"finished":true,"deadlock":false,"instant":69,"waiting":false} #eee2066165a6ec7a
-state #aea805483dd5b549
+create {"finished":false,"deadlock":false} #36444079837f2c59
+step 1 DECL Servidor: text sec =  | DECL Cliente[2]: text S =  | DECL Cliente[3]: text S =  | DECL Cliente[0]: text S =  | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #69049ed4376257da
+step 2 DECL Cliente[3]: text res =  | DECL Cliente[2]: text res =  | DECL Servidor: text res =  | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #06633fe81dcb0791
+step 3 ASSIGN Cliente[2]: S = secuencia 2 | ASSIGN Cliente[3]: S = secuencia 3 | DECL Servidor: int aux = 0 | DECL Cliente[0]: text res =  | DECL Cliente[1]: text S =  | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #12ea1c59a0cdcae2
+step 4 ASSIGN Cliente[0]: S = secuencia 0 | DECL Cliente[1]: text res =  | ENTER Servidor: entra a Admin.Sig | BLOCKED Cliente[2]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #ce30cdb5b51543fe
+step 5 BLOCKED Cliente[0]: espera para entrar a Admin.Pedido | WAIT Servidor: wait(HayPedido) - libera el monitor y se demora | ENTER Cliente[0]: entra a Admin.Pedido | BLOCKED Cliente[3]: espera para entrar a Admin.Pedido | ASSIGN Cliente[1]: S = secuencia 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #2ef402afb0fdab53
+step 6 BLOCKED Cliente[1]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #e4437168cb451049
+step 7 PUSH Cliente[0]: push(C, (0, secuencia 0)) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #dfc78073d201b2bb
+step 8 SIGNAL Cliente[0]: signal(HayPedido) - despierta a Servidor (compite por el monitor) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #267d58c707d46bf3
+step 9 WAIT Cliente[0]: wait(espera) - libera el monitor y se demora | REENTER Servidor: reingresa a Admin | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #f58370dacdcf9627
+step 10 POP Servidor: pop(C) => (0, secuencia 0) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #e47908344e8038c1
+step 11 RETURN Servidor: retorna de Admin.Sig, libera el monitor | ENTER Cliente[2]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #e82628cef328e415
+step 12 PUSH Cliente[2]: push(C, (2, secuencia 2)) | DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #31274515ac08b202
+step 13 SIGNAL Cliente[2]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #0ac7003d6223486a
+step 14 WAIT Cliente[2]: wait(espera) - libera el monitor y se demora | ENTER Cliente[3]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #287731d5e2a2369e
+step 15 ASSIGN Servidor: res = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #1346ba5db8339842
+step 16 PUSH Cliente[3]: push(C, (3, secuencia 3)) | BLOCKED Servidor: espera para entrar a Admin.Resultado | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #478c4047b8714bc0
+step 17 SIGNAL Cliente[3]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #ff493a578fe16c11
+step 18 WAIT Cliente[3]: wait(espera) - libera el monitor y se demora | ENTER Cliente[1]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #08f5928196e8871c
+step 19 PUSH Cliente[1]: push(C, (1, secuencia 1)) | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #4bbd53b9bb7d48c7
+step 20 SIGNAL Cliente[1]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #f8723a5efa72054f
+step 21 WAIT Cliente[1]: wait(espera) - libera el monitor y se demora | ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #c0bbf4f1af1cbb8f
+step 22 ASSIGN Servidor: res[0] = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #99511f2c5cf2e4ec
+step 23 SIGNAL Servidor: signal(espera) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #b0d48a36c298b494
+step 24 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[0]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #6c01a51036f2d243
+step 25 ASSIGN Servidor: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #a084de0de01e13b9
+step 26 ASSIGN Cliente[0]: R = secuencia 0 analizada | BLOCKED Servidor: espera para entrar a Admin.Sig | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #d4209aab25b42536
+step 27 RETURN Cliente[0]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #9e7ef7a1be40d7a6
+step 28 WRITE Cliente[0]: write(Cliente 0: recibí secuencia 0 analizada) | POP Servidor: pop(C) => (2, secuencia 2) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #8f686a76158dd0e7
+step 29 TERMINATED Cliente[0]: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #c330c11a0b43b017
+step 30 RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #12f53a1f9c92ad9d
+step 31 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":31,"waiting":true} #6d977105952d2218
+step 32 {"finished":false,"deadlock":false,"instant":32,"waiting":true} #97562be31c44d6e1
+step 33 {"finished":false,"deadlock":false,"instant":33,"waiting":true} #9b368fbbe548bff1
+step 34 ASSIGN Servidor: res = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #3fdee2763c85158f
+step 35 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #42777190671a1a3b
+step 36 ASSIGN Servidor: res[2] = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #c24112f9791e2c38
+step 37 SIGNAL Servidor: signal(espera) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #de981550a02e72e5
+step 38 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[2]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #7c66487912266a5e
+step 39 ASSIGN Servidor: for#1++ => 3 | ASSIGN Cliente[2]: R = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #cdf4c023eba29e0e
+step 40 RETURN Cliente[2]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #2c19d856c605a020
+step 41 POP Servidor: pop(C) => (3, secuencia 3) | WRITE Cliente[2]: write(Cliente 2: recibí secuencia 2 analizada) | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #91f4b5ebe256fa03
+step 42 TERMINATED Cliente[2]: termina | RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #a855e57cefabb1be
+step 43 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":43,"waiting":true} #e9944fe1c3b77850
+step 44 {"finished":false,"deadlock":false,"instant":44,"waiting":true} #821be4b9152999eb
+step 45 {"finished":false,"deadlock":false,"instant":45,"waiting":true} #eb08baae22b53442
+step 46 ASSIGN Servidor: res = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #89b5d8a78d1e544c
+step 47 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #7631603e23f15e22
+step 48 ASSIGN Servidor: res[3] = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #bd4ab87314711be8
+step 49 SIGNAL Servidor: signal(espera) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #50aa36a73b98e28e
+step 50 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[3]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #40c55c14228c2c7a
+step 51 ASSIGN Servidor: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #2152c414bffde4e6
+step 52 ASSIGN Cliente[3]: R = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #6fd9e69f45db57fa
+step 53 BLOCKED Servidor: espera para entrar a Admin.Sig | RETURN Cliente[3]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #1219d9349e4a9e6b
+step 54 WRITE Cliente[3]: write(Cliente 3: recibí secuencia 3 analizada) | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #5fd3896cfc19d942
+step 55 TERMINATED Cliente[3]: termina | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #85267b37a543ad5d
+step 56 POP Servidor: pop(C) => (1, secuencia 1) | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #3792e34e7151c2af
+step 57 RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #3d3566010b691cd8
+step 58 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":58,"waiting":true} #67f7509e8453f6d6
+step 59 {"finished":false,"deadlock":false,"instant":59,"waiting":true} #e5bac77caa53878d
+step 60 {"finished":false,"deadlock":false,"instant":60,"waiting":true} #af9884d655f5d07f
+step 61 ASSIGN Servidor: res = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #41cadfaf5de2532b
+step 62 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #d1f7a815adc071ba
+step 63 ASSIGN Servidor: res[1] = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #7dc97a8a61b846c9
+step 64 SIGNAL Servidor: signal(espera) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #9705ec67ba4d8550
+step 65 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[1]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #39bca75cdc12277b
+step 66 ASSIGN Cliente[1]: R = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #287fffb563fa9186
+step 67 RETURN Cliente[1]: retorna de Admin.Pedido, libera el monitor | ASSIGN Servidor: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #c9b5dfe1536cfbd5
+step 68 TERMINATED Servidor: termina | WRITE Cliente[1]: write(Cliente 1: recibí secuencia 1 analizada) | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #42fa8edd93d6d16e
+step 69 TERMINATED Cliente[1]: termina | {"finished":true,"deadlock":false,"instant":69,"waiting":false} #5fe14ef96ad0203c
+state #552e37966980701e
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #1a0482cc94ff213a
-step 1 #21cc6a4664ba5e68
-step 2 #532756f0511d5856
-step 3 #b5f78f7a2e7dd21d
-step 4 #b0d90abab6717e0c
-step 5 #f78e5fb88d6dd12f
-step 6 #f564fe8423d9d410
-step 7 #e69b05362ffc08b4
-step 8 #3868483163931a79
-step 9 #7171f1350881dac8
-step 10 #b4d8d60fcadfdce9
-step 11 #1f1980934e99d12c
-step 12 #ecec0f302525fa70
-step 13 #47aef2cba9a04bfc
-step 14 #67493f37c26c6a64
-step 15 #bf81104dcd64e2d5
-step 16 #b02286638c724174
-step 17 #1554090f4f1f245d
-step 18 #75a42261bb1a0a7f
-step 19 #68313f3ce60d797f
-step 20 #810b7c8fba5e4aff
-step 21 #d2af494104ca9684
-step 22 #37e0c6f0223fd406
-step 23 #56c3d97811adce37
-step 24 #612328cb0551c0ec
-step 25 #8fcea80afa0b0bb5
-step 26 #1c008d6cc19102e7
-step 27 #453eb0708ef52149
-step 28 #9ab5a8db544decb2
-step 29 #dba7d35373622d99
-step 30 #c564bb91a0e30e25
-step 31 #bd8c686127e322c0
-step 32 #b7ef1adfca73ebd9
-step 33 #ba9b1627a8b67963
-step 34 #58ce8dcb620fed6b
-step 35 #c2bb10ad9aa20a89
-step 36 #a371fbeef65e72c1
-step 37 #7d52ef307ded6585
-step 38 #97621cfe615343f7
-step 39 #6f6d9462f77f8cdc
-step 40 #0340ef67e63fcd25
-step 41 #a0b5301684ada41d
-step 42 #f1d3935e434c90a4
-step 43 #e4ede96b978af0df
-step 44 #1de44b74c98e8bf7
-step 45 #a1d1c4499153e561
-step 46 #933ca1b877649272
-step 47 #8f246b5e062c0662
-step 48 #d8fc647a16012c43
-step 49 #9f2f07a3341f3993
-step 50 #2b07106a0b9b8f31
-step 51 #d8046be867e80994
-step 52 #3630af2d930d9482
-step 53 #d151cf96d5f8ac84
-step 54 #cf3f58e6fb49df45
-step 55 #9b27b36879c017d4
-step 56 #2b1efbb65e69044b
-step 57 #a2498639b83a2ceb
-step 58 #ebc1f9c9352e0bb9
-step 59 #f74bff6402d8320c
-step 60 #9c7e392ff7b4a28e
-step 61 #dd364481bca868d6
-step 62 #c4a80e5b97092e65
-step 63 #c1cee53f40312486
-step 64 #d8570af5138bb5c9
-step 65 #d2e1a2528ba79263
-step 66 #d1ced2db8be4ec00
-step 67 #03b4318f469f0514
-state #0177e4f9ac11e862
+create {"finished":false,"deadlock":false} #0d1021a2dc9ad0ae
+step 1 #6437469dea94bc28
+step 2 #2f3adbfee7f78d1e
+step 3 #930306b0d05dd45e
+step 4 #2e087db3ee8ce49d
+step 5 #ba304ab3c580d67d
+step 6 #fe8039d738e66f01
+step 7 #0911eb2bf9084909
+step 8 #828d9a019a8e8ed2
+step 9 #ed36e57b764093f9
+step 10 #5de8152f192aa096
+step 11 #7447fd606210cd62
+step 12 #c836cd266f5ff106
+step 13 #cb58f5315df1a366
+step 14 #abc22016037ea77c
+step 15 #72742de31a049c7b
+step 16 #64ae5380ee594ef9
+step 17 #acaaa6c5d646c406
+step 18 #932b6a2bd684174c
+step 19 #45ca47c6b7c7a357
+step 20 #f9dca44649d260aa
+step 21 #fa70538cb62162e6
+step 22 #473e665423d99d85
+step 23 #687903a3d7d3308f
+step 24 #3b127d430b60e57d
+step 25 #bd63d8e3c6a2033c
+step 26 #dce4f31d4c148191
+step 27 #2c4bb98899ab0c54
+step 28 #8185f2eecf19111e
+step 29 #5d6cf4222474ca49
+step 30 #4d1b2b3e653c52d7
+step 31 #e9f21b224f7e9908
+step 32 #b3f2504d4f979f2a
+step 33 #2ebec41370621d37
+step 34 #bbefc7d44535b7d2
+step 35 #eedf5aec51c87f30
+step 36 #d5f4f9dbe9938d32
+step 37 #d3b6fe6017ae66c3
+step 38 #9a621ed9da27e8f5
+step 39 #a8dca59a45929e2e
+step 40 #f082b96ceb95f4b4
+step 41 #96c814e3a26051f9
+step 42 #0eab69cde008e9bf
+step 43 #97187f06b1edcbac
+step 44 #e180126d12574451
+step 45 #a18624c74f2b8f38
+step 46 #c09e291303c3bb7f
+step 47 #0a9645d38b06c799
+step 48 #6595f3fec4ea727f
+step 49 #76d9bc7f7542ff19
+step 50 #9b8d50a5bcdebd8d
+step 51 #b6eb2ab8835679e6
+step 52 #9ec9f5a3e4caadd7
+step 53 #ec7aa9109dce950e
+step 54 #a12257c93564d61f
+step 55 #82c0215be3213352
+step 56 #828f6e6e8095c656
+step 57 #25be6c3edc6d987d
+step 58 #b96bbb3b8184b111
+step 59 #c0c83d8617ce289e
+step 60 #b9b87ca840b3d2d9
+step 61 #3e18ab4869099484
+step 62 #38b90c0867647914
+step 63 #0aa50edd00bdb95c
+step 64 #80265b1c7ec1495b
+step 65 #f0d009320a557c62
+step 66 #3820d6465a80fded
+step 67 #6d44211f3e887364
+state #965600e2ad50e510
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #a2d94c646d5a2973
-step 1 #758a90309b8f7065
-step 2 #a25927d798122cda
-step 3 #da3087212731ec1a
-step 4 #4f69fb7ecec371ba
-step 5 #3074b4d84043afcf
-step 6 #f9774e4d3e6d53d3
-step 7 #9f00a72307c8361f
-step 8 #1474863e44067ed9
-step 9 #4ae9898955c6688b
-step 10 #521758a40fb293ba
-step 11 #bf19a751695bee85
-step 12 #b1408e5eb953da9f
-step 13 #409eb291a4edc741
-step 14 #a2a50ba176c1150b
-step 15 #23b7c96f65d4db0a
-step 16 #8c26d0110690b030
-step 17 #dbec2c6772c961a3
-step 18 #5e9d31900655ff38
-step 19 #649b72381368f49c
-step 20 #9f358f059f74f793
-step 21 #c26d1c9bc6f32b5c
-step 22 #19cfa2e70410b0a2
-step 23 #65c746d1a95e6a37
-step 24 #0accd2a059fc7f8f
-step 25 #05cfedf93bd15318
-step 26 #bff3142cf627b2e7
-step 27 #4ca7d742e4dc0a3b
-step 28 #95e4ce86101cb868
-step 29 #0dd378a793024e46
-step 30 #b1c8ebf7ae46c623
-step 31 #c4818a79f03459c2
-step 32 #28df046c774cb246
-step 33 #dbb67719a038f20b
-step 34 #f18eb2377bd4a0b2
-step 35 #eb1b1b232cbab6a1
-step 36 #edd992815018a78d
-step 37 #148ef1e60ad6c2bb
-step 38 #88bf266939956ab3
-step 39 #479c7feb7efd1042
-step 40 #b1c27305d89565af
-step 41 #dfdfe85dc65411a2
-step 42 #2a1b6baabb3d1079
-step 43 #01a3c9dff688d2cc
-step 44 #53553c3162060955
-step 45 #fd3825f02c5621a7
-step 46 #44d3f3a93c681f11
-step 47 #b8817a98858797fa
-step 48 #77ea746c7ac515ec
-step 49 #2ae728c8c1035803
-step 50 #ab8fb7cb029a070f
-step 51 #5584c08839ac14c2
-step 52 #988c8e8fada27f8d
-step 53 #9fd7794af955a6a3
-step 54 #8e5556e8eef57022
-step 55 #be80e128e46ff87c
-step 56 #72a12d0c43d11b63
-step 57 #2d6f0673db276968
-step 58 #474611d773f6d41c
-step 59 #0e743e365d56b1b5
-step 60 #bf8d27a0e6f066b1
-step 61 #018b9f13cabfd965
-step 62 #722122f57d344be6
-step 63 #d4fbe385aff7ba83
-step 64 #8d044f58647148e6
-step 65 #780b04c8c72d434c
-state #c2a6e863ad4afe08
+create {"finished":false,"deadlock":false} #f8dc89ed256650f7
+step 1 #d5e401d05984cafb
+step 2 #0df270984fbd4d01
+step 3 #57968089a6ce5322
+step 4 #cca5e5df65dae9ad
+step 5 #1bea306256241f45
+step 6 #9bbd002e2bb7ddc8
+step 7 #3b2d74a4157f0484
+step 8 #3b3146abd4fd3a9d
+step 9 #d6d0d8590a513a83
+step 10 #5dfc10c0932790b7
+step 11 #40e0364bf05bce98
+step 12 #74c98ba1d779d03c
+step 13 #de777a6e1923ab44
+step 14 #accd8de114adec15
+step 15 #c21e64a82705f9d4
+step 16 #659ffb82d4b72527
+step 17 #a93ad9fffebae9ad
+step 18 #89e7824087926309
+step 19 #2b5f0948a4054ace
+step 20 #ee290d6f0e203208
+step 21 #4da05e0a3d5fb0fb
+step 22 #b8797b7c33f65fe3
+step 23 #cb73ae0d914a264a
+step 24 #73224ab92ab631a2
+step 25 #df66ad23d97ea074
+step 26 #8e8b818acef9ed6d
+step 27 #34e99a41f9f9a7b5
+step 28 #47db969e8f906a02
+step 29 #0b27ee8da2ca2e7d
+step 30 #ef1e24d55ce4c6f0
+step 31 #f880b932fa167e64
+step 32 #7c91ec93fa1401ed
+step 33 #8e22eb3897f83a01
+step 34 #3f138acec60ab891
+step 35 #7fb465b9d7ea30e1
+step 36 #336931a860266df6
+step 37 #bb3d8f3360505e9c
+step 38 #5bfd6d76eeb35942
+step 39 #44e715ba3cbab38e
+step 40 #1ebcf3f109c32b16
+step 41 #821fd483e3a8ec60
+step 42 #a78c02b8f53be5dc
+step 43 #752a83fb245d85c0
+step 44 #604b6f52b7c57380
+step 45 #8b589aa8c80053ea
+step 46 #35d77d1ec45debba
+step 47 #0d8d578ac120607e
+step 48 #69a5720effe80499
+step 49 #61018ee2efdbd28b
+step 50 #7102c999b10f1efb
+step 51 #328566d0126e56e7
+step 52 #10677d06189b4301
+step 53 #f521a091f5a02d2b
+step 54 #32edc3e26b0010ca
+step 55 #cd954f14d3fdd910
+step 56 #698dbd7d24971927
+step 57 #95ec5ed87de02c3f
+step 58 #81089221cb519e31
+step 59 #7fbd6f23a781a643
+step 60 #ebaa8a39c7634109
+step 61 #c8a15839d77993ce
+step 62 #145bd1a79814d2c4
+step 63 #7b632f093184222c
+step 64 #4ca80cd3b52b1ae1
+step 65 #ff8c0174ec665e96
+state #2499ab58d4dc5a6f
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #616bf42467b9c35c
-step 1 DECL Cliente[0]: text S =  | DECL Cliente[1]: text S =  | DECL Cliente[2]: text S =  | DECL Cliente[3]: text S =  | DECL Servidor: text sec =  | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #4ab8d8153b6664ac
-step 2 DECL Cliente[1]: text res =  | DECL Cliente[2]: text res =  | DECL Cliente[3]: text res =  | DECL Servidor: text res =  | DECL Cliente[0]: text res =  | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #e0e40c143933e84f
-step 3 ASSIGN Cliente[2]: S = secuencia 2 | ASSIGN Cliente[3]: S = secuencia 3 | DECL Servidor: int aux = 0 | ASSIGN Cliente[0]: S = secuencia 0 | ASSIGN Cliente[1]: S = secuencia 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #281b319813850659
-step 4 ENTER Cliente[3]: entra a Admin.Pedido | BLOCKED Servidor: espera para entrar a Admin.Sig | BLOCKED Cliente[0]: espera para entrar a Admin.Pedido | BLOCKED Cliente[1]: espera para entrar a Admin.Pedido | BLOCKED Cliente[2]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #e73d25f5f196d0ac
-step 5 PUSH Cliente[3]: push(C, (3, secuencia 3)) | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #370c2b502bb3ee42
-step 6 SIGNAL Cliente[3]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #bbdd7cc5b8342075
-step 7 WAIT Cliente[3]: wait(espera) - libera el monitor y se demora | ENTER Cliente[1]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #abced51d93f003bf
-step 8 PUSH Cliente[1]: push(C, (1, secuencia 1)) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #228a8a1ab6cdf6ed
-step 9 SIGNAL Cliente[1]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #d40cb50d55e58870
-step 10 WAIT Cliente[1]: wait(espera) - libera el monitor y se demora | ENTER Cliente[0]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #41f2749ad863f1d7
-step 11 PUSH Cliente[0]: push(C, (0, secuencia 0)) | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #46a63bcff3f3b0bf
-step 12 SIGNAL Cliente[0]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #c84ce0ae8a761da4
-step 13 WAIT Cliente[0]: wait(espera) - libera el monitor y se demora | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #6e70114aa7b2cda2
-step 14 POP Servidor: pop(C) => (3, secuencia 3) | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #cf59ee24eb998007
-step 15 RETURN Servidor: retorna de Admin.Sig, libera el monitor | ENTER Cliente[2]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #e64f3f505588395f
-step 16 PUSH Cliente[2]: push(C, (2, secuencia 2)) | DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #9b0b077b26cf3e98
-step 17 SIGNAL Cliente[2]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #0fd965a09eccfb4b
-step 18 WAIT Cliente[2]: wait(espera) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":18,"waiting":true} #194896c282ed72ac
-step 19 ASSIGN Servidor: res = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #5c4bd5b27455d5c2
-step 20 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #d156253035121344
-step 21 ASSIGN Servidor: res[3] = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #1975df1bbcc48096
-step 22 SIGNAL Servidor: signal(espera) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #18b6b63f94a9ba2f
-step 23 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[3]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #4970063e81291f82
-step 24 ASSIGN Cliente[3]: R = secuencia 3 analizada | ASSIGN Servidor: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #39adad0eebd82811
-step 25 BLOCKED Servidor: espera para entrar a Admin.Sig | RETURN Cliente[3]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #ad0d45fa6b8eba5c
-step 26 WRITE Cliente[3]: write(Cliente 3: recibí secuencia 3 analizada) | POP Servidor: pop(C) => (1, secuencia 1) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #3d6c08106127e3c4
-step 27 RETURN Servidor: retorna de Admin.Sig, libera el monitor | TERMINATED Cliente[3]: termina | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #22fddebdbc9e8ef4
-step 28 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":28,"waiting":true} #debe64cd27563eca
-step 29 {"finished":false,"deadlock":false,"instant":29,"waiting":true} #679082b1e157b8b7
-step 30 {"finished":false,"deadlock":false,"instant":30,"waiting":true} #3cad0e771c81d444
-step 31 ASSIGN Servidor: res = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #36ddf35f9cd3f2b2
-step 32 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #f5da661498ce94c8
-step 33 ASSIGN Servidor: res[1] = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #767a63e6966cecf7
-step 34 SIGNAL Servidor: signal(espera) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #9b147be42f2810e7
-step 35 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[1]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #5e8dc23a4eaf2387
-step 36 ASSIGN Cliente[1]: R = secuencia 1 analizada | ASSIGN Servidor: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #cbfac844a20b57fa
-step 37 BLOCKED Servidor: espera para entrar a Admin.Sig | RETURN Cliente[1]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #f1847292fb9d11ef
-step 38 WRITE Cliente[1]: write(Cliente 1: recibí secuencia 1 analizada) | POP Servidor: pop(C) => (0, secuencia 0) | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #579a3f5c0e4d8bbf
-step 39 RETURN Servidor: retorna de Admin.Sig, libera el monitor | TERMINATED Cliente[1]: termina | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #a0d5f8af39983602
-step 40 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":40,"waiting":true} #7db0ed92e09ef980
-step 41 {"finished":false,"deadlock":false,"instant":41,"waiting":true} #cf9526a3ed293f15
-step 42 {"finished":false,"deadlock":false,"instant":42,"waiting":true} #e9f41e35d4e0c8e2
-step 43 ASSIGN Servidor: res = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #595a1944b9771182
-step 44 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #7887d2692a9aef06
-step 45 ASSIGN Servidor: res[0] = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #fbb0c0b97394966b
-step 46 SIGNAL Servidor: signal(espera) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #0e699538d05bbe8e
-step 47 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[0]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #a463a7396d109d59
-step 48 ASSIGN Cliente[0]: R = secuencia 0 analizada | ASSIGN Servidor: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #578b647e5c31ca7b
-step 49 BLOCKED Servidor: espera para entrar a Admin.Sig | RETURN Cliente[0]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #7a193c1d84eece21
-step 50 WRITE Cliente[0]: write(Cliente 0: recibí secuencia 0 analizada) | POP Servidor: pop(C) => (2, secuencia 2) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #a6ab9cdd9465f97b
-step 51 RETURN Servidor: retorna de Admin.Sig, libera el monitor | TERMINATED Cliente[0]: termina | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #430c090e1b982628
-step 52 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":52,"waiting":true} #6417fe42d0d85593
-step 53 {"finished":false,"deadlock":false,"instant":53,"waiting":true} #efe321e3268a1b33
-step 54 {"finished":false,"deadlock":false,"instant":54,"waiting":true} #390619c0a97967df
-step 55 ASSIGN Servidor: res = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #b6771792a01bf940
-step 56 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #69f8ff7ce8bfc663
-step 57 ASSIGN Servidor: res[2] = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #1f5e54de47481f21
-step 58 SIGNAL Servidor: signal(espera) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #4c26e74f84b61660
-step 59 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[2]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #da3903ce587c813a
-step 60 ASSIGN Cliente[2]: R = secuencia 2 analizada | ASSIGN Servidor: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #f57f2fcfe09e9831
-step 61 TERMINATED Servidor: termina | RETURN Cliente[2]: retorna de Admin.Pedido, libera el monitor | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #a84ad7215bf7f695
-step 62 WRITE Cliente[2]: write(Cliente 2: recibí secuencia 2 analizada) | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #6619ea936ee09f48
-step 63 TERMINATED Cliente[2]: termina | {"finished":true,"deadlock":false,"instant":63,"waiting":false} #815e1e2e0068b63e
-state #921533ab6b05973a
+create {"finished":false,"deadlock":false} #36444079837f2c59
+step 1 DECL Cliente[0]: text S =  | DECL Cliente[1]: text S =  | DECL Cliente[2]: text S =  | DECL Cliente[3]: text S =  | DECL Servidor: text sec =  | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #776c3bd0fb537d03
+step 2 DECL Cliente[1]: text res =  | DECL Cliente[2]: text res =  | DECL Cliente[3]: text res =  | DECL Servidor: text res =  | DECL Cliente[0]: text res =  | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #23800d31d316f158
+step 3 ASSIGN Cliente[2]: S = secuencia 2 | ASSIGN Cliente[3]: S = secuencia 3 | DECL Servidor: int aux = 0 | ASSIGN Cliente[0]: S = secuencia 0 | ASSIGN Cliente[1]: S = secuencia 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #886b3e54f63e91f8
+step 4 ENTER Cliente[3]: entra a Admin.Pedido | BLOCKED Servidor: espera para entrar a Admin.Sig | BLOCKED Cliente[0]: espera para entrar a Admin.Pedido | BLOCKED Cliente[1]: espera para entrar a Admin.Pedido | BLOCKED Cliente[2]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #1474045eff01c02a
+step 5 PUSH Cliente[3]: push(C, (3, secuencia 3)) | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #4738a21d871493ab
+step 6 SIGNAL Cliente[3]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #d75386c3170b6b79
+step 7 WAIT Cliente[3]: wait(espera) - libera el monitor y se demora | ENTER Cliente[1]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #34db3dd581606199
+step 8 PUSH Cliente[1]: push(C, (1, secuencia 1)) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #aafdb2c1c5dbf03f
+step 9 SIGNAL Cliente[1]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #779a8eddd6e792db
+step 10 WAIT Cliente[1]: wait(espera) - libera el monitor y se demora | ENTER Cliente[0]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #22c1b749fe008912
+step 11 PUSH Cliente[0]: push(C, (0, secuencia 0)) | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #c1e20cfcbbbea89b
+step 12 SIGNAL Cliente[0]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #e0a127f22fbcee4a
+step 13 WAIT Cliente[0]: wait(espera) - libera el monitor y se demora | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #f4b3f6898387379c
+step 14 POP Servidor: pop(C) => (3, secuencia 3) | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #83ccd4ec1ce31e74
+step 15 RETURN Servidor: retorna de Admin.Sig, libera el monitor | ENTER Cliente[2]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #1bf95b36d3cc92c1
+step 16 PUSH Cliente[2]: push(C, (2, secuencia 2)) | DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #ad1b562c77a5180b
+step 17 SIGNAL Cliente[2]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #d71ae70d097b312d
+step 18 WAIT Cliente[2]: wait(espera) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":18,"waiting":true} #069d33af87319a20
+step 19 ASSIGN Servidor: res = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #2c22e85042b9682b
+step 20 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #c4961b45d969ddfe
+step 21 ASSIGN Servidor: res[3] = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #a5f4a9a4b0292bbf
+step 22 SIGNAL Servidor: signal(espera) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #1c03531ba0d0eced
+step 23 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[3]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #83fa5d3d31ffadb2
+step 24 ASSIGN Cliente[3]: R = secuencia 3 analizada | ASSIGN Servidor: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #a01c3edd08efcfbb
+step 25 BLOCKED Servidor: espera para entrar a Admin.Sig | RETURN Cliente[3]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #9678e8cfa706d185
+step 26 WRITE Cliente[3]: write(Cliente 3: recibí secuencia 3 analizada) | POP Servidor: pop(C) => (1, secuencia 1) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #db1a5426908c1116
+step 27 RETURN Servidor: retorna de Admin.Sig, libera el monitor | TERMINATED Cliente[3]: termina | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #32fe080da2faef8a
+step 28 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":28,"waiting":true} #bd79e1e59ff58c4f
+step 29 {"finished":false,"deadlock":false,"instant":29,"waiting":true} #a33da759cea74a06
+step 30 {"finished":false,"deadlock":false,"instant":30,"waiting":true} #2062e2cce781613f
+step 31 ASSIGN Servidor: res = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #60b33f84ec813ab3
+step 32 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #ea7c1d537d39a560
+step 33 ASSIGN Servidor: res[1] = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #295bdf08f4adb07b
+step 34 SIGNAL Servidor: signal(espera) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #a3167ca9c36ed51c
+step 35 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[1]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #9dedc2ade181fa05
+step 36 ASSIGN Cliente[1]: R = secuencia 1 analizada | ASSIGN Servidor: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #c3da5ecf10e93664
+step 37 BLOCKED Servidor: espera para entrar a Admin.Sig | RETURN Cliente[1]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #2e2a4082b7085efe
+step 38 WRITE Cliente[1]: write(Cliente 1: recibí secuencia 1 analizada) | POP Servidor: pop(C) => (0, secuencia 0) | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #d985ae57322a2dc2
+step 39 RETURN Servidor: retorna de Admin.Sig, libera el monitor | TERMINATED Cliente[1]: termina | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #9b32cd8be4421f7b
+step 40 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":40,"waiting":true} #7aa382d1fe46d4b1
+step 41 {"finished":false,"deadlock":false,"instant":41,"waiting":true} #7141349ee9a3fdd5
+step 42 {"finished":false,"deadlock":false,"instant":42,"waiting":true} #f3e2acce1dbe7f16
+step 43 ASSIGN Servidor: res = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #16562265f60d18cf
+step 44 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #d9a38a42c8c49909
+step 45 ASSIGN Servidor: res[0] = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #0c1f9cab96339c07
+step 46 SIGNAL Servidor: signal(espera) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #1abffd4adde72e70
+step 47 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[0]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #64b86e091641aef1
+step 48 ASSIGN Cliente[0]: R = secuencia 0 analizada | ASSIGN Servidor: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #4d7dbc6206f1e9fe
+step 49 BLOCKED Servidor: espera para entrar a Admin.Sig | RETURN Cliente[0]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #8def2e374b46dc6a
+step 50 WRITE Cliente[0]: write(Cliente 0: recibí secuencia 0 analizada) | POP Servidor: pop(C) => (2, secuencia 2) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #bf0fefe2cc16f4b4
+step 51 RETURN Servidor: retorna de Admin.Sig, libera el monitor | TERMINATED Cliente[0]: termina | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #35d43fb341fe0ac1
+step 52 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":52,"waiting":true} #6a2e314febf6d404
+step 53 {"finished":false,"deadlock":false,"instant":53,"waiting":true} #f466bce98dd52ace
+step 54 {"finished":false,"deadlock":false,"instant":54,"waiting":true} #8649fd95cfd59ec6
+step 55 ASSIGN Servidor: res = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #eb32e4cda701beac
+step 56 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #1453c1a55f65b5fb
+step 57 ASSIGN Servidor: res[2] = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #7be21a3ef5c35ecd
+step 58 SIGNAL Servidor: signal(espera) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #36f48b6e7f992581
+step 59 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[2]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #91e4daebdaf5cbc2
+step 60 ASSIGN Cliente[2]: R = secuencia 2 analizada | ASSIGN Servidor: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #6acc8cd88ab7cc82
+step 61 TERMINATED Servidor: termina | RETURN Cliente[2]: retorna de Admin.Pedido, libera el monitor | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #5e5c767f89934a9a
+step 62 WRITE Cliente[2]: write(Cliente 2: recibí secuencia 2 analizada) | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #44439493bf85c210
+step 63 TERMINATED Cliente[2]: termina | {"finished":true,"deadlock":false,"instant":63,"waiting":false} #c3686907ff12f583
+state #2b811a8423dd91cb
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #1a0482cc94ff213a
-step 1 #4ab8d8153b6664ac
-step 2 #e0e40c143933e84f
-step 3 #281b319813850659
-step 4 #e73d25f5f196d0ac
-step 5 #370c2b502bb3ee42
-step 6 #bbdd7cc5b8342075
-step 7 #abced51d93f003bf
-step 8 #228a8a1ab6cdf6ed
-step 9 #d40cb50d55e58870
-step 10 #41f2749ad863f1d7
-step 11 #46a63bcff3f3b0bf
-step 12 #c84ce0ae8a761da4
-step 13 #6e70114aa7b2cda2
-step 14 #cf59ee24eb998007
-step 15 #e64f3f505588395f
-step 16 #9b0b077b26cf3e98
-step 17 #0fd965a09eccfb4b
-step 18 #194896c282ed72ac
-step 19 #5c4bd5b27455d5c2
-step 20 #d156253035121344
-step 21 #1975df1bbcc48096
-step 22 #18b6b63f94a9ba2f
-step 23 #4970063e81291f82
-step 24 #39adad0eebd82811
-step 25 #ad0d45fa6b8eba5c
-step 26 #3d6c08106127e3c4
-step 27 #22fddebdbc9e8ef4
-step 28 #debe64cd27563eca
-step 29 #679082b1e157b8b7
-step 30 #3cad0e771c81d444
-step 31 #36ddf35f9cd3f2b2
-step 32 #f5da661498ce94c8
-step 33 #767a63e6966cecf7
-step 34 #9b147be42f2810e7
-step 35 #5e8dc23a4eaf2387
-step 36 #cbfac844a20b57fa
-step 37 #f1847292fb9d11ef
-step 38 #579a3f5c0e4d8bbf
-step 39 #a0d5f8af39983602
-step 40 #7db0ed92e09ef980
-step 41 #cf9526a3ed293f15
-step 42 #e9f41e35d4e0c8e2
-step 43 #595a1944b9771182
-step 44 #7887d2692a9aef06
-step 45 #fbb0c0b97394966b
-step 46 #0e699538d05bbe8e
-step 47 #a463a7396d109d59
-step 48 #578b647e5c31ca7b
-step 49 #7a193c1d84eece21
-step 50 #a6ab9cdd9465f97b
-step 51 #430c090e1b982628
-step 52 #6417fe42d0d85593
-step 53 #efe321e3268a1b33
-step 54 #390619c0a97967df
-step 55 #b6771792a01bf940
-step 56 #69f8ff7ce8bfc663
-step 57 #1f5e54de47481f21
-step 58 #4c26e74f84b61660
-step 59 #da3903ce587c813a
-step 60 #f57f2fcfe09e9831
-step 61 #a84ad7215bf7f695
-step 62 #6619ea936ee09f48
-step 63 #815e1e2e0068b63e
-state #921533ab6b05973a
+create {"finished":false,"deadlock":false} #0d1021a2dc9ad0ae
+step 1 #776c3bd0fb537d03
+step 2 #23800d31d316f158
+step 3 #886b3e54f63e91f8
+step 4 #1474045eff01c02a
+step 5 #4738a21d871493ab
+step 6 #d75386c3170b6b79
+step 7 #34db3dd581606199
+step 8 #aafdb2c1c5dbf03f
+step 9 #779a8eddd6e792db
+step 10 #22c1b749fe008912
+step 11 #c1e20cfcbbbea89b
+step 12 #e0a127f22fbcee4a
+step 13 #f4b3f6898387379c
+step 14 #83ccd4ec1ce31e74
+step 15 #1bf95b36d3cc92c1
+step 16 #ad1b562c77a5180b
+step 17 #d71ae70d097b312d
+step 18 #069d33af87319a20
+step 19 #2c22e85042b9682b
+step 20 #c4961b45d969ddfe
+step 21 #a5f4a9a4b0292bbf
+step 22 #1c03531ba0d0eced
+step 23 #83fa5d3d31ffadb2
+step 24 #a01c3edd08efcfbb
+step 25 #9678e8cfa706d185
+step 26 #db1a5426908c1116
+step 27 #32fe080da2faef8a
+step 28 #bd79e1e59ff58c4f
+step 29 #a33da759cea74a06
+step 30 #2062e2cce781613f
+step 31 #60b33f84ec813ab3
+step 32 #ea7c1d537d39a560
+step 33 #295bdf08f4adb07b
+step 34 #a3167ca9c36ed51c
+step 35 #9dedc2ade181fa05
+step 36 #c3da5ecf10e93664
+step 37 #2e2a4082b7085efe
+step 38 #d985ae57322a2dc2
+step 39 #9b32cd8be4421f7b
+step 40 #7aa382d1fe46d4b1
+step 41 #7141349ee9a3fdd5
+step 42 #f3e2acce1dbe7f16
+step 43 #16562265f60d18cf
+step 44 #d9a38a42c8c49909
+step 45 #0c1f9cab96339c07
+step 46 #1abffd4adde72e70
+step 47 #64b86e091641aef1
+step 48 #4d7dbc6206f1e9fe
+step 49 #8def2e374b46dc6a
+step 50 #bf0fefe2cc16f4b4
+step 51 #35d43fb341fe0ac1
+step 52 #6a2e314febf6d404
+step 53 #f466bce98dd52ace
+step 54 #8649fd95cfd59ec6
+step 55 #eb32e4cda701beac
+step 56 #1453c1a55f65b5fb
+step 57 #7be21a3ef5c35ecd
+step 58 #36f48b6e7f992581
+step 59 #91e4daebdaf5cbc2
+step 60 #6acc8cd88ab7cc82
+step 61 #5e5c767f89934a9a
+step 62 #44439493bf85c210
+step 63 #c3686907ff12f583
+state #2b811a8423dd91cb
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #a2d94c646d5a2973
-step 1 #4ab8d8153b6664ac
-step 2 #e0e40c143933e84f
-step 3 #281b319813850659
-step 4 #e73d25f5f196d0ac
-step 5 #370c2b502bb3ee42
-step 6 #bbdd7cc5b8342075
-step 7 #abced51d93f003bf
-step 8 #228a8a1ab6cdf6ed
-step 9 #d40cb50d55e58870
-step 10 #dff040e9aaca9ef3
-step 11 #75e24656cde87f76
-step 12 #f9fb884250ce5e5e
-step 13 #ddb2cbfc8840684c
-step 14 #a44aa51b5c74cd60
-step 15 #490c50358d864deb
-step 16 #2ab67b0acc2816c1
-step 17 #9a2cdabcdaed4cf7
-step 18 #c120917f4d97432a
-step 19 #00a041c8e20eb1d5
-step 20 #2842a0996945fd6b
-step 21 #65a9804f590135a8
-step 22 #31fef93f6b260cc9
-step 23 #f84d981cf82b320a
-step 24 #e57d236654252bed
-step 25 #842b481524ac51e7
-step 26 #142e3d3f3a1d88cb
-step 27 #bfe6f1b49c3eaf80
-step 28 #3cf856e911c15426
-step 29 #25a223c5880f291f
-step 30 #d62f0fba912695b8
-step 31 #0b0b8ea1c7af6612
-step 32 #ee9138236e7a2a83
-step 33 #c543bf7f79f7967c
-step 34 #07c707292aaf0495
-step 35 #db40f63f600c9ba8
-step 36 #af1d30e5151626b3
-step 37 #2c299c93d27bbbcd
-step 38 #a8631c70a23a5daa
-step 39 #2858379dbdf531b8
-step 40 #250833efc4f1224e
-step 41 #53ee3f776a4bd78a
-step 42 #389a2c3079f29840
-step 43 #2bb86fc647063a48
-step 44 #89d8cdd956488634
-step 45 #ebd84f72792d315e
-step 46 #022a485528178522
-step 47 #0f2b798bbadd2ea3
-step 48 #49b976a4f8c9d649
-step 49 #16dce1e8f41a2081
-step 50 #5290cbc214db6b89
-step 51 #0717de54c1af40d5
-step 52 #3dcbd1d183aba66a
-step 53 #5734403e9fa2f6c6
-step 54 #fa3a1d4c913479ec
-step 55 #216e395f59252bad
-step 56 #cc93642a83aabdaa
-step 57 #c44e5388eb1ce2d0
-step 58 #f166700bca78b969
-step 59 #30b7ca408f2a8038
-step 60 #fa35ac79dceddeae
-step 61 #4f3f043366d3fb72
-state #baeb77655f59647a
+create {"finished":false,"deadlock":false} #f8dc89ed256650f7
+step 1 #776c3bd0fb537d03
+step 2 #23800d31d316f158
+step 3 #886b3e54f63e91f8
+step 4 #1474045eff01c02a
+step 5 #4738a21d871493ab
+step 6 #d75386c3170b6b79
+step 7 #34db3dd581606199
+step 8 #aafdb2c1c5dbf03f
+step 9 #779a8eddd6e792db
+step 10 #849427f9fbd332cc
+step 11 #337a08bc62d87c98
+step 12 #898fe26df64a6a43
+step 13 #b1910caad603e2a2
+step 14 #ca8bb8099886af35
+step 15 #61b6e97ba409332b
+step 16 #54fb74e8ad932c64
+step 17 #c1966840495fc259
+step 18 #4c12ebaf6e9c9d8b
+step 19 #e6eb455cf5a41998
+step 20 #d2b9d0203ca72017
+step 21 #560e587f1080f2dd
+step 22 #b5ff860905a6911e
+step 23 #fb2b3183bc77e4fd
+step 24 #7d2284a5a6b4c7af
+step 25 #578978e6d5b0309a
+step 26 #d7b27c1f08e413bd
+step 27 #d80b1c810f016f88
+step 28 #f3d5145c1b79eff8
+step 29 #06e9c0cc76166eb6
+step 30 #80a00125a6a22926
+step 31 #f4cc6576acbe53c2
+step 32 #d6128359c9ffb97d
+step 33 #f9c8780b9bcb6195
+step 34 #2bea6e8c8b9dc6ce
+step 35 #22e5970485f3c26d
+step 36 #bc9699ac5472ec3a
+step 37 #b47b749027083544
+step 38 #7efb58e7425bebd5
+step 39 #2cba33f931c00a8c
+step 40 #0332f987c41967fa
+step 41 #a3f39ce6d162766e
+step 42 #0a0335b8f2ef5f4c
+step 43 #0960c7f96c0c0d5b
+step 44 #40f0419cd18f3460
+step 45 #82540704e67d2ae6
+step 46 #4383eb8117c69e09
+step 47 #e2c2b2c2b2fcedca
+step 48 #24febc049eb7642f
+step 49 #92a8c7fced07ad18
+step 50 #f478f7a14a35aeaa
+step 51 #1d28b0f37aa98abc
+step 52 #f3e5e55691d154a9
+step 53 #5db3364d283620c9
+step 54 #6d6685b1f2a89b81
+step 55 #4865b67781c51c93
+step 56 #826e9ae9766eee5e
+step 57 #5ae03985eccd04c3
+step 58 #45217d1598dd5d18
+step 59 #93b038bb099b6ff0
+step 60 #1a9f38a505cc959f
+step 61 #9336f9ec17750b13
+state #b628562a3c0c7833
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #616bf42467b9c35c
-step 1 DECL Cliente[1]: text S =  | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #c5c92aff492e85af
-step 2 DECL Cliente[2]: text S =  | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #9fe20e921734caaa
-step 3 DECL Cliente[3]: text S =  | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #4c426798f7bbe777
-step 4 DECL Cliente[0]: text S =  | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #03748c90a1ab74fe
-step 5 DECL Cliente[1]: text res =  | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #6618c2351e7c9e2a
-step 6 DECL Cliente[2]: text res =  | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #bfa1b3b4edff2a4e
-step 7 DECL Cliente[3]: text res =  | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #9cc2ad454ada1902
-step 8 DECL Cliente[0]: text res =  | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #1a86a618f8ec7ce3
-step 9 ASSIGN Cliente[1]: S = secuencia 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #a8f249b7824a6a28
-step 10 ASSIGN Cliente[2]: S = secuencia 2 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #8ca3a644a1007a63
-step 11 ASSIGN Cliente[3]: S = secuencia 3 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #8f7fc54c51ee94d7
-step 12 ASSIGN Cliente[0]: S = secuencia 0 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #b4e46e6acbac0b50
-step 13 ENTER Cliente[1]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #72b7c92fe37fc361
-step 14 BLOCKED Cliente[2]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #cb00a2e85ec74cc0
-step 15 BLOCKED Cliente[3]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #a5a6fc2240e1b7b6
-step 16 BLOCKED Cliente[0]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #99e36a452e172a8e
-step 17 PUSH Cliente[1]: push(C, (1, secuencia 1)) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #88e79184641ce142
-step 18 SIGNAL Cliente[1]: signal(HayPedido) - sin efecto (cola vacía) | DECL Servidor: text sec =  | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #974529510bc55b6a
-step 19 WAIT Cliente[1]: wait(espera) - libera el monitor y se demora | ENTER Cliente[0]: entra a Admin.Pedido | DECL Servidor: text res =  | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #3b4d135122a7c1b8
-step 20 PUSH Cliente[0]: push(C, (0, secuencia 0)) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #dd5892b04eaf1784
-step 21 DECL Servidor: int aux = 0 | SIGNAL Cliente[0]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #b5f3f506079ae342
-step 22 BLOCKED Servidor: espera para entrar a Admin.Sig | WAIT Cliente[0]: wait(espera) - libera el monitor y se demora | ENTER Cliente[3]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #fe5421acf980971d
-step 23 PUSH Cliente[3]: push(C, (3, secuencia 3)) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #5a6c250b1fc1fc92
-step 24 SIGNAL Cliente[3]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #e1e538172604aaa9
-step 25 WAIT Cliente[3]: wait(espera) - libera el monitor y se demora | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #2cc1d41a26cb2af9
-step 26 POP Servidor: pop(C) => (1, secuencia 1) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #4910bc7fe1998653
-step 27 RETURN Servidor: retorna de Admin.Sig, libera el monitor | ENTER Cliente[2]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #2c71ebcbf80258f5
-step 28 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #529e86d248c7efba
-step 29 PUSH Cliente[2]: push(C, (2, secuencia 2)) | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #8d64b2d306a4a2d7
-step 30 SIGNAL Cliente[2]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #b35f7fdd0cbde67b
-step 31 ASSIGN Servidor: res = secuencia 1 analizada | WAIT Cliente[2]: wait(espera) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #ca3860deedd44c9b
-step 32 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #aa623bd59f756b1d
-step 33 ASSIGN Servidor: res[1] = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #e62d057e888f861f
-step 34 SIGNAL Servidor: signal(espera) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #6872993dbdfa8b4a
-step 35 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[1]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #54fea0a8efc10446
-step 36 ASSIGN Cliente[1]: R = secuencia 1 analizada | ASSIGN Servidor: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #834b139ec19fff7d
-step 37 RETURN Cliente[1]: retorna de Admin.Pedido, libera el monitor | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #301ad07eec1cff6a
-step 38 ENTER Servidor: entra a Admin.Sig | WRITE Cliente[1]: write(Cliente 1: recibí secuencia 1 analizada) | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #25749ef90551780a
-step 39 POP Servidor: pop(C) => (0, secuencia 0) | TERMINATED Cliente[1]: termina | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #66929e3632949bc1
-step 40 RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #5e828b45d16664ff
-step 41 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":41,"waiting":true} #78277d497ef10255
-step 42 {"finished":false,"deadlock":false,"instant":42,"waiting":true} #d19cdff6441285ff
-step 43 {"finished":false,"deadlock":false,"instant":43,"waiting":true} #89fd5a8a79c41e88
-step 44 ASSIGN Servidor: res = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #9c24724ce370ddbb
-step 45 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #8edcb23e8db10d72
-step 46 ASSIGN Servidor: res[0] = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #1e3f91b8ab9feb14
-step 47 SIGNAL Servidor: signal(espera) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #b24c85c95b4d3e97
-step 48 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[0]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #2a5f62bbf9f48de0
-step 49 ASSIGN Cliente[0]: R = secuencia 0 analizada | ASSIGN Servidor: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #1e40949717649d46
-step 50 BLOCKED Servidor: espera para entrar a Admin.Sig | RETURN Cliente[0]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #9789f010d90aed7b
-step 51 WRITE Cliente[0]: write(Cliente 0: recibí secuencia 0 analizada) | POP Servidor: pop(C) => (3, secuencia 3) | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #3c4e0bfc78cab979
-step 52 TERMINATED Cliente[0]: termina | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #389d7f1748effd11
-step 53 RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #c56526a39f63340d
-step 54 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":54,"waiting":true} #d337bf735843bb7b
-step 55 {"finished":false,"deadlock":false,"instant":55,"waiting":true} #e924fefabf1d370e
-step 56 {"finished":false,"deadlock":false,"instant":56,"waiting":true} #65515e114b4b0fee
-step 57 ASSIGN Servidor: res = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #b20ff3f99d94a210
-step 58 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #c11eaf1e86fcd48b
-step 59 ASSIGN Servidor: res[3] = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #9b5029a420fde250
-step 60 SIGNAL Servidor: signal(espera) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #59054a66e0b12939
-step 61 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[3]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #78ae0f45fe8c4fcd
-step 62 ASSIGN Cliente[3]: R = secuencia 3 analizada | ASSIGN Servidor: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #b8858aa49aa3d9f0
-step 63 RETURN Cliente[3]: retorna de Admin.Pedido, libera el monitor | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #b65d106373721d46
-step 64 ENTER Servidor: entra a Admin.Sig | WRITE Cliente[3]: write(Cliente 3: recibí secuencia 3 analizada) | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #303888a822143a06
-step 65 POP Servidor: pop(C) => (2, secuencia 2) | TERMINATED Cliente[3]: termina | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #bbc8b5e544af5751
-step 66 RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #b1549815f0a5a6fd
-step 67 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":67,"waiting":true} #8401bc3f61455ded
-step 68 {"finished":false,"deadlock":false,"instant":68,"waiting":true} #53f5225bb580f6e7
-step 69 {"finished":false,"deadlock":false,"instant":69,"waiting":true} #fd8e5d07d3f4de3b
-step 70 ASSIGN Servidor: res = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #b7898ad0a543f3e1
-step 71 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #77bca5a346de8586
-step 72 ASSIGN Servidor: res[2] = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #f6fc281decaa2a11
-step 73 SIGNAL Servidor: signal(espera) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #84773fd9cebd1a9c
-step 74 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[2]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #bd0f81831c07f887
-step 75 ASSIGN Cliente[2]: R = secuencia 2 analizada | ASSIGN Servidor: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #35c60640d36f9f2e
-step 76 RETURN Cliente[2]: retorna de Admin.Pedido, libera el monitor | TERMINATED Servidor: termina | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #58249d8a54cc16aa
-step 77 WRITE Cliente[2]: write(Cliente 2: recibí secuencia 2 analizada) | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #2016f0917e507b4d
-step 78 TERMINATED Cliente[2]: termina | {"finished":true,"deadlock":false,"instant":78,"waiting":false} #c814a9333129c770
-state #1786f5785a10959c
+create {"finished":false,"deadlock":false} #36444079837f2c59
+step 1 DECL Cliente[1]: text S =  | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #cfff0a25a7919f59
+step 2 DECL Cliente[2]: text S =  | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #e05a16859ce40e3e
+step 3 DECL Cliente[3]: text S =  | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #584cad02007abfed
+step 4 DECL Cliente[0]: text S =  | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #cde0aa73a276a1fb
+step 5 DECL Cliente[1]: text res =  | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #14f5d7b9a06f10e7
+step 6 DECL Cliente[2]: text res =  | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #9da7b3aeb9a20fe1
+step 7 DECL Cliente[3]: text res =  | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #da9bf5ae6da80a8a
+step 8 DECL Cliente[0]: text res =  | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #d8ad3ec6a783fc16
+step 9 ASSIGN Cliente[1]: S = secuencia 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #188488cc92392de6
+step 10 ASSIGN Cliente[2]: S = secuencia 2 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #31cedf19d1138c9f
+step 11 ASSIGN Cliente[3]: S = secuencia 3 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #f8ac4b8aab8f411a
+step 12 ASSIGN Cliente[0]: S = secuencia 0 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #579eaea061deb9e0
+step 13 ENTER Cliente[1]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #86d4189e6bb1658d
+step 14 BLOCKED Cliente[2]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #83f670558e798f2c
+step 15 BLOCKED Cliente[3]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #06e97ed8a613103d
+step 16 BLOCKED Cliente[0]: espera para entrar a Admin.Pedido | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #aaf1ee50c3639660
+step 17 PUSH Cliente[1]: push(C, (1, secuencia 1)) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #50a08f9082eca27d
+step 18 SIGNAL Cliente[1]: signal(HayPedido) - sin efecto (cola vacía) | DECL Servidor: text sec =  | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #6440b1838ae52ff8
+step 19 WAIT Cliente[1]: wait(espera) - libera el monitor y se demora | ENTER Cliente[0]: entra a Admin.Pedido | DECL Servidor: text res =  | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #7b391aa054ba4957
+step 20 PUSH Cliente[0]: push(C, (0, secuencia 0)) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #9ab1421d6026d9fa
+step 21 DECL Servidor: int aux = 0 | SIGNAL Cliente[0]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #7ce712ee5cd17a32
+step 22 BLOCKED Servidor: espera para entrar a Admin.Sig | WAIT Cliente[0]: wait(espera) - libera el monitor y se demora | ENTER Cliente[3]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #c2367f976aeb3bd3
+step 23 PUSH Cliente[3]: push(C, (3, secuencia 3)) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #73a12be38a25ae0c
+step 24 SIGNAL Cliente[3]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #1383dc22f095089f
+step 25 WAIT Cliente[3]: wait(espera) - libera el monitor y se demora | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #7b112495a3e95f07
+step 26 POP Servidor: pop(C) => (1, secuencia 1) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #4717a4d3b73175b9
+step 27 RETURN Servidor: retorna de Admin.Sig, libera el monitor | ENTER Cliente[2]: entra a Admin.Pedido | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #ede465f9c532d577
+step 28 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #2cf5e4f404c34bdf
+step 29 PUSH Cliente[2]: push(C, (2, secuencia 2)) | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #9d48847f7fc99023
+step 30 SIGNAL Cliente[2]: signal(HayPedido) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #93cb67f41b34404e
+step 31 ASSIGN Servidor: res = secuencia 1 analizada | WAIT Cliente[2]: wait(espera) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #19f124689f4a3f85
+step 32 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #9c6d4488cafefe94
+step 33 ASSIGN Servidor: res[1] = secuencia 1 analizada | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #3628065971679146
+step 34 SIGNAL Servidor: signal(espera) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #e04df9bc62935300
+step 35 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[1]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #0b776c2fb3d32500
+step 36 ASSIGN Cliente[1]: R = secuencia 1 analizada | ASSIGN Servidor: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #1dd517bf05e08129
+step 37 RETURN Cliente[1]: retorna de Admin.Pedido, libera el monitor | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #bca62b8f24ecfca1
+step 38 ENTER Servidor: entra a Admin.Sig | WRITE Cliente[1]: write(Cliente 1: recibí secuencia 1 analizada) | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #251eedd4fc4e9832
+step 39 POP Servidor: pop(C) => (0, secuencia 0) | TERMINATED Cliente[1]: termina | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #1f016840c5ebf7d5
+step 40 RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #0bb64b4fcf7670a3
+step 41 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":41,"waiting":true} #e9f0c1ba136d663d
+step 42 {"finished":false,"deadlock":false,"instant":42,"waiting":true} #baf808e0eb3c1c18
+step 43 {"finished":false,"deadlock":false,"instant":43,"waiting":true} #14ba1bf76f45b84b
+step 44 ASSIGN Servidor: res = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #291d2c4dbad3bfad
+step 45 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #ec114e60ebf50c04
+step 46 ASSIGN Servidor: res[0] = secuencia 0 analizada | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #1cc88c2cc28bf041
+step 47 SIGNAL Servidor: signal(espera) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #18a0ba735cc49eda
+step 48 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[0]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #db9d13193bb86bb2
+step 49 ASSIGN Cliente[0]: R = secuencia 0 analizada | ASSIGN Servidor: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #04aa94a5d92e9a80
+step 50 BLOCKED Servidor: espera para entrar a Admin.Sig | RETURN Cliente[0]: retorna de Admin.Pedido, libera el monitor | ENTER Servidor: entra a Admin.Sig | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #c49aecc28d99a575
+step 51 WRITE Cliente[0]: write(Cliente 0: recibí secuencia 0 analizada) | POP Servidor: pop(C) => (3, secuencia 3) | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #d0690b783f69d8d4
+step 52 TERMINATED Cliente[0]: termina | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #7423cfe6c5c2ae2c
+step 53 RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #bea8957f46851983
+step 54 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":54,"waiting":true} #d13fd57bac12561b
+step 55 {"finished":false,"deadlock":false,"instant":55,"waiting":true} #070201c96b3d7815
+step 56 {"finished":false,"deadlock":false,"instant":56,"waiting":true} #ec8a7596042db9fb
+step 57 ASSIGN Servidor: res = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #0d7f33c26630744f
+step 58 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #bae4e3d701d6e893
+step 59 ASSIGN Servidor: res[3] = secuencia 3 analizada | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #81498541e7788ca9
+step 60 SIGNAL Servidor: signal(espera) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #705a537084373d49
+step 61 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[3]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #b935888a8129f5b1
+step 62 ASSIGN Cliente[3]: R = secuencia 3 analizada | ASSIGN Servidor: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #c2470b816c577e38
+step 63 RETURN Cliente[3]: retorna de Admin.Pedido, libera el monitor | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #cadaee555ff68e4c
+step 64 ENTER Servidor: entra a Admin.Sig | WRITE Cliente[3]: write(Cliente 3: recibí secuencia 3 analizada) | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #911c5c88392a4979
+step 65 POP Servidor: pop(C) => (2, secuencia 2) | TERMINATED Cliente[3]: termina | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #8f3489f08c7aeeea
+step 66 RETURN Servidor: retorna de Admin.Sig, libera el monitor | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #fbc558d90ae819a9
+step 67 DELAY Servidor: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":67,"waiting":true} #f06ca16b2f0faab6
+step 68 {"finished":false,"deadlock":false,"instant":68,"waiting":true} #0ed004e971fb1784
+step 69 {"finished":false,"deadlock":false,"instant":69,"waiting":true} #efd524aca6618746
+step 70 ASSIGN Servidor: res = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #32c11ae7d93b096c
+step 71 ENTER Servidor: entra a Admin.Resultado | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #a5e02f4571169fa4
+step 72 ASSIGN Servidor: res[2] = secuencia 2 analizada | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #33e81f8ce4051eaf
+step 73 SIGNAL Servidor: signal(espera) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #26041d9c898857ef
+step 74 RETURN Servidor: retorna de Admin.Resultado, libera el monitor | REENTER Cliente[2]: reingresa a Admin | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #b5903d1ca2c078a5
+step 75 ASSIGN Cliente[2]: R = secuencia 2 analizada | ASSIGN Servidor: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #cbef37cb9b7e7295
+step 76 RETURN Cliente[2]: retorna de Admin.Pedido, libera el monitor | TERMINATED Servidor: termina | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #6f9a85e4acd1ebf1
+step 77 WRITE Cliente[2]: write(Cliente 2: recibí secuencia 2 analizada) | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #cbf49be011a76215
+step 78 TERMINATED Cliente[2]: termina | {"finished":true,"deadlock":false,"instant":78,"waiting":false} #6082f3b56f7675b0
+state #dcbe9ba7c0272541

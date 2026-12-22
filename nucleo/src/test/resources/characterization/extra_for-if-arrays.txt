@@ -1,188 +1,188 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #ad2501154dcc1f8e
-step 1 DECL P[4]: double r = 0.0 | DECL P[2]: double r = 0.0 | DECL P[3]: double r = 0.0 | DECL P[0]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #50ebfc120efe774e
-step 2 ENTER P[3]: entra a M.f | BLOCKED P[2]: espera para entrar a M.f | BLOCKED P[4]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #07cbda51cd2be0a6
-step 3 DECL P[1]: double r = 0.0 | ASSIGN P[3]: a[3]-- => -1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #6da2a7230443758d
-step 4 BLOCKED P[1]: espera para entrar a M.f | BLOCKED P[0]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #114b24f65734b284
-step 5 ASSIGN P[3]: r = 0.0 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #71d3984f515f327e
-step 6 RETURN P[3]: retorna de M.f, libera el monitor | ENTER P[0]: entra a M.f | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #0fdfb8cae68edfe3
-step 7 ASSIGN P[0]: a[0]++ => 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #4fdbeb70f5da3960
-step 8 ASSIGN P[0]: d = 0.5 | WRITE P[3]: write(3: 0.0) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #32079a3057709907
-step 9 TERMINATED P[3]: termina | ASSIGN P[0]: r = 0.5 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #700568996e258dd3
-step 10 RETURN P[0]: retorna de M.f, libera el monitor | ENTER P[4]: entra a M.f | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #e369f15b4f575bb0
-step 11 ASSIGN P[4]: a[4]++ => 17 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #963e52694ae283e5
-step 12 WRITE P[0]: write(0: 0.5) | ASSIGN P[4]: d = 1.0 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #c52251b9f7ebaf60
-step 13 TERMINATED P[0]: termina | ASSIGN P[4]: r = 1.0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #dab97bc793ee048b
-step 14 RETURN P[4]: retorna de M.f, libera el monitor | ENTER P[1]: entra a M.f | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #bb0e294d2662a820
-step 15 ASSIGN P[1]: a[1]-- => -1 | WRITE P[4]: write(4: 1.0) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #1b1de7fda176fd1a
-step 16 TERMINATED P[4]: termina | ASSIGN P[1]: r = 1.0 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #f5cc8e3ac42b9f75
-step 17 RETURN P[1]: retorna de M.f, libera el monitor | ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #9bc35c57fba47c4a
-step 18 ASSIGN P[2]: a[2]++ => 5 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #d757783bc8094d31
-step 19 WRITE P[1]: write(1: 1.0) | ASSIGN P[2]: d = 1.5 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #39f6892befa39f4b
-step 20 ASSIGN P[2]: r = 1.5 | TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #9db32f0176816576
-step 21 RETURN P[2]: retorna de M.f, libera el monitor | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #2224f8453ddd0c48
-step 22 WRITE P[2]: write(2: 1.5) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #3489e6507e0a5271
-step 23 TERMINATED P[2]: termina | {"finished":true,"deadlock":false,"instant":23,"waiting":false} #8a16604c1efbaadc
-state #7195da7cc3c5e0b0
+create {"finished":false,"deadlock":false} #ebb6b8c4327990c1
+step 1 DECL P[4]: double r = 0.0 | DECL P[2]: double r = 0.0 | DECL P[3]: double r = 0.0 | DECL P[0]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #cf1d0d0bd2757967
+step 2 ENTER P[3]: entra a M.f | BLOCKED P[2]: espera para entrar a M.f | BLOCKED P[4]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #eb2d0259d1788e91
+step 3 DECL P[1]: double r = 0.0 | ASSIGN P[3]: a[3]-- => -1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #bbfdd6dd40aec409
+step 4 BLOCKED P[1]: espera para entrar a M.f | BLOCKED P[0]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #5aeb9097680baeb4
+step 5 ASSIGN P[3]: r = 0.0 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #17e4fb0267726b25
+step 6 RETURN P[3]: retorna de M.f, libera el monitor | ENTER P[0]: entra a M.f | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #cc847f52d29d6a98
+step 7 ASSIGN P[0]: a[0]++ => 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #48b61193bc8e1c61
+step 8 ASSIGN P[0]: d = 0.5 | WRITE P[3]: write(3: 0.0) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #2544a120d6ed9d86
+step 9 TERMINATED P[3]: termina | ASSIGN P[0]: r = 0.5 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #efc7bd81db8a2b2d
+step 10 RETURN P[0]: retorna de M.f, libera el monitor | ENTER P[4]: entra a M.f | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #bd1f1b47b5149467
+step 11 ASSIGN P[4]: a[4]++ => 17 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #1338377d74df4a66
+step 12 WRITE P[0]: write(0: 0.5) | ASSIGN P[4]: d = 1.0 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #71253e9439d34efa
+step 13 TERMINATED P[0]: termina | ASSIGN P[4]: r = 1.0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #eec71e21301865e8
+step 14 RETURN P[4]: retorna de M.f, libera el monitor | ENTER P[1]: entra a M.f | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #3fc4e1665dea510f
+step 15 ASSIGN P[1]: a[1]-- => -1 | WRITE P[4]: write(4: 1.0) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #6dc1e2f40e9b0156
+step 16 TERMINATED P[4]: termina | ASSIGN P[1]: r = 1.0 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #e8f35ba52d5bcbe0
+step 17 RETURN P[1]: retorna de M.f, libera el monitor | ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #5fffca43a6943f93
+step 18 ASSIGN P[2]: a[2]++ => 5 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #40324019de9ce74d
+step 19 WRITE P[1]: write(1: 1.0) | ASSIGN P[2]: d = 1.5 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #9065c7d9c6bdcacc
+step 20 ASSIGN P[2]: r = 1.5 | TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #775cea58a5af2851
+step 21 RETURN P[2]: retorna de M.f, libera el monitor | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #e9b656eee3921f57
+step 22 WRITE P[2]: write(2: 1.5) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #f0135352e3475da5
+step 23 TERMINATED P[2]: termina | {"finished":true,"deadlock":false,"instant":23,"waiting":false} #459df5131ffbace1
+state #8da475eed30f0a6a
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #80bbf6c44826fb5d
-step 1 #de309d8bfa22b5e7
-step 2 #9031c4c9130c94da
-step 3 #cce067286b843e88
-step 4 #82447d855ca17788
-step 5 #27180c23ebabd8e1
-step 6 #7f5f848bc8b60ad3
-step 7 #2ce1a2f8f8b63aff
-step 8 #bbbe2642839a4070
-step 9 #a2ce74317a277685
-step 10 #bbd6eb14921b68b0
-step 11 #5986593c9ca522d1
-step 12 #79af7265af4d7c72
-step 13 #5e37577334feb052
-step 14 #102509dc091e213d
-step 15 #d4c407844fda2d44
-step 16 #693141ff19b73a6e
-step 17 #3184b5c8fa580bb5
-step 18 #8916c3f015b3e1f0
-step 19 #6b17dd84f0f4cc77
-step 20 #141dfad8bfa1f9d5
-step 21 #2bc5f5d35ed564b7
-step 22 #02fafe8d334e0124
-step 23 #5bbcfd6306609bf8
-step 24 #234b292ccb3298da
-state #bd637ba52a27a2c4
+create {"finished":false,"deadlock":false} #20df6a811d943040
+step 1 #308d47d0fad85e1a
+step 2 #590cbf6e498b623f
+step 3 #274d1ec5fdfdda18
+step 4 #aab4eb4b2ad9ecd5
+step 5 #a2346594fecff945
+step 6 #45a4f837fd974b65
+step 7 #fb9dcca315408e7a
+step 8 #16197fc1c68f9478
+step 9 #a0d0edf0058c1ab0
+step 10 #9aae7e6fd59c6afc
+step 11 #2aa33bfbf3a4cf25
+step 12 #2bef6ee2cc58b53e
+step 13 #5786b62022208d35
+step 14 #9e5aa0f3a5b07d3b
+step 15 #ac3d6010ed0419c8
+step 16 #e538156fc5589c50
+step 17 #15b4a259f4719df0
+step 18 #25efec5d7f837947
+step 19 #43aeef0546fd6443
+step 20 #d7a348494532060f
+step 21 #fc7805e3067cf620
+step 22 #2d098be9c7946b73
+step 23 #b52f5cf86bbf37b7
+step 24 #da0599db256f7adc
+state #ab1de656d80cb423
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #34546f6f2b509f67
-step 1 #7c4e16dbfb116249
-step 2 #1e4840618748b1de
-step 3 #a9f5c31e18555230
-step 4 #6595bc05afa07aba
-step 5 #ff7e5d3aa58f4ea8
-step 6 #02be0e3f17b685e5
-step 7 #6850081728b2b871
-step 8 #730e1828adc9d550
-step 9 #e94d7f7fa71410ba
-step 10 #85c5a88723aa2619
-step 11 #0fc74802caa3548e
-step 12 #3ed2174f0180e29f
-step 13 #146004ee5b0e7ad9
-step 14 #4b3567f8c478b828
-step 15 #c9f763c458ee1d45
-step 16 #ce61415e89692d9d
-step 17 #af3ef2183e81d628
-step 18 #fea97693cd2cb5ad
-step 19 #404e57ba5018285a
-step 20 #f4dc72a1d9de1287
-step 21 #a33e8e4bbf9ac251
-step 22 #8b04a906ad95874a
-step 23 #82b2c5bec98b9796
-state #a2cfc3f1c88456eb
+create {"finished":false,"deadlock":false} #e1ed2b8e288c7217
+step 1 #01c2821fa0059ec3
+step 2 #57677da064865e4a
+step 3 #758ac82ab40477f3
+step 4 #71db360e3b846eb7
+step 5 #d2e306b632123b59
+step 6 #3a1556f5775b0976
+step 7 #4d3f3c2c5c13f07c
+step 8 #0f167a12cc051a5e
+step 9 #0a64c8b368a01056
+step 10 #0cf14105fd71d5a1
+step 11 #bf4a1b4abd3cf1b4
+step 12 #d64d1ef858ac7f5e
+step 13 #e75cc48dd819e471
+step 14 #1608eebbb5a255a3
+step 15 #b72e0448ebcf299b
+step 16 #e81c6ab98b02b91e
+step 17 #00806297c807bf2d
+step 18 #136eef1a77eaea12
+step 19 #e4da3758097e8492
+step 20 #e4b321b9c8ccec4a
+step 21 #c8950b4ea4cef170
+step 22 #c221180f9056eea7
+step 23 #38254e238e1551fd
+state #092d9aaf750c87be
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #ad2501154dcc1f8e
-step 1 DECL P[0]: double r = 0.0 | DECL P[1]: double r = 0.0 | DECL P[2]: double r = 0.0 | DECL P[3]: double r = 0.0 | DECL P[4]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #3c42d961d3c80368
-step 2 ENTER P[1]: entra a M.f | BLOCKED P[2]: espera para entrar a M.f | BLOCKED P[3]: espera para entrar a M.f | BLOCKED P[4]: espera para entrar a M.f | BLOCKED P[0]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #446bd0f8c5b42c82
-step 3 ASSIGN P[1]: a[1]-- => -1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #8c95bc032696e79a
-step 4 ASSIGN P[1]: r = 0.0 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #711511d0476cf748
-step 5 RETURN P[1]: retorna de M.f, libera el monitor | ENTER P[4]: entra a M.f | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #312823968f8e8ac7
-step 6 ASSIGN P[4]: a[4]++ => 17 | WRITE P[1]: write(1: 0.0) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #2324cd4d92aa94f3
-step 7 TERMINATED P[1]: termina | ASSIGN P[4]: d = 0.5 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #e53eb9fa13793b74
-step 8 ASSIGN P[4]: r = 0.5 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #23b9fef6dc3092c4
-step 9 RETURN P[4]: retorna de M.f, libera el monitor | ENTER P[3]: entra a M.f | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #00bdbf7fa6957632
-step 10 ASSIGN P[3]: a[3]-- => -1 | WRITE P[4]: write(4: 0.5) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #c617474842407eb5
-step 11 TERMINATED P[4]: termina | ASSIGN P[3]: r = 0.5 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #7e0993edc3e5908a
-step 12 RETURN P[3]: retorna de M.f, libera el monitor | ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #651ff07ad240b91c
-step 13 ASSIGN P[2]: a[2]++ => 5 | WRITE P[3]: write(3: 0.5) | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #db286184772ae417
-step 14 TERMINATED P[3]: termina | ASSIGN P[2]: d = 1.0 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #1d8a3d23752544d2
-step 15 ASSIGN P[2]: r = 1.0 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #5a43230701cda047
-step 16 RETURN P[2]: retorna de M.f, libera el monitor | ENTER P[0]: entra a M.f | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #febd69e4de5ba204
-step 17 ASSIGN P[0]: a[0]++ => 1 | WRITE P[2]: write(2: 1.0) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #6abd06cf3e41e658
-step 18 TERMINATED P[2]: termina | ASSIGN P[0]: d = 1.5 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #231db1fc9ff6cdf7
-step 19 ASSIGN P[0]: r = 1.5 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #2d8af85ca26c9065
-step 20 RETURN P[0]: retorna de M.f, libera el monitor | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #e820e9572c89d218
-step 21 WRITE P[0]: write(0: 1.5) | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #74895badfcf36c6e
-step 22 TERMINATED P[0]: termina | {"finished":true,"deadlock":false,"instant":22,"waiting":false} #4531711e67d1f315
-state #d90332216b1b7c3f
+create {"finished":false,"deadlock":false} #ebb6b8c4327990c1
+step 1 DECL P[0]: double r = 0.0 | DECL P[1]: double r = 0.0 | DECL P[2]: double r = 0.0 | DECL P[3]: double r = 0.0 | DECL P[4]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #580e34ba0263562b
+step 2 ENTER P[1]: entra a M.f | BLOCKED P[2]: espera para entrar a M.f | BLOCKED P[3]: espera para entrar a M.f | BLOCKED P[4]: espera para entrar a M.f | BLOCKED P[0]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #bebce52bc366251d
+step 3 ASSIGN P[1]: a[1]-- => -1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #23d5c91d34e6c233
+step 4 ASSIGN P[1]: r = 0.0 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #b06334f88f48a491
+step 5 RETURN P[1]: retorna de M.f, libera el monitor | ENTER P[4]: entra a M.f | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #f4b931cf0d178273
+step 6 ASSIGN P[4]: a[4]++ => 17 | WRITE P[1]: write(1: 0.0) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #185cf552c364aab3
+step 7 TERMINATED P[1]: termina | ASSIGN P[4]: d = 0.5 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #5f0a7a10b2c8f879
+step 8 ASSIGN P[4]: r = 0.5 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #153bae08b9cc7475
+step 9 RETURN P[4]: retorna de M.f, libera el monitor | ENTER P[3]: entra a M.f | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #a274f79ccd64d339
+step 10 ASSIGN P[3]: a[3]-- => -1 | WRITE P[4]: write(4: 0.5) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #c26c1d3c66549cc0
+step 11 TERMINATED P[4]: termina | ASSIGN P[3]: r = 0.5 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #774fdc683ecefa89
+step 12 RETURN P[3]: retorna de M.f, libera el monitor | ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #a830361c73f4a647
+step 13 ASSIGN P[2]: a[2]++ => 5 | WRITE P[3]: write(3: 0.5) | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #4d06778d7ea8fb10
+step 14 TERMINATED P[3]: termina | ASSIGN P[2]: d = 1.0 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #3d40f543b159106a
+step 15 ASSIGN P[2]: r = 1.0 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #6250947501e89530
+step 16 RETURN P[2]: retorna de M.f, libera el monitor | ENTER P[0]: entra a M.f | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #b6d464cd2b6a287c
+step 17 ASSIGN P[0]: a[0]++ => 1 | WRITE P[2]: write(2: 1.0) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #fe45b5f003aff404
+step 18 TERMINATED P[2]: termina | ASSIGN P[0]: d = 1.5 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #5e0e73222772334f
+step 19 ASSIGN P[0]: r = 1.5 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #81c9b85a9d3b97df
+step 20 RETURN P[0]: retorna de M.f, libera el monitor | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #c52a81037b726f0b
+step 21 WRITE P[0]: write(0: 1.5) | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #0240a90e4b6a36cd
+step 22 TERMINATED P[0]: termina | {"finished":true,"deadlock":false,"instant":22,"waiting":false} #67d22c24cc83e75e
+state #1664e9cb289c1217
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #80bbf6c44826fb5d
-step 1 #3c42d961d3c80368
-step 2 #446bd0f8c5b42c82
-step 3 #8c95bc032696e79a
-step 4 #711511d0476cf748
-step 5 #312823968f8e8ac7
-step 6 #2324cd4d92aa94f3
-step 7 #e53eb9fa13793b74
-step 8 #23b9fef6dc3092c4
-step 9 #00bdbf7fa6957632
-step 10 #c617474842407eb5
-step 11 #7e0993edc3e5908a
-step 12 #651ff07ad240b91c
-step 13 #db286184772ae417
-step 14 #1d8a3d23752544d2
-step 15 #5a43230701cda047
-step 16 #febd69e4de5ba204
-step 17 #6abd06cf3e41e658
-step 18 #231db1fc9ff6cdf7
-step 19 #2d8af85ca26c9065
-step 20 #e820e9572c89d218
-step 21 #74895badfcf36c6e
-step 22 #4531711e67d1f315
-state #d90332216b1b7c3f
+create {"finished":false,"deadlock":false} #20df6a811d943040
+step 1 #580e34ba0263562b
+step 2 #bebce52bc366251d
+step 3 #23d5c91d34e6c233
+step 4 #b06334f88f48a491
+step 5 #f4b931cf0d178273
+step 6 #185cf552c364aab3
+step 7 #5f0a7a10b2c8f879
+step 8 #153bae08b9cc7475
+step 9 #a274f79ccd64d339
+step 10 #c26c1d3c66549cc0
+step 11 #774fdc683ecefa89
+step 12 #a830361c73f4a647
+step 13 #4d06778d7ea8fb10
+step 14 #3d40f543b159106a
+step 15 #6250947501e89530
+step 16 #b6d464cd2b6a287c
+step 17 #fe45b5f003aff404
+step 18 #5e0e73222772334f
+step 19 #81c9b85a9d3b97df
+step 20 #c52a81037b726f0b
+step 21 #0240a90e4b6a36cd
+step 22 #67d22c24cc83e75e
+state #1664e9cb289c1217
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #34546f6f2b509f67
-step 1 #3c42d961d3c80368
-step 2 #446bd0f8c5b42c82
-step 3 #8c95bc032696e79a
-step 4 #711511d0476cf748
-step 5 #312823968f8e8ac7
-step 6 #2324cd4d92aa94f3
-step 7 #e53eb9fa13793b74
-step 8 #23b9fef6dc3092c4
-step 9 #89e70a979e44c917
-step 10 #91e4b25931ed3aa8
-step 11 #1ac9b71b983053e2
-step 12 #b5d328a7047553bf
-step 13 #d1be56231e27a8b4
-step 14 #e4a29e1aa25f167b
-step 15 #d8c42c488616e0e5
-step 16 #866db340ae0b429a
-step 17 #6cb2899f688c9c76
-step 18 #7ef101580c9413f9
-step 19 #bb0090b90abbb4ed
-step 20 #3ed615e421ef14ce
-step 21 #67102cb2874d1c21
-step 22 #e8f5915961d8310b
-state #a178b3bb81dc2ca6
+create {"finished":false,"deadlock":false} #e1ed2b8e288c7217
+step 1 #580e34ba0263562b
+step 2 #bebce52bc366251d
+step 3 #23d5c91d34e6c233
+step 4 #b06334f88f48a491
+step 5 #f4b931cf0d178273
+step 6 #185cf552c364aab3
+step 7 #5f0a7a10b2c8f879
+step 8 #153bae08b9cc7475
+step 9 #a9ed425e7d225c1a
+step 10 #cfe1fe77b7968338
+step 11 #648101cefec5675e
+step 12 #bedd678f241bd1d7
+step 13 #059898cfec2e169c
+step 14 #ac0752ec8b17c44a
+step 15 #24ac5cd418eb8fc5
+step 16 #84a4d4f69d62d63e
+step 17 #eed5285264297a82
+step 18 #df662a53625d5181
+step 19 #3f79bd1fe50d7a5a
+step 20 #bf23f96c6fb041d6
+step 21 #9302e23536a3315e
+step 22 #499b7990035126a8
+state #58272b61dc8145d8
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #ad2501154dcc1f8e
-step 1 DECL P[1]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #4174e75f40436a1b
-step 2 DECL P[2]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #f59fe7cefdfeb2a1
-step 3 DECL P[3]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #cd73783bcdefc0be
-step 4 DECL P[0]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #8e3432ddc7a19d4d
-step 5 ENTER P[1]: entra a M.f | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #56d3f5fb0658f09e
-step 6 BLOCKED P[2]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #d9a2696cce7715af
-step 7 BLOCKED P[3]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #22e72646b55cf31e
-step 8 BLOCKED P[0]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #9732698b4632ef68
-step 9 ASSIGN P[1]: a[1]-- => -1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #8930187ef18d204d
-step 10 ASSIGN P[1]: r = 0.0 | DECL P[4]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #927f3dec44331816
-step 11 RETURN P[1]: retorna de M.f, libera el monitor | ENTER P[0]: entra a M.f | BLOCKED P[4]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #8a31876a67e166a9
-step 12 ASSIGN P[0]: a[0]++ => 1 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #d57752aa948eab9f
-step 13 WRITE P[1]: write(1: 0.0) | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #49166f6ed6844229
-step 14 TERMINATED P[1]: termina | ASSIGN P[0]: d = 0.5 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #703306660ceb4466
-step 15 ASSIGN P[0]: r = 0.5 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #f328e3fb2dc16f85
-step 16 RETURN P[0]: retorna de M.f, libera el monitor | ENTER P[4]: entra a M.f | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #c5bf105b2ca62bb4
-step 17 ASSIGN P[4]: a[4]++ => 17 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #12f7a5d2985903c8
-step 18 ASSIGN P[4]: d = 1.0 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #eec4504b69aedfb5
-step 19 WRITE P[0]: write(0: 0.5) | ASSIGN P[4]: r = 1.0 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #27f51ed830024771
-step 20 TERMINATED P[0]: termina | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #de7f1ad4cf3ef40c
-step 21 RETURN P[4]: retorna de M.f, libera el monitor | ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #edafdebad931ba4f
-step 22 ASSIGN P[2]: a[2]++ => 5 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #8fc2d5a6f55261df
-step 23 WRITE P[4]: write(4: 1.0) | ASSIGN P[2]: d = 1.5 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #482b9504e0aa47d5
-step 24 TERMINATED P[4]: termina | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #4dd73eec0eaf018e
-step 25 ASSIGN P[2]: r = 1.5 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #2a0c514bc322f8f3
-step 26 RETURN P[2]: retorna de M.f, libera el monitor | ENTER P[3]: entra a M.f | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #0701f0d4b202cc78
-step 27 ASSIGN P[3]: a[3]-- => -1 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #362bf92201b4595d
-step 28 WRITE P[2]: write(2: 1.5) | ASSIGN P[3]: r = 1.5 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #edb826eb9e77009b
-step 29 RETURN P[3]: retorna de M.f, libera el monitor | TERMINATED P[2]: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #50a6db840fc43fd6
-step 30 WRITE P[3]: write(3: 1.5) | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #a0bdfdddbf030785
-step 31 TERMINATED P[3]: termina | {"finished":true,"deadlock":false,"instant":31,"waiting":false} #b5c8a08671f686ed
-state #348de575d6892f14
+create {"finished":false,"deadlock":false} #ebb6b8c4327990c1
+step 1 DECL P[1]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #b6f618bb91015ed2
+step 2 DECL P[2]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #ce551567d7ac3e73
+step 3 DECL P[3]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #748768b52141e37d
+step 4 DECL P[0]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #5d80749ac138c8bc
+step 5 ENTER P[1]: entra a M.f | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #663fc28c429e53a7
+step 6 BLOCKED P[2]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #aa008139190da66e
+step 7 BLOCKED P[3]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #098b5b7e2e5ae06a
+step 8 BLOCKED P[0]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #0fbd75eb2b9ae0b2
+step 9 ASSIGN P[1]: a[1]-- => -1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #240cb8543894516e
+step 10 ASSIGN P[1]: r = 0.0 | DECL P[4]: double r = 0.0 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #14c955ebbb3a6f29
+step 11 RETURN P[1]: retorna de M.f, libera el monitor | ENTER P[0]: entra a M.f | BLOCKED P[4]: espera para entrar a M.f | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #9e252f9fe9882961
+step 12 ASSIGN P[0]: a[0]++ => 1 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #7c9aad3f1504dcdb
+step 13 WRITE P[1]: write(1: 0.0) | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #1e55cfef496d488d
+step 14 TERMINATED P[1]: termina | ASSIGN P[0]: d = 0.5 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #0ccaa01bd8c2ab6a
+step 15 ASSIGN P[0]: r = 0.5 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #fde50a668a38fb1a
+step 16 RETURN P[0]: retorna de M.f, libera el monitor | ENTER P[4]: entra a M.f | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #7149dd2100b11c8f
+step 17 ASSIGN P[4]: a[4]++ => 17 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #eb78f435c7748ee0
+step 18 ASSIGN P[4]: d = 1.0 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #21176c255d8b3c97
+step 19 WRITE P[0]: write(0: 0.5) | ASSIGN P[4]: r = 1.0 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #59177f2845a2a27b
+step 20 TERMINATED P[0]: termina | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #9ad5dcf88184eab3
+step 21 RETURN P[4]: retorna de M.f, libera el monitor | ENTER P[2]: entra a M.f | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #bed7964ce0f3a38e
+step 22 ASSIGN P[2]: a[2]++ => 5 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #42e7e648782e9237
+step 23 WRITE P[4]: write(4: 1.0) | ASSIGN P[2]: d = 1.5 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #04425d82c448751b
+step 24 TERMINATED P[4]: termina | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #67cfa2e7992b5773
+step 25 ASSIGN P[2]: r = 1.5 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #62940bc9eeb8b7e9
+step 26 RETURN P[2]: retorna de M.f, libera el monitor | ENTER P[3]: entra a M.f | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #e92051281fd5cbc5
+step 27 ASSIGN P[3]: a[3]-- => -1 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #eb09b81495fd2f5a
+step 28 WRITE P[2]: write(2: 1.5) | ASSIGN P[3]: r = 1.5 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #1c8eb5d8f90edfa2
+step 29 RETURN P[3]: retorna de M.f, libera el monitor | TERMINATED P[2]: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #ef9998b95670d74b
+step 30 WRITE P[3]: write(3: 1.5) | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #6293bdf3b6bca4ac
+step 31 TERMINATED P[3]: termina | {"finished":true,"deadlock":false,"instant":31,"waiting":false} #58a5818bcfdc4dca
+state #6d44cb872926577a

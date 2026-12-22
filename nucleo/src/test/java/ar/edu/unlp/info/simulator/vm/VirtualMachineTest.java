@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Test;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -516,6 +517,96 @@ class VirtualMachineTest {
             enteredIds.add(vm.snapshot().monitors().get(0).lockOwner().id());
         }
         assertEquals(java.util.Set.of(2, 3), enteredIds);
+    }
+
+    /** Semillas espaciadas, como las del reloj que usa la interfaz (ver el test anterior). */
+    private static long spacedSeed(int k) {
+        return 1_763_000_000_000L + k * 7_919L;
+    }
+
+    /** El que tiene el monitor despues de que A retorna, con B y C en la cola de entrada. */
+    private static int ownerAfterRelease(VirtualMachine vm) {
+        for (int i = 0; i < 2; i++) vm.step(null, SchedulingPolicy.ROUND_ROBIN);
+        return vm.snapshot().monitors().get(0).lockOwner().id();
+    }
+
+    /** ADR 0011: el proceso que el usuario elige de la cola de entrada es el que entra. */
+    @Test
+    void chosenEntrantEntersWhenMonitorIsReleased() {
+        for (int chosen : new int[] {2, 3}) {
+            for (int k = 0; k < 25; k++) {
+                VirtualMachine vm = TestSupport.compileAndBuild(ENTRY_QUEUE, spacedSeed(k));
+                vm.step(null, SchedulingPolicy.ROUND_ROBIN);   // A entra, B y C a la cola
+                assertTrue(vm.toggleChosenEntrant(chosen));
+                assertTrue(vm.snapshot().processes().get(chosen - 1).chosenToEnter());
+                assertEquals(chosen, ownerAfterRelease(vm), "semilla " + spacedSeed(k));
+                assertFalse(vm.snapshot().processes().get(chosen - 1).chosenToEnter(),
+                        "la eleccion vale para una sola entrada");
+            }
+        }
+    }
+
+    /** ADR 0011: elegir a otro reemplaza la eleccion anterior del mismo monitor. */
+    @Test
+    void choosingAnotherEntrantReplacesThePreviousChoice() {
+        VirtualMachine vm = TestSupport.compileAndBuild(ENTRY_QUEUE, spacedSeed(0));
+        vm.step(null, SchedulingPolicy.ROUND_ROBIN);
+        vm.toggleChosenEntrant(2);
+        vm.toggleChosenEntrant(3);
+        assertFalse(vm.snapshot().processes().get(1).chosenToEnter());
+        assertEquals(3, ownerAfterRelease(vm));
+    }
+
+    /**
+     * ADR 0011: desmarcar deja todo como si no se hubiera elegido: se sortea y el azar se
+     * consume igual, asi que con la misma semilla entra el mismo proceso.
+     */
+    @Test
+    void unchoosingRestoresTheDraw() {
+        for (int k = 0; k < 25; k++) {
+            VirtualMachine plain = TestSupport.compileAndBuild(ENTRY_QUEUE, spacedSeed(k));
+            plain.step(null, SchedulingPolicy.ROUND_ROBIN);
+            VirtualMachine toggled = TestSupport.compileAndBuild(ENTRY_QUEUE, spacedSeed(k));
+            toggled.step(null, SchedulingPolicy.ROUND_ROBIN);
+            toggled.toggleChosenEntrant(2);
+            toggled.toggleChosenEntrant(2);
+            assertEquals(ownerAfterRelease(plain), ownerAfterRelease(toggled));
+        }
+    }
+
+    /** ADR 0011: solo se puede elegir a un proceso que esta en una cola de entrada. */
+    @Test
+    void onlyProcessesInAnEntryQueueCanBeChosen() {
+        VirtualMachine vm = TestSupport.compileAndBuild(ENTRY_QUEUE, spacedSeed(0));
+        assertFalse(vm.toggleChosenEntrant(2), "antes del primer paso nadie compite");
+        vm.step(null, SchedulingPolicy.ROUND_ROBIN);
+        assertFalse(vm.toggleChosenEntrant(1), "A tiene el monitor");
+        assertFalse(vm.toggleChosenEntrant(99), "no existe");
+        assertTrue(vm.snapshot().processes().stream().noneMatch(Snapshot.ProcessView::chosenToEnter));
+    }
+
+    /** ADR 0011: el despertado por signal compite en la cola de entrada y tambien se puede elegir. */
+    @Test
+    void signaledProcessCanBeChosenToEnter() {
+        VirtualMachine vm = TestSupport.compileAndBuild("""
+                monitor M { bool listo = false; cond c;
+                  procedure esperar() { while (not listo) { wait(c); } }
+                  procedure avisar() { listo = true; signal(c); } }
+                process W { M.esperar(); }
+                process S { M.avisar(); }
+                process X { M.esperar(); }
+                """, spacedSeed(0));
+        vm.step(1, SchedulingPolicy.ROUND_ROBIN);   // W entra
+        vm.step(1, SchedulingPolicy.ROUND_ROBIN);   // W: wait(c), libera el monitor
+        vm.step(2, SchedulingPolicy.ROUND_ROBIN);   // S entra
+        vm.step(2, SchedulingPolicy.ROUND_ROBIN);   // S: listo = true
+        vm.step(3, SchedulingPolicy.ROUND_ROBIN);   // X a la cola de entrada
+        vm.step(2, SchedulingPolicy.ROUND_ROBIN);   // S: signal(c), W a la cola de entrada
+        assertEquals(java.util.List.of(3, 1), vm.snapshot().monitors().get(0).entryQueue()
+                .stream().map(Snapshot.ProcRef::id).toList());
+        assertTrue(vm.toggleChosenEntrant(1));
+        vm.step(2, SchedulingPolicy.ROUND_ROBIN);   // S retorna y entra el elegido
+        assertEquals(1, vm.snapshot().monitors().get(0).lockOwner().id());
     }
 
     /** VI-1: un proceso que falla queda con su error y la linea donde ocurrio. */

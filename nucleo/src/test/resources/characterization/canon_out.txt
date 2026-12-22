@@ -1,125 +1,125 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #d1d2bf73cee172ea
-step 1 ENTER Suma: entra a TOTAL.incrementar | DECL Chequeo: int leido = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #bea666201b7240e0
-step 2 ASSIGN Suma: cant = 1 | BLOCKED Chequeo: espera para entrar a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #8ce3e43117f38e76
-step 3 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #1b05b856e6abc8c2
-step 4 ASSIGN Chequeo: R = 1 | ASSIGN Suma: i++ => 2 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #659edc0f4f7ffef7
-step 5 RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #7260053f6629dbd2
-step 6 BLOCKED Chequeo: espera para entrar a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #4dbc5541bf7c2dae
-step 7 ASSIGN Suma: cant = 2 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #8f88c05be86c7426
-step 8 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #ddd7f4f76540afcb
-step 9 ASSIGN Suma: i++ => 3 | ASSIGN Chequeo: R = 2 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #2763946eebbf0cee
-step 10 RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #70e6059fcdea4a82
-step 11 TERMINATED Chequeo: termina | ASSIGN Suma: cant = 3 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #f2cae1a373bc2ee7
-step 12 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #a7daaa9205fd28c9
-step 13 ASSIGN Suma: i++ => 4 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #39940ba66422751e
-step 14 TERMINATED Suma: termina | {"finished":true,"deadlock":false,"instant":14,"waiting":false} #ad49140dde7f9d62
-state #23262b686f660cc1
+create {"finished":false,"deadlock":false} #530c3ff51c64764b
+step 1 ENTER Suma: entra a TOTAL.incrementar | DECL Chequeo: int leido = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #e05ba50e402aeac6
+step 2 ASSIGN Suma: cant = 1 | BLOCKED Chequeo: espera para entrar a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #2abd12e6afe9172b
+step 3 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #8332cfccf0e53cab
+step 4 ASSIGN Chequeo: R = 1 | ASSIGN Suma: i++ => 2 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #75fffeec460ea78a
+step 5 RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #36d6876962a95986
+step 6 BLOCKED Chequeo: espera para entrar a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #3ecf4715ca1225a1
+step 7 ASSIGN Suma: cant = 2 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #ab0213265fa26248
+step 8 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #a1c25f075a56de98
+step 9 ASSIGN Suma: i++ => 3 | ASSIGN Chequeo: R = 2 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #0f2a3d586482707b
+step 10 RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #7d664903c9fb9534
+step 11 TERMINATED Chequeo: termina | ASSIGN Suma: cant = 3 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #9cb321ee8f1f4ee1
+step 12 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #a56da448ecc9f572
+step 13 ASSIGN Suma: i++ => 4 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #66de8b839c3527af
+step 14 TERMINATED Suma: termina | {"finished":true,"deadlock":false,"instant":14,"waiting":false} #f122458983747931
+state #5b66256404560f81
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #419cab981ac44dd8
-step 1 #a9ef5777eb89e03a
-step 2 #5753fac80e584ba6
-step 3 #3090fa35ad9a2443
-step 4 #3f06f50dfd012eee
-step 5 #9f71903950647e21
-step 6 #93ad14cc6ca81797
-step 7 #1beffd717f2ddaad
-step 8 #2031561db80e5adc
-step 9 #1e6d60f4bed57350
-step 10 #88bfafafcad739b5
-step 11 #69f65391d5c2906c
-step 12 #f408e23f8a85f60b
-step 13 #ed8bbda9fd60be71
-step 14 #d51dffa28b6469d5
-step 15 #ab4659ddbf276914
-step 16 #d823051c9a3167a4
-step 17 #5db32f38592646ed
-step 18 #bc0dfadcc8c9021f
-state #f7dfb8787d606add
+create {"finished":false,"deadlock":false} #d613a403a0e0e6d7
+step 1 #752417101378b818
+step 2 #ff52e6903363c1f2
+step 3 #db5a55b766c518ff
+step 4 #ec74c35e6363e1f7
+step 5 #517e4f9957a34659
+step 6 #53372d631821da04
+step 7 #5d3e1f0f0bc95d9c
+step 8 #d615dd74931aeae6
+step 9 #0acf45bac4597424
+step 10 #7498a2ba1bb54788
+step 11 #3e3f983dc88d1016
+step 12 #0e3f496aac1150b8
+step 13 #ca7b3deecaf4e546
+step 14 #ae5fa83a3c7b29cb
+step 15 #82603ff79fafb0f7
+step 16 #58ebd67e35fab231
+step 17 #4b3759036e252987
+step 18 #f82c5692d9067707
+state #7671a148a355d9fa
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #04a5d8fe9b80feb8
-step 1 #bea666201b7240e0
-step 2 #adddf05b3819eb87
-step 3 #83abd00ea7a82682
-step 4 #071e4a466d2cf524
-step 5 #122b2883de6d90db
-step 6 #40e3b105a72c871f
-step 7 #e36e2ad6e2a77654
-step 8 #3fe28380792ed028
-step 9 #3ec6abe748c286c9
-step 10 #405196229a0a9c0f
-step 11 #489f11ced1bc3c71
-step 12 #050e50ba813cc8d2
-step 13 #e163ae316f671265
-step 14 #e96db2d3c1b4c9c1
-step 15 #7c4a6e9404162d6e
-step 16 #a0eab1d8c26d19c1
-state #8a522c53108bbe27
+create {"finished":false,"deadlock":false} #c3d201a676d7b9d1
+step 1 #e05ba50e402aeac6
+step 2 #c3f821f58c7e138b
+step 3 #258e8336fc99009d
+step 4 #d403a852a30a8378
+step 5 #5b151b60028f2088
+step 6 #09fb1dc4616fbcb1
+step 7 #06e98d6341292b37
+step 8 #7e25d045adf680a9
+step 9 #e4063df1fcd3c906
+step 10 #5b8b34d1194186cf
+step 11 #5d736599596c1218
+step 12 #8cd82d5000428c34
+step 13 #c74234c46292fba2
+step 14 #6ac4ce3f04c411a9
+step 15 #18e8dd68f13c3d23
+step 16 #056d370c2a7741fc
+state #bd19db786ad6723b
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #d1d2bf73cee172ea
-step 1 ENTER Suma: entra a TOTAL.incrementar | DECL Chequeo: int leido = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #bea666201b7240e0
-step 2 BLOCKED Chequeo: espera para entrar a TOTAL.verificar | ASSIGN Suma: cant = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #e2d04b0d819e58ae
-step 3 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #1b05b856e6abc8c2
-step 4 ASSIGN Chequeo: R = 1 | ASSIGN Suma: i++ => 2 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #659edc0f4f7ffef7
-step 5 BLOCKED Suma: espera para entrar a TOTAL.incrementar | RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #828ee4eee8a36dec
-step 6 BLOCKED Chequeo: espera para entrar a TOTAL.verificar | ASSIGN Suma: cant = 2 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #aa90e789cdb7b337
-step 7 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #62f77a78117c1151
-step 8 ASSIGN Chequeo: R = 2 | ASSIGN Suma: i++ => 3 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #4c5ceb0c1742e538
-step 9 BLOCKED Suma: espera para entrar a TOTAL.incrementar | RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #e3aa5976314c3996
-step 10 TERMINATED Chequeo: termina | ASSIGN Suma: cant = 3 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #ba95409ce3205eb7
-step 11 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #92a84a8d453c07b6
-step 12 ASSIGN Suma: i++ => 4 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #d798787f22aed277
-step 13 TERMINATED Suma: termina | {"finished":true,"deadlock":false,"instant":13,"waiting":false} #e9b8459b755d552d
-state #d519f2c875ba5d61
+create {"finished":false,"deadlock":false} #530c3ff51c64764b
+step 1 ENTER Suma: entra a TOTAL.incrementar | DECL Chequeo: int leido = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #e05ba50e402aeac6
+step 2 BLOCKED Chequeo: espera para entrar a TOTAL.verificar | ASSIGN Suma: cant = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #979e91ace17caeef
+step 3 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #8332cfccf0e53cab
+step 4 ASSIGN Chequeo: R = 1 | ASSIGN Suma: i++ => 2 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #75fffeec460ea78a
+step 5 BLOCKED Suma: espera para entrar a TOTAL.incrementar | RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #6e795f3eb874ddc8
+step 6 BLOCKED Chequeo: espera para entrar a TOTAL.verificar | ASSIGN Suma: cant = 2 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #3590d34336ed85d1
+step 7 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #f277d6195d1113fb
+step 8 ASSIGN Chequeo: R = 2 | ASSIGN Suma: i++ => 3 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #7c1e0f44abd182cb
+step 9 BLOCKED Suma: espera para entrar a TOTAL.incrementar | RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #f2e2c1d9ff979425
+step 10 TERMINATED Chequeo: termina | ASSIGN Suma: cant = 3 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #240a2ddd7fa809f7
+step 11 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #40203c195f77a3e8
+step 12 ASSIGN Suma: i++ => 4 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #1ca8a986cf919347
+step 13 TERMINATED Suma: termina | {"finished":true,"deadlock":false,"instant":13,"waiting":false} #798d3616872f5723
+state #1cdad4347f1c16a9
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #419cab981ac44dd8
-step 1 #bea666201b7240e0
-step 2 #e2d04b0d819e58ae
-step 3 #1b05b856e6abc8c2
-step 4 #659edc0f4f7ffef7
-step 5 #828ee4eee8a36dec
-step 6 #aa90e789cdb7b337
-step 7 #62f77a78117c1151
-step 8 #4c5ceb0c1742e538
-step 9 #e3aa5976314c3996
-step 10 #ba95409ce3205eb7
-step 11 #92a84a8d453c07b6
-step 12 #d798787f22aed277
-step 13 #e9b8459b755d552d
-state #d519f2c875ba5d61
+create {"finished":false,"deadlock":false} #d613a403a0e0e6d7
+step 1 #e05ba50e402aeac6
+step 2 #979e91ace17caeef
+step 3 #8332cfccf0e53cab
+step 4 #75fffeec460ea78a
+step 5 #6e795f3eb874ddc8
+step 6 #3590d34336ed85d1
+step 7 #f277d6195d1113fb
+step 8 #7c1e0f44abd182cb
+step 9 #f2e2c1d9ff979425
+step 10 #240a2ddd7fa809f7
+step 11 #40203c195f77a3e8
+step 12 #1ca8a986cf919347
+step 13 #798d3616872f5723
+state #1cdad4347f1c16a9
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #04a5d8fe9b80feb8
-step 1 #bea666201b7240e0
-step 2 #e2d04b0d819e58ae
-step 3 #1b05b856e6abc8c2
-step 4 #659edc0f4f7ffef7
-step 5 #828ee4eee8a36dec
-step 6 #aa90e789cdb7b337
-step 7 #62f77a78117c1151
-step 8 #4c5ceb0c1742e538
-step 9 #e3aa5976314c3996
-step 10 #ba95409ce3205eb7
-step 11 #92a84a8d453c07b6
-step 12 #d798787f22aed277
-step 13 #e9b8459b755d552d
-state #d519f2c875ba5d61
+create {"finished":false,"deadlock":false} #c3d201a676d7b9d1
+step 1 #e05ba50e402aeac6
+step 2 #979e91ace17caeef
+step 3 #8332cfccf0e53cab
+step 4 #75fffeec460ea78a
+step 5 #6e795f3eb874ddc8
+step 6 #3590d34336ed85d1
+step 7 #f277d6195d1113fb
+step 8 #7c1e0f44abd182cb
+step 9 #f2e2c1d9ff979425
+step 10 #240a2ddd7fa809f7
+step 11 #40203c195f77a3e8
+step 12 #1ca8a986cf919347
+step 13 #798d3616872f5723
+state #1cdad4347f1c16a9
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #d1d2bf73cee172ea
-step 1 DECL Chequeo: int leido = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #a9ef5777eb89e03a
-step 2 ENTER Suma: entra a TOTAL.incrementar | BLOCKED Chequeo: espera para entrar a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #22811396735fedf0
-step 3 ASSIGN Suma: cant = 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #1e4489fbabca8c40
-step 4 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #f945d12041141395
-step 5 ASSIGN Chequeo: R = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #82d33995bfe82584
-step 6 ASSIGN Suma: i++ => 2 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #8adf15cab6a4dc41
-step 7 RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #8a030f8eb574a30f
-step 8 ASSIGN Suma: cant = 2 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #31cf17235085f958
-step 9 BLOCKED Chequeo: espera para entrar a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #64985656c7e3ea04
-step 10 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #aa01c37b53aa2f46
-step 11 ASSIGN Chequeo: R = 2 | ASSIGN Suma: i++ => 3 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #f9f1b26363a00d62
-step 12 BLOCKED Suma: espera para entrar a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #094b3c57fc7f54a6
-step 13 RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #69ca1987d73ac4d3
-step 14 ASSIGN Suma: cant = 3 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #2c489fae15635422
-step 15 TERMINATED Chequeo: termina | RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #6683dd22745d1f57
-step 16 ASSIGN Suma: i++ => 4 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #88c457b02b35bdcf
-step 17 TERMINATED Suma: termina | {"finished":true,"deadlock":false,"instant":17,"waiting":false} #8392cd4afb37ec44
-state #1ee8322c94755861
+create {"finished":false,"deadlock":false} #530c3ff51c64764b
+step 1 DECL Chequeo: int leido = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #752417101378b818
+step 2 ENTER Suma: entra a TOTAL.incrementar | BLOCKED Chequeo: espera para entrar a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #c1eabb8f7603b040
+step 3 ASSIGN Suma: cant = 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #75eddfaf51553ec2
+step 4 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #1b09d4f62b205fcf
+step 5 ASSIGN Chequeo: R = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #eca37665dc21a6bd
+step 6 ASSIGN Suma: i++ => 2 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #51fc2c9f04c3902f
+step 7 RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #f26be2054e2c8fb0
+step 8 ASSIGN Suma: cant = 2 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #57ba8152f5643e6e
+step 9 BLOCKED Chequeo: espera para entrar a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #f3a4d040e054baa4
+step 10 RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | ENTER Chequeo: entra a TOTAL.verificar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #9741299731ffafee
+step 11 ASSIGN Chequeo: R = 2 | ASSIGN Suma: i++ => 3 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #ce0c34afb562e63d
+step 12 BLOCKED Suma: espera para entrar a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #a4a1afdcbdea029b
+step 13 RETURN Chequeo: retorna de TOTAL.verificar, libera el monitor | ENTER Suma: entra a TOTAL.incrementar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #74428eaaceba3662
+step 14 ASSIGN Suma: cant = 3 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #766b3a855bf05e8d
+step 15 TERMINATED Chequeo: termina | RETURN Suma: retorna de TOTAL.incrementar, libera el monitor | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #8381520ea2f70dbe
+step 16 ASSIGN Suma: i++ => 4 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #6829ac94eb6fb835
+step 17 TERMINATED Suma: termina | {"finished":true,"deadlock":false,"instant":17,"waiting":false} #9f69060a0e46ec49
+state #e2476dbfdba3be9d

@@ -119,6 +119,8 @@ final class Json {
         field(sb, "advanceOrder"); sb.append(p.advanceOrder()).append(',');
         field(sb, "holding");     list(sb, p.holding(), Json::quoted); sb.append(',');
         field(sb, "delayRemaining"); sb.append(p.delayRemaining() == null ? "null" : p.delayRemaining());
+        sb.append(',');
+        field(sb, "chosenToEnter"); sb.append(p.chosenToEnter());
         sb.append("}");
     }
 

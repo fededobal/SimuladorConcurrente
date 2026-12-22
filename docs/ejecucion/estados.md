@@ -22,7 +22,7 @@ de ejecución se marca en rojo, con la línea y el mensaje
 | Desde | Hacia | Causa |
 |---|---|---|
 | Ejecutando | Compitiendo | Llama a un monitor ocupado |
-| Compitiendo | Ejecutando en el monitor | El monitor se libera y el sorteo lo elige |
+| Compitiendo | Ejecutando en el monitor | El monitor se libera y el sorteo lo elige, o lo había elegido el usuario |
 | Ejecutando en el monitor | Dormido | Ejecuta `wait` |
 | Dormido | Compitiendo | Otro proceso lo despierta con `signal` o `signal_all` sobre esa variable |
 | Ejecutando | En delay | Ejecuta `delay` |

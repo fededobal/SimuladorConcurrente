@@ -36,8 +36,10 @@ verdad es el material de la cátedra, en `docs/clases-materia/` (Teoría 4 y Exp
 2. Un proceso está bloqueado en a lo sumo un recurso a la vez, y figura en la cola de ese
    recurso y en ninguna otra.
 3. Todo camino que saca a un proceso de una sección protegida (retorno, espera, error)
-   devuelve el lock y se lo pasa a uno de la cola de entrada, al azar (ADR 0005 y 0006).
-4. Misma semilla + misma política (+ mismos procesos elegidos, si los hubo) = misma
+   devuelve el lock y se lo pasa a uno de la cola de entrada: al que eligió el usuario, si
+   marcó uno, o si no a uno al azar (ADR 0005, 0006 y 0011).
+4. Misma semilla + misma política (+ mismos procesos elegidos para avanzar o para entrar,
+   si los hubo) = misma
    ejecución, en la JVM y en el navegador (el azar sale de `vm/SeededRandom`, no de
    `java.util.Random`; `delay` se mide en instantes, ADR 0008). La interfaz usa una semilla
    nueva en cada ejecución, la muestra, y permite repetirla con el botón Repetir.

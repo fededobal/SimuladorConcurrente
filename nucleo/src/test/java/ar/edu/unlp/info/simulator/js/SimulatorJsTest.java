@@ -39,6 +39,31 @@ class SimulatorJsTest {
         assertTrue(json.contains("\"output\":["), json);
     }
 
+    /** ADR 0011: elegir quien entra devuelve el estado con la eleccion, sin avanzar el instante. */
+    @Test
+    void toggleChosenEntrantReturnsStateShape() {
+        SimulatorJs.create("""
+                monitor M { int x = 0; procedure f() { x = x + 1; } }
+                process A { M.f(); }
+                process B { M.f(); }
+                process C { M.f(); }
+                """, 1);
+        SimulatorJs.step("ROUND_ROBIN", -1);
+        String json = SimulatorJs.toggleChosenEntrant(3);
+        assertTrue(json.startsWith("{\"instant\":1,\"snapshot\":{"), json);
+        assertTrue(json.contains("\"chosenToEnter\":true"), json);
+        assertTrue(json.contains("\"finished\":false,\"deadlock\":false}"), json);
+    }
+
+    @Test
+    void toggleChosenEntrantOutsideAQueueComesBackAsError() {
+        SimulatorJs.create(BUFFER, 1);
+        String json = assertDoesNotThrow(() -> SimulatorJs.toggleChosenEntrant(0));
+        assertTrue(json.startsWith("{\"error\":"), json);
+        SimulatorJs.release();
+        assertTrue(SimulatorJs.toggleChosenEntrant(0).startsWith("{\"error\":"));
+    }
+
     @Test
     void compileErrorComesBackWithLine() {
         String json = SimulatorJs.create("monitor M {\n procedure f() { y = 1; } }\nprocess P { M.f(); }", 1);

@@ -1,571 +1,571 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #754b753ef9dee2d2
-step 1 DELAY Reloj: delay(1) - se demora 1 instante | ENTER Dormilon[0]: entra a Timer.demorar | BLOCKED Dormilon[1]: espera para entrar a Timer.demorar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #cbd27a7f93e54bfd
-step 2 BLOCKED Dormilon[2]: espera para entrar a Timer.demorar | DECL Dormilon[0]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #ce394421f5c99ddf
-step 3 BLOCKED Reloj: espera para entrar a Timer.tick | ASSIGN Dormilon[0]: hora_de_despertar = 2 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #fbbd0a90ab8cb17e
-step 4 WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #65024baaa4e6a760
-step 5 ASSIGN Reloj: hora_actual = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #ab16ea54fb078246
-step 6 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #d03d3ae4a73e247b
-step 7 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[0]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #e8de423e6b231958
-step 8 ASSIGN Reloj: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #0b7821f4ffa0acef
-step 9 DELAY Reloj: delay(1) - se demora 1 instante | WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | ENTER Dormilon[2]: entra a Timer.demorar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #838ef9e5143a5794
-step 10 DECL Dormilon[2]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #4572afaaa8c6fa65
-step 11 ASSIGN Dormilon[2]: hora_de_despertar = 5 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #47f657af2b8497b7
-step 12 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | ENTER Dormilon[1]: entra a Timer.demorar | BLOCKED Reloj: espera para entrar a Timer.tick | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #83bceeaa5ea82ccc
-step 13 DECL Dormilon[1]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #52a5cf9b8bdc3dc9
-step 14 ASSIGN Dormilon[1]: hora_de_despertar = 4 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #6ca41ecc0d29ff66
-step 15 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #3a44555dd7d61d7a
-step 16 ASSIGN Reloj: hora_actual = 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #c1b1d30af4a68a57
-step 17 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 3 proceso(s) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #fc17baa54f965acf
-step 18 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[0]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #fdd06c9746472eba
-step 19 RETURN Dormilon[0]: retorna de Timer.demorar, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | ASSIGN Reloj: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #c789fc329096bc60
-step 20 WRITE Dormilon[0]: write(Dormilon 0: desperté) | DELAY Reloj: delay(1) - se demora 1 instante | WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #449fb0b7eb659edc
-step 21 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | TERMINATED Dormilon[0]: termina | {"finished":false,"deadlock":false,"instant":21,"waiting":true} #0ffe273a65084585
-step 22 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #c645d3958e8c202e
-step 23 ASSIGN Reloj: hora_actual = 3 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #4cda39bac74c2992
-step 24 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #70f0223ed2e7542c
-step 25 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #c36dd6f8c31e9d6c
-step 26 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[2]: reingresa a Timer | ASSIGN Reloj: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #568eead26ebed30c
-step 27 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #60671a7c080cada2
-step 28 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":28,"waiting":true} #fbe94c712e927c1f
-step 29 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #ccea3f6e582cd97a
-step 30 ASSIGN Reloj: hora_actual = 4 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #c9b68ec28fab5cf5
-step 31 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #95ea008f5cef1162
-step 32 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #bdd06220ab0c9d8b
-step 33 ASSIGN Reloj: for#1++ => 5 | RETURN Dormilon[1]: retorna de Timer.demorar, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #46e6a1f52afdd6bd
-step 34 WRITE Dormilon[1]: write(Dormilon 1: desperté) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #e34f969f656a9a89
-step 35 DELAY Reloj: delay(1) - se demora 1 instante | WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | TERMINATED Dormilon[1]: termina | {"finished":false,"deadlock":false,"instant":35,"waiting":true} #a7f4e81e5e7574c2
-step 36 {"finished":false,"deadlock":false,"instant":36,"waiting":true} #aac4999b3e00f1ee
-step 37 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #2f65afa0f2667776
-step 38 ASSIGN Reloj: hora_actual = 5 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #eccac43cafdabec5
-step 39 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #571ba486aded8eca
-step 40 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #0968e9243b9f5cc4
-step 41 ASSIGN Reloj: for#1++ => 6 | RETURN Dormilon[2]: retorna de Timer.demorar, libera el monitor | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #1c7018f4c66351e3
-step 42 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #37760e010be9f757
-step 43 WRITE Dormilon[2]: write(Dormilon 2: desperté) | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #76093667ebdf7da7
-step 44 ENTER Reloj: entra a Timer.tick | TERMINATED Dormilon[2]: termina | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #3cfc9b3ee838357d
-step 45 ASSIGN Reloj: hora_actual = 6 | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #78dcbc8805422b43
-step 46 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #5ec0a52f0bc972c6
-step 47 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #0e3af670db03236b
-step 48 ASSIGN Reloj: for#1++ => 7 | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #1703923ee93a7f88
-step 49 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":49,"waiting":true} #ca457354272fe2d8
-step 50 {"finished":false,"deadlock":false,"instant":50,"waiting":true} #2171216e298b1fe7
-step 51 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #34b43fc8bea218de
-step 52 ASSIGN Reloj: hora_actual = 7 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #f81b8880f0c5abf5
-step 53 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #c0c3bbd48bbab472
-step 54 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #1b11fe35c8135aa0
-step 55 ASSIGN Reloj: for#1++ => 8 | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #c46c16f7146b2771
-step 56 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":56,"waiting":true} #5acfa0c2cdf16009
-step 57 {"finished":false,"deadlock":false,"instant":57,"waiting":true} #4c365729155e10ca
-step 58 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #822cb8d99fde1951
-step 59 ASSIGN Reloj: hora_actual = 8 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #07f44098cb4045ea
-step 60 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #2d876eef86aa176f
-step 61 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #bee5a79221985cfe
-step 62 ASSIGN Reloj: for#1++ => 9 | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #cc6f83458fc82edc
-step 63 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":63,"waiting":true} #385624335ac68356
-step 64 {"finished":false,"deadlock":false,"instant":64,"waiting":true} #9d94a3e9fb4da1d0
-step 65 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #cc0573b07b792170
-step 66 ASSIGN Reloj: hora_actual = 9 | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #6b33c57de86b2dba
-step 67 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #07ff96d7550185df
-step 68 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #aaa83f54a1ac698f
-step 69 ASSIGN Reloj: for#1++ => 10 | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #bdc4005a9b836fee
-step 70 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":70,"waiting":true} #d3cb1409fe3c7e90
-step 71 {"finished":false,"deadlock":false,"instant":71,"waiting":true} #dfb13e77434fea17
-step 72 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #f0dfce95b1d4a5d4
-step 73 ASSIGN Reloj: hora_actual = 10 | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #2d8cd124a3b30b36
-step 74 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #56b20f421ce795dc
-step 75 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #7b000284528c5b72
-step 76 ASSIGN Reloj: for#1++ => 11 | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #d53c258e439b4864
-step 77 TERMINATED Reloj: termina | {"finished":true,"deadlock":false,"instant":77,"waiting":false} #1812a08cd0c5e48b
-state #d4ce5699b3e57421
+create {"finished":false,"deadlock":false} #da8ab7ef99fce58a
+step 1 DELAY Reloj: delay(1) - se demora 1 instante | ENTER Dormilon[0]: entra a Timer.demorar | BLOCKED Dormilon[1]: espera para entrar a Timer.demorar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #a452314ddee29ed9
+step 2 BLOCKED Dormilon[2]: espera para entrar a Timer.demorar | DECL Dormilon[0]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #5b36c19cc54c4e65
+step 3 BLOCKED Reloj: espera para entrar a Timer.tick | ASSIGN Dormilon[0]: hora_de_despertar = 2 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #69f1490fb6503b10
+step 4 WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #ca5bb6452819e613
+step 5 ASSIGN Reloj: hora_actual = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #7d801fe717659c47
+step 6 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #fd0ac3fcf9a33bb2
+step 7 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[0]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #3b6832f68d5276af
+step 8 ASSIGN Reloj: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #ba5b8b069769c27c
+step 9 DELAY Reloj: delay(1) - se demora 1 instante | WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | ENTER Dormilon[2]: entra a Timer.demorar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #18082c59f3609092
+step 10 DECL Dormilon[2]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #388c920feae6a31b
+step 11 ASSIGN Dormilon[2]: hora_de_despertar = 5 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #1f48c86c6b37a0e9
+step 12 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | ENTER Dormilon[1]: entra a Timer.demorar | BLOCKED Reloj: espera para entrar a Timer.tick | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #ef33fbb0bf8e5b49
+step 13 DECL Dormilon[1]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #e105e4cc9a5d5a25
+step 14 ASSIGN Dormilon[1]: hora_de_despertar = 4 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #fb43929285d93b08
+step 15 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #ffc50ee8e6107a18
+step 16 ASSIGN Reloj: hora_actual = 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #8217639ba069ecc9
+step 17 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 3 proceso(s) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #fca962e420258be3
+step 18 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[0]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #f8dbf3f4cf77fdbf
+step 19 RETURN Dormilon[0]: retorna de Timer.demorar, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | ASSIGN Reloj: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #11e8bcb2a588820c
+step 20 WRITE Dormilon[0]: write(Dormilon 0: desperté) | DELAY Reloj: delay(1) - se demora 1 instante | WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #f11dae747a5623bd
+step 21 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | TERMINATED Dormilon[0]: termina | {"finished":false,"deadlock":false,"instant":21,"waiting":true} #019a3fd1c35a59dd
+step 22 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #2831a2ffcc3b5849
+step 23 ASSIGN Reloj: hora_actual = 3 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #d41157d595b17da6
+step 24 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #fd7fea4822d6930d
+step 25 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #b29beb7a32f93598
+step 26 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[2]: reingresa a Timer | ASSIGN Reloj: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #bdb4bf6e0bc0d2a7
+step 27 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #05546e2257997b4b
+step 28 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":28,"waiting":true} #6140c241e08ba8d0
+step 29 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #efeded2c5607b27a
+step 30 ASSIGN Reloj: hora_actual = 4 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #d256f6a327c97c43
+step 31 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #b319c01493070399
+step 32 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #309e8334d490f048
+step 33 ASSIGN Reloj: for#1++ => 5 | RETURN Dormilon[1]: retorna de Timer.demorar, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #6fdae7bb2ae5c0b1
+step 34 WRITE Dormilon[1]: write(Dormilon 1: desperté) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #ff059ec291766408
+step 35 DELAY Reloj: delay(1) - se demora 1 instante | WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | TERMINATED Dormilon[1]: termina | {"finished":false,"deadlock":false,"instant":35,"waiting":true} #6043e8a6980a9c97
+step 36 {"finished":false,"deadlock":false,"instant":36,"waiting":true} #7b8c2c54040a18f0
+step 37 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #a1f2250bb7227baa
+step 38 ASSIGN Reloj: hora_actual = 5 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #73ff7777fc3bdf61
+step 39 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #c9b7e97f341d1cef
+step 40 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #fa6de285ebc0d0ab
+step 41 ASSIGN Reloj: for#1++ => 6 | RETURN Dormilon[2]: retorna de Timer.demorar, libera el monitor | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #15576e11dbdc15f7
+step 42 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #cd3787e5377d66b1
+step 43 WRITE Dormilon[2]: write(Dormilon 2: desperté) | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #59c4d070b397ac95
+step 44 ENTER Reloj: entra a Timer.tick | TERMINATED Dormilon[2]: termina | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #37c09bdfcbcdcb13
+step 45 ASSIGN Reloj: hora_actual = 6 | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #d2020d4291102d97
+step 46 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #56628a47e87b2e6c
+step 47 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #2304d919f5327035
+step 48 ASSIGN Reloj: for#1++ => 7 | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #8e77954efc1b0d35
+step 49 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":49,"waiting":true} #956b845b03b57fa7
+step 50 {"finished":false,"deadlock":false,"instant":50,"waiting":true} #2c8773da51d59c8f
+step 51 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #7d68dd6bbe8a2fdc
+step 52 ASSIGN Reloj: hora_actual = 7 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #38519a20bc882510
+step 53 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #1cba2a46a7e816fa
+step 54 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #e0a26f464a4d6c03
+step 55 ASSIGN Reloj: for#1++ => 8 | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #bff522e710c92f68
+step 56 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":56,"waiting":true} #bdb0bbb891bc610c
+step 57 {"finished":false,"deadlock":false,"instant":57,"waiting":true} #5075e54946fcc8f1
+step 58 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #cdeacf6e0e378826
+step 59 ASSIGN Reloj: hora_actual = 8 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #6c0152643fe30867
+step 60 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #b6f95fb08923bd8b
+step 61 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #fcb5772fab1038df
+step 62 ASSIGN Reloj: for#1++ => 9 | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #09f24c64435ae14f
+step 63 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":63,"waiting":true} #10d076dfc7378174
+step 64 {"finished":false,"deadlock":false,"instant":64,"waiting":true} #46428be6e15aedca
+step 65 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #34644fc447c0ccab
+step 66 ASSIGN Reloj: hora_actual = 9 | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #b8c7f0b70ac85ca7
+step 67 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #14b65fd6445cb63b
+step 68 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #d4376a5c4a692abe
+step 69 ASSIGN Reloj: for#1++ => 10 | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #bb8f81b0c21f7926
+step 70 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":70,"waiting":true} #f9334ca81b0050cc
+step 71 {"finished":false,"deadlock":false,"instant":71,"waiting":true} #9921b699c15bb911
+step 72 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #fb0d91baa619932b
+step 73 ASSIGN Reloj: hora_actual = 10 | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #c35aa4260eefbba3
+step 74 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #bb9c0f40c374da0b
+step 75 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #49fb24d67df64c21
+step 76 ASSIGN Reloj: for#1++ => 11 | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #be4dabcf7eb976d6
+step 77 TERMINATED Reloj: termina | {"finished":true,"deadlock":false,"instant":77,"waiting":false} #0c51fc3cc2a714d7
+state #21c4e1c638b61862
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #4455fbd378a6d7fb
-step 1 #7edd2454314eb7db
-step 2 #2452487c20536c3e
-step 3 #345d67786eb009bf
-step 4 #c78d593fd4b0ec28
-step 5 #33c4ecbde2b9dd51
-step 6 #50c02600a40d6792
-step 7 #ef498442e4c681b6
-step 8 #03feb84675797634
-step 9 #acd85b250ab7fcb1
-step 10 #7c6190800f06755c
-step 11 #482da42e966093e3
-step 12 #b57d544715a96432
-step 13 #73e0ff78722a8f43
-step 14 #07fbef9add649e1e
-step 15 #079a496b85ef658a
-step 16 #4f3ab8727e343f68
-step 17 #c03c919738fc1326
-step 18 #a7749a3ddf0e03b8
-step 19 #a525b7315c4cd005
-step 20 #c332ecfda89a1448
-step 21 #080603a606ad854f
-step 22 #f3b3bf4c78e5c4b9
-step 23 #e167b567a803094e
-step 24 #6d4c5ff5efd16f56
-step 25 #4aeebfdcf3fcd6cc
-step 26 #5937fe6b08726e16
-step 27 #00e2b8736bc3d947
-step 28 #5decc4028ea8b615
-step 29 #5629198e76e79a1c
-step 30 #a7394ccb900506b5
-step 31 #104b575766625440
-step 32 #6cc64c84187dac29
-step 33 #69cb07edc662c7b2
-step 34 #b4b1cbe0bf3ba91c
-step 35 #a12ffd757f15bc34
-step 36 #c8e2f8be74613247
-step 37 #20fac339245ed15f
-step 38 #410177433f17ab05
-step 39 #4a444de6fefdf3d2
-step 40 #0103abb542a3842d
-step 41 #6f9d9513248740b0
-step 42 #9437452a3722334c
-step 43 #a415f0ddbfca2902
-step 44 #2a078e37c9cbb8eb
-step 45 #a6027f29df0c5aa0
-step 46 #16e0744715dd24f5
-step 47 #5e7dac3e616fb570
-step 48 #48f8969b21f9cad9
-step 49 #dd1c2d1ae1fba2af
-step 50 #925ccff03441c76b
-step 51 #4d44bc4d04b8a723
-step 52 #a8875b5bc73f0a0a
-step 53 #0b4cc31b43fab7cf
-step 54 #961b60bcfde0575c
-step 55 #f620104a8b894a12
-step 56 #9a3342cd82bc489e
-step 57 #af7ce9c8c4844083
-step 58 #f7def6d781da1951
-step 59 #ff41d04cfbdc363c
-step 60 #887d135da08ed43e
-step 61 #8b7d98f947ef1ea5
-step 62 #b3e40086aa5ec33f
-step 63 #b092dd064a70edbd
-step 64 #50cb8255bc36aec4
-step 65 #db0020fdfada1387
-step 66 #9dcee861fa11ea97
-step 67 #6bccb0f5cfaecb01
-step 68 #8ab9f8e2927b815b
-step 69 #696fede20a5b5f10
-step 70 #f4759014a7258adc
-step 71 #11109fc20ee6017c
-step 72 #905fa9959dabe0a8
-step 73 #852c7c4d3590bbf5
-step 74 #2e1242fd822ed652
-step 75 #c634554046470e8f
-step 76 #07bab09713a16a3e
-step 77 #01fff79b9f96f7f3
-step 78 #7891b57150ab8d5b
-step 79 #cf17dd4eb674ae4d
-state #29e2b47dbd3f453f
+create {"finished":false,"deadlock":false} #c65b8b4c18f6d3c2
+step 1 #e2a55cd97c319b60
+step 2 #d35eef2fb74a557e
+step 3 #a6b0aaf36bddb74a
+step 4 #9c49f73f504e3a8f
+step 5 #d0fdaba71da041ad
+step 6 #2769ae1179fc988d
+step 7 #532df8e2818ca4ae
+step 8 #cf07fff2260db296
+step 9 #d703b2bd115c82e2
+step 10 #21ed1a358f62dbe2
+step 11 #82bba433bb118868
+step 12 #1d00c2d1374f6fb0
+step 13 #0be0d420949e0c1d
+step 14 #9125a51ede84e959
+step 15 #4d8a6cedec590594
+step 16 #5b30a6c67b2fac43
+step 17 #f1ee85ca13817e8a
+step 18 #a0425028277a63e0
+step 19 #c5c39eb54f69ca6e
+step 20 #746df9166b0f1dbf
+step 21 #1045879f547919ad
+step 22 #4fd2f0428c4bc610
+step 23 #2b76f9d861e46342
+step 24 #64ec9bb392837ad2
+step 25 #bca4e7ce3ae7ad17
+step 26 #72272c0668cdbb93
+step 27 #49f97d458c7a121f
+step 28 #4f09adf2228b264b
+step 29 #16f7ac803b7d1698
+step 30 #f55c1afc65873e4d
+step 31 #f4acf99486e1f58a
+step 32 #4767d0c725faa06f
+step 33 #3698f5fe66dca771
+step 34 #de0aeaebcbdf4e79
+step 35 #444536ffde73f610
+step 36 #09db2e9262743bd0
+step 37 #9f207801b32889b1
+step 38 #f49307d0efe345fa
+step 39 #6aa317cea1ef8867
+step 40 #e603827a10687f4b
+step 41 #9959beee133d8dae
+step 42 #096319a1daf7005d
+step 43 #9b4e9bfe31d0da97
+step 44 #4dfa0fd957310340
+step 45 #7dc141c7251d717d
+step 46 #08436fcad23880ba
+step 47 #365204a4709b9d5c
+step 48 #31eabc38426caf27
+step 49 #4fc2cb4194eff203
+step 50 #77961185aa06f86e
+step 51 #92c369f816d18b70
+step 52 #3f2caa07e8229a1c
+step 53 #241b282a41aaa74f
+step 54 #feafd406626e197c
+step 55 #3c4cd8b4c28d8c99
+step 56 #744b10aab27a3dd4
+step 57 #7c1b81d79b6d15ab
+step 58 #460743acc2636d3d
+step 59 #151b0d789f961eb6
+step 60 #483b79e5bf981dad
+step 61 #42f2b8c917bf7f28
+step 62 #4289d370ad1c5e50
+step 63 #6b787de82f1afc89
+step 64 #a3b11cc00a4550df
+step 65 #0ae33dfc2314703e
+step 66 #b157f700db373344
+step 67 #401e3e3d360f976a
+step 68 #9d3115e92f44014a
+step 69 #51313d5567959925
+step 70 #0a9ff43c997c143d
+step 71 #0132bc93eede193f
+step 72 #8a14721febf725af
+step 73 #db1d85c6eff61d1e
+step 74 #139f6aa51b17e0ac
+step 75 #e62a0dd96957fb62
+step 76 #609a0ed371e450a8
+step 77 #5954c7e58a251fa7
+step 78 #f9bcbf941befd75c
+step 79 #72a50531099b4b76
+state #da79fc138bd08ebc
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #abba7c7af3fd8264
-step 1 #436fc78369095ec4
-step 2 #4f13cf9cd971d966
-step 3 #895168d6e0937126
-step 4 #c8049cf78c681bd2
-step 5 #2c6fdd3c9b8e5ef0
-step 6 #f1228d585d452141
-step 7 #4c13a3c128d7bed8
-step 8 #d8bc5c41fdc781eb
-step 9 #1ba3beb53b14d8c6
-step 10 #9662f98333bebd22
-step 11 #d21b0b3eec20cc52
-step 12 #11ac7ff3b412eca4
-step 13 #862e64ca991f5753
-step 14 #003d975e8c711a9d
-step 15 #c829db2a85d0f9cd
-step 16 #277415b09f75a6a3
-step 17 #a5376914634bee13
-step 18 #ff060266b2cc77ef
-step 19 #c7237405e73c1275
-step 20 #f86cb9e7e0eaf4fa
-step 21 #e12faf5ff2290651
-step 22 #3d584dffd301b0de
-step 23 #71d353b9b3a9306f
-step 24 #105736c13331d9da
-step 25 #860b1ddce4803adf
-step 26 #a2baa28d72ac54f6
-step 27 #d7c4e85d4f99e164
-step 28 #fd38445d71f543ef
-step 29 #65dbff6df2cc50b1
-step 30 #7980cdbcaabc2f3a
-step 31 #e19ed12f9582316a
-step 32 #1e60f25ab307401a
-step 33 #9d2860d0f387adca
-step 34 #b27dcd7d5245e69f
-step 35 #0608ecf1990076f1
-step 36 #89dc6693b299a73a
-step 37 #e7c4fe0bb561a5d4
-step 38 #aae9e9baab99fcab
-step 39 #ec6953725f48dcbe
-step 40 #0d00e203979b4300
-step 41 #b0075a43760aa237
-step 42 #945da0c88aea5355
-step 43 #fdc8a7f8f28e3aed
-step 44 #ccad07a8ba7821a0
-step 45 #ae94ce1a2f7dcc51
-step 46 #6fb632a70c88f847
-step 47 #e7a6a0cd70828c83
-step 48 #11dd3d2164d13112
-step 49 #a365de0d9db56ba8
-step 50 #2b71c053d6ca2c30
-step 51 #5a5abe503c23ed4c
-step 52 #e514e848dad27161
-step 53 #33aed6d822954f6e
-step 54 #c366daff0d75739d
-step 55 #7cc7a70b61f61f8a
-step 56 #60031f58013292e6
-step 57 #d05b04f8f671f5e0
-step 58 #7d558d51a29639c9
-step 59 #0c0c84728371de58
-step 60 #3008af2d90678e21
-step 61 #20a67cff2d17885e
-step 62 #41261d5ee13d2240
-step 63 #352b39e3677b9c10
-step 64 #0becbff1f82bed8e
-step 65 #d7d14f888920e0b1
-step 66 #2bdef5f6809d600f
-step 67 #e1f3670140ef3fed
-step 68 #95ec2d2e6f8ad7e1
-step 69 #2f3ffb42959ddc9a
-step 70 #c4af3c4552fc87e2
-step 71 #b6e6f19b5c205ada
-step 72 #d9cc9e4db39d099d
-step 73 #a7ab78c0e32b703c
-step 74 #63f60118a7711e93
-step 75 #51dcf6c1a0fbbe56
-step 76 #d7a1833209f6c3d3
-step 77 #d7754772490bc2fa
-step 78 #fb90088293619adb
-state #44b6a89057dec0a9
+create {"finished":false,"deadlock":false} #5bf8ad50a2b7e38d
+step 1 #f2107e06e13455aa
+step 2 #493f3dc39eaa0671
+step 3 #780e7fd2a077e66d
+step 4 #6bae3db5ddaec886
+step 5 #165ecca90cc627e9
+step 6 #ee57593fd05e1281
+step 7 #a54c37a7210170ec
+step 8 #445e8e03d4862ca2
+step 9 #6000aacd5dcb27ab
+step 10 #2e0d4df96d296c2a
+step 11 #44d89fa5fe62bda7
+step 12 #e295c663c8a23cfa
+step 13 #4c8aab33448c3bcf
+step 14 #e7b3e4bc8d8af398
+step 15 #8445cf02ec0033e8
+step 16 #1a4a9b58a425a3a8
+step 17 #56952bcc97331477
+step 18 #6c9c85e7a1e19714
+step 19 #1e598f95dfdf7f01
+step 20 #e3c055b183a16cb7
+step 21 #ab06d60edf00fa3e
+step 22 #9ca73788064c9958
+step 23 #c0b3c7ffeacc36b3
+step 24 #5816a117b3ba3990
+step 25 #dc2581366820b578
+step 26 #05d0d6491abb488d
+step 27 #d33cef065aa504e7
+step 28 #2c1f122aa3ebe48e
+step 29 #969bdfe8772b6ed4
+step 30 #db2b5dba4acf73b0
+step 31 #4d9d15990c4f08f6
+step 32 #285d2dc40c12f59e
+step 33 #c8f53f7ec1c76952
+step 34 #cc6f70a69703a6c2
+step 35 #5d22c721c457a491
+step 36 #680dc96b5fec26aa
+step 37 #cf2776a482f67200
+step 38 #e6f5e3059c1936df
+step 39 #88a5acbafdbd9b16
+step 40 #b36913ca687df8f8
+step 41 #811c9db941aa7a79
+step 42 #e8f600697679e8cf
+step 43 #cf87b84cec339f86
+step 44 #d91c9bab3aa650a5
+step 45 #6d8d20fa7daa35bc
+step 46 #429cd4ddf220a98e
+step 47 #6c86ae4f00b09ed6
+step 48 #d5243748305fec58
+step 49 #9f875ba0a477e816
+step 50 #027a0f5daacbddac
+step 51 #d94830d0011182b9
+step 52 #d0f11c556c9d6fe6
+step 53 #638dececb0ed1ce3
+step 54 #e3d29f38bd93a0bc
+step 55 #4703161464e6146b
+step 56 #de0e8acdec6ac8c4
+step 57 #0446a57b91364e96
+step 58 #a4082452e10da4bc
+step 59 #58843e65a86b4165
+step 60 #d73b1a1bb142e0ea
+step 61 #018c266f33b064eb
+step 62 #391c0f3a9cbc2ee0
+step 63 #2191a870707afc6f
+step 64 #b5585e5502716b8a
+step 65 #8b90f45330c22779
+step 66 #bb21d5b42a3c7bb0
+step 67 #48f3a9d2590b4edd
+step 68 #da747eb3a04ba086
+step 69 #08fee1c9c5a20729
+step 70 #7d9d6e0453349de5
+step 71 #437d48312385b80a
+step 72 #a14d68a45c671831
+step 73 #753593e2b5ee9441
+step 74 #2a585e1421daa08c
+step 75 #2f8fedd6f2559f88
+step 76 #8cb0981d3713a2e3
+step 77 #015157bf2632df5e
+step 78 #9a8f29a305fcc913
+state #947246f1c2b9274b
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #754b753ef9dee2d2
-step 1 ENTER Dormilon[0]: entra a Timer.demorar | BLOCKED Dormilon[1]: espera para entrar a Timer.demorar | BLOCKED Dormilon[2]: espera para entrar a Timer.demorar | DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #e91887093630949b
-step 2 DECL Dormilon[0]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #2452487c20536c3e
-step 3 BLOCKED Reloj: espera para entrar a Timer.tick | ASSIGN Dormilon[0]: hora_de_despertar = 2 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #fbbd0a90ab8cb17e
-step 4 WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | ENTER Dormilon[1]: entra a Timer.demorar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #83c9d35beb70eb81
-step 5 DECL Dormilon[1]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #4df6e168aa9f0041
-step 6 ASSIGN Dormilon[1]: hora_de_despertar = 3 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #eded1572f67aba8e
-step 7 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #8c5751a1a86b5c48
-step 8 ASSIGN Reloj: hora_actual = 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #68513f31376a7494
-step 9 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #3db3f843cb41de57
-step 10 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[0]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #fed6f1f8ed026f1f
-step 11 WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[1]: reingresa a Timer | ASSIGN Reloj: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #0ebd799c62a3e028
-step 12 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Dormilon[2]: entra a Timer.demorar | DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #111b8fc9e1d91bda
-step 13 DECL Dormilon[2]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #0f98be61eb6a7465
-step 14 BLOCKED Reloj: espera para entrar a Timer.tick | ASSIGN Dormilon[2]: hora_de_despertar = 5 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #8359bad21e6ff026
-step 15 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #3bb2cf423592aa05
-step 16 ASSIGN Reloj: hora_actual = 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #2db631efe2e1fc4f
-step 17 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 3 proceso(s) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #683ffea74c7f6cfc
-step 18 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #eb6ad06058f5a760
-step 19 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[0]: reingresa a Timer | ASSIGN Reloj: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #0e70beb09777aec6
-step 20 DELAY Reloj: delay(1) - se demora 1 instante | RETURN Dormilon[0]: retorna de Timer.demorar, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #9c277133ef16aa56
-step 21 WRITE Dormilon[0]: write(Dormilon 0: desperté) | WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #60f1e2511167ed5e
-step 22 ENTER Reloj: entra a Timer.tick | TERMINATED Dormilon[0]: termina | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #66eaa5fa56a03cee
-step 23 ASSIGN Reloj: hora_actual = 3 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #7aeea9c1c1c8fc62
-step 24 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #a7c669e2289e82da
-step 25 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #7752b07d75bf2324
-step 26 RETURN Dormilon[1]: retorna de Timer.demorar, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | ASSIGN Reloj: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #5b19da5c29188a27
-step 27 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | DELAY Reloj: delay(1) - se demora 1 instante | WRITE Dormilon[1]: write(Dormilon 1: desperté) | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #d7f2a6f870593130
-step 28 TERMINATED Dormilon[1]: termina | {"finished":false,"deadlock":false,"instant":28,"waiting":true} #81d28c18d38ac2d0
-step 29 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #2cf909d15ca6ab31
-step 30 ASSIGN Reloj: hora_actual = 4 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #95affdeae43a6e4a
-step 31 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #f4ad7ed81177d969
-step 32 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #ca818d7463b8be13
-step 33 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | ASSIGN Reloj: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #b282b1472a85abcc
-step 34 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":34,"waiting":true} #56965bcfed3b1de3
-step 35 {"finished":false,"deadlock":false,"instant":35,"waiting":true} #2e469a1f0bd870dd
-step 36 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #85a1ee7a0f9182bf
-step 37 ASSIGN Reloj: hora_actual = 5 | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #d62cb7fe9c021033
-step 38 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #eb94e72d0034b823
-step 39 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #934069e5c6f512eb
-step 40 RETURN Dormilon[2]: retorna de Timer.demorar, libera el monitor | ASSIGN Reloj: for#1++ => 6 | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #33375f70e374d106
-step 41 DELAY Reloj: delay(1) - se demora 1 instante | WRITE Dormilon[2]: write(Dormilon 2: desperté) | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #dff6e3d6b04d2eda
-step 42 TERMINATED Dormilon[2]: termina | {"finished":false,"deadlock":false,"instant":42,"waiting":true} #fe3036b876aefc39
-step 43 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #87b8a8ee3b579a6a
-step 44 ASSIGN Reloj: hora_actual = 6 | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #5c01446af43c490a
-step 45 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #e63c674552b92271
-step 46 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #fce527070cdffbc7
-step 47 ASSIGN Reloj: for#1++ => 7 | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #f509f482b06bdbb9
-step 48 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":48,"waiting":true} #fb5ecdf6c8bfa85e
-step 49 {"finished":false,"deadlock":false,"instant":49,"waiting":true} #b196bd1bf74f3dc8
-step 50 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #50befa0c13cc9b26
-step 51 ASSIGN Reloj: hora_actual = 7 | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #172fdc213995165d
-step 52 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #ba6d1f5084a4a787
-step 53 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #e8084d2ef845129b
-step 54 ASSIGN Reloj: for#1++ => 8 | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #ab4f442ce82ccaa1
-step 55 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":55,"waiting":true} #07b897e4e41e0bbb
-step 56 {"finished":false,"deadlock":false,"instant":56,"waiting":true} #bb8d23f1ca545b19
-step 57 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #7384c383f778959f
-step 58 ASSIGN Reloj: hora_actual = 8 | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #46ff75aba49128ca
-step 59 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #a490aada0ba280bc
-step 60 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #e3359285f245dc93
-step 61 ASSIGN Reloj: for#1++ => 9 | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #5f191add246caa14
-step 62 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":62,"waiting":true} #16e6da989f26342b
-step 63 {"finished":false,"deadlock":false,"instant":63,"waiting":true} #2ff999b775f3398f
-step 64 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #6b7f555444d370be
-step 65 ASSIGN Reloj: hora_actual = 9 | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #9c69f916751246b5
-step 66 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #d32def00ea9baa28
-step 67 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #f8250483349d3c0c
-step 68 ASSIGN Reloj: for#1++ => 10 | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #baaf662c8833f380
-step 69 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":69,"waiting":true} #2e1159a7b0433b00
-step 70 {"finished":false,"deadlock":false,"instant":70,"waiting":true} #138cc20e3474c92e
-step 71 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #cc8c34156152e05a
-step 72 ASSIGN Reloj: hora_actual = 10 | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #7a8d2a3ea0be1535
-step 73 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #07ee96e2f047a7b1
-step 74 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #5503f304079ba3e7
-step 75 ASSIGN Reloj: for#1++ => 11 | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #a33f333b6bea017e
-step 76 TERMINATED Reloj: termina | {"finished":true,"deadlock":false,"instant":76,"waiting":false} #636f909391139f6e
-state #8a6ce2524e13bb59
+create {"finished":false,"deadlock":false} #da8ab7ef99fce58a
+step 1 ENTER Dormilon[0]: entra a Timer.demorar | BLOCKED Dormilon[1]: espera para entrar a Timer.demorar | BLOCKED Dormilon[2]: espera para entrar a Timer.demorar | DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #727a3ad464fe0c5d
+step 2 DECL Dormilon[0]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #d35eef2fb74a557e
+step 3 BLOCKED Reloj: espera para entrar a Timer.tick | ASSIGN Dormilon[0]: hora_de_despertar = 2 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #69f1490fb6503b10
+step 4 WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | ENTER Dormilon[1]: entra a Timer.demorar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #3780c9e9b87acb05
+step 5 DECL Dormilon[1]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #98c90e7c5812539b
+step 6 ASSIGN Dormilon[1]: hora_de_despertar = 3 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #4fa1ad27af746330
+step 7 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #148dad0272588c76
+step 8 ASSIGN Reloj: hora_actual = 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #9fc6041f63ea6950
+step 9 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #c956ab4a955bb6a1
+step 10 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[0]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #286d05b63086ab97
+step 11 WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[1]: reingresa a Timer | ASSIGN Reloj: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #f0bb689faf8bba41
+step 12 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Dormilon[2]: entra a Timer.demorar | DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #ae3926daad527616
+step 13 DECL Dormilon[2]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #dd4278a521ff4a01
+step 14 BLOCKED Reloj: espera para entrar a Timer.tick | ASSIGN Dormilon[2]: hora_de_despertar = 5 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #cf26732a16d28b08
+step 15 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #4869bdcf20530dca
+step 16 ASSIGN Reloj: hora_actual = 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #f21b9cd3283b5873
+step 17 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 3 proceso(s) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #d84da63429aad8ac
+step 18 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #d5ea13447e9487dc
+step 19 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[0]: reingresa a Timer | ASSIGN Reloj: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #eca5d6969580c502
+step 20 DELAY Reloj: delay(1) - se demora 1 instante | RETURN Dormilon[0]: retorna de Timer.demorar, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #e9a1270de449ead9
+step 21 WRITE Dormilon[0]: write(Dormilon 0: desperté) | WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #91c758e9239eefd9
+step 22 ENTER Reloj: entra a Timer.tick | TERMINATED Dormilon[0]: termina | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #c610af7efffdd278
+step 23 ASSIGN Reloj: hora_actual = 3 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #731b3e2e141f2500
+step 24 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #4cf0aa3677645b96
+step 25 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #6067a0df38cf12c3
+step 26 RETURN Dormilon[1]: retorna de Timer.demorar, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | ASSIGN Reloj: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #266c27cce4054829
+step 27 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | DELAY Reloj: delay(1) - se demora 1 instante | WRITE Dormilon[1]: write(Dormilon 1: desperté) | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #43f3155c35584b85
+step 28 TERMINATED Dormilon[1]: termina | {"finished":false,"deadlock":false,"instant":28,"waiting":true} #844fd7115636f9f6
+step 29 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #b199f7bc0428a5ac
+step 30 ASSIGN Reloj: hora_actual = 4 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #3ade4a78b97dcea2
+step 31 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #b877e662f5796e17
+step 32 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #a15959524ac12f15
+step 33 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | ASSIGN Reloj: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #90176c8fae505dcd
+step 34 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":34,"waiting":true} #4a98b2cf03f5bc72
+step 35 {"finished":false,"deadlock":false,"instant":35,"waiting":true} #e47f1d27e6a14d10
+step 36 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #c2decb251c91d495
+step 37 ASSIGN Reloj: hora_actual = 5 | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #47b13e38e5698f4d
+step 38 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #ec262792620565fd
+step 39 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #3fa2b23787dc718e
+step 40 RETURN Dormilon[2]: retorna de Timer.demorar, libera el monitor | ASSIGN Reloj: for#1++ => 6 | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #05fc27c6c4747669
+step 41 DELAY Reloj: delay(1) - se demora 1 instante | WRITE Dormilon[2]: write(Dormilon 2: desperté) | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #45a0cc53f317f1de
+step 42 TERMINATED Dormilon[2]: termina | {"finished":false,"deadlock":false,"instant":42,"waiting":true} #5abf475508cc937f
+step 43 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #e96c5568af79f220
+step 44 ASSIGN Reloj: hora_actual = 6 | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #9636b3ff604ada94
+step 45 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #e1109d93a0aaddda
+step 46 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #3d74fc0b9389a345
+step 47 ASSIGN Reloj: for#1++ => 7 | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #39627af6b2e5a07d
+step 48 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":48,"waiting":true} #5bc824cb063af4d8
+step 49 {"finished":false,"deadlock":false,"instant":49,"waiting":true} #1426b29bc02bdcde
+step 50 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #f9bb48b53c80d494
+step 51 ASSIGN Reloj: hora_actual = 7 | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #39e003179c017f69
+step 52 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #d3ac045f5098b6b5
+step 53 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #a0a6dfe289edc264
+step 54 ASSIGN Reloj: for#1++ => 8 | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #71104a2f558f35b7
+step 55 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":55,"waiting":true} #3e0629cba3c17ba1
+step 56 {"finished":false,"deadlock":false,"instant":56,"waiting":true} #bfdcd912688e7a5c
+step 57 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #c2946b91c016e51a
+step 58 ASSIGN Reloj: hora_actual = 8 | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #edb751207d66fff2
+step 59 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #3e82faeaeb2aad05
+step 60 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #8dde89d32692815b
+step 61 ASSIGN Reloj: for#1++ => 9 | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #5d784dcea8ee21ae
+step 62 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":62,"waiting":true} #a311ce9ca97a67f0
+step 63 {"finished":false,"deadlock":false,"instant":63,"waiting":true} #e2b26a16a33349c5
+step 64 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #4d4a7b4580a2180d
+step 65 ASSIGN Reloj: hora_actual = 9 | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #dc2c2c17911fe958
+step 66 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #17622d496efc36bc
+step 67 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #602e792fdafd7382
+step 68 ASSIGN Reloj: for#1++ => 10 | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #85c81f7a77579fca
+step 69 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":69,"waiting":true} #a9da928ea0beb838
+step 70 {"finished":false,"deadlock":false,"instant":70,"waiting":true} #4900600b94c25294
+step 71 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #3877be85b817d71c
+step 72 ASSIGN Reloj: hora_actual = 10 | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #9a77dccc71243749
+step 73 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #c87e5cce7ac72927
+step 74 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #bd1ad38cb2610720
+step 75 ASSIGN Reloj: for#1++ => 11 | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #70fde31c20b90856
+step 76 TERMINATED Reloj: termina | {"finished":true,"deadlock":false,"instant":76,"waiting":false} #cbc18d9d6ddf9830
+state #28600be52d608c13
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #4455fbd378a6d7fb
-step 1 #e91887093630949b
-step 2 #2452487c20536c3e
-step 3 #fbbd0a90ab8cb17e
-step 4 #83c9d35beb70eb81
-step 5 #4df6e168aa9f0041
-step 6 #eded1572f67aba8e
-step 7 #99ac3c12e4f89ae5
-step 8 #2e7bdbc8ba397fa6
-step 9 #493c90091ca30c34
-step 10 #12818218d48124e9
-step 11 #af0c7d72dd15272e
-step 12 #4850780796a5ad19
-step 13 #7b77215d36c55ea0
-step 14 #2a0ad53730377a94
-step 15 #7cdbea3daa7cb318
-step 16 #6db502fdd1c33f5a
-step 17 #c73a3aecad60530e
-step 18 #c64f86e449280fb0
-step 19 #11e00298d4f1782c
-step 20 #4d34a464d78c7795
-step 21 #af2bc700f6f04f31
-step 22 #4f2cee2406e324d1
-step 23 #dbf9e8cc1793c680
-step 24 #25bf5fe5ca5180a2
-step 25 #f1f6708a2c1e8965
-step 26 #35a7140d513ca8a3
-step 27 #8234c73b9ecf8ad6
-step 28 #325cb116fd8f3cad
-step 29 #5612cf844f49add1
-step 30 #72444271d9b2c116
-step 31 #562bf52e7de215c1
-step 32 #064162d8ceb60dec
-step 33 #284532c19521058e
-step 34 #687d71527c89f9fc
-step 35 #b165faa9d360b6bf
-step 36 #ceb321b3fa32d26c
-step 37 #4031080450a62189
-step 38 #582eb3eee8928401
-step 39 #cc70ace9dd809747
-step 40 #234b68e3695e69f5
-step 41 #204f37c262f39b03
-step 42 #9db4b80a46abf458
-step 43 #2d6d4bac85337196
-step 44 #bbeb3f6637527c7e
-step 45 #f34506d8ad312732
-step 46 #773c1800e413d310
-step 47 #ec6ad24eee324f25
-step 48 #c8194e740d10e194
-step 49 #d3e91fc52f32f83c
-step 50 #4aea37bc382f1a63
-step 51 #aa818665e501ea7c
-step 52 #8827813f2c90d06b
-step 53 #5280ba7c7d257d89
-step 54 #3803209e580cfd95
-step 55 #4a799fd10cf3aef3
-step 56 #f0f75a372356fd14
-step 57 #7031a9ff24d6aaea
-step 58 #d94d84b5bdd2aff3
-step 59 #dba46d08509ffc4c
-step 60 #478d96a7e21c4804
-step 61 #367d77bd41fd02ea
-step 62 #a4b7f743efadc8b2
-step 63 #89f2c07b5865ec84
-step 64 #b96882de41519e86
-step 65 #2ceb825547b53e9a
-step 66 #73bb627104559ee3
-step 67 #ffdef9d3728d3cb2
-step 68 #145751ca82c7a5b1
-step 69 #5390fa09a8aee66c
-step 70 #d8702613050b3523
-step 71 #dadf62f97edcb1b3
-step 72 #225aecc610bf5ca9
-step 73 #465142c3e3e8f83a
-step 74 #dd3bf94e633da3ca
-step 75 #492ffbcb089b572e
-step 76 #8bbda1f22fbde510
-step 77 #1172e214eb363382
-step 78 #32a151b112dde962
-state #20942c173c170546
+create {"finished":false,"deadlock":false} #c65b8b4c18f6d3c2
+step 1 #727a3ad464fe0c5d
+step 2 #d35eef2fb74a557e
+step 3 #69f1490fb6503b10
+step 4 #3780c9e9b87acb05
+step 5 #98c90e7c5812539b
+step 6 #4fa1ad27af746330
+step 7 #b1757cf8096a9409
+step 8 #c4a39df4dbc58457
+step 9 #f615da864acdbd77
+step 10 #94049606caca85c7
+step 11 #75c4ff40f25195a9
+step 12 #352b04af5bcefd9f
+step 13 #f5c92d448de4fba2
+step 14 #b0c1f9fbd5fd8848
+step 15 #83d215ca2c119926
+step 16 #c47763d15b837cb3
+step 17 #c2fd5d238c58e754
+step 18 #37f81ff81670e685
+step 19 #813c0b72f148c413
+step 20 #f16af104ef2bb0ef
+step 21 #16511190f9beafa4
+step 22 #46f0d27d088b5daf
+step 23 #f000998c39cedb96
+step 24 #8f485a85a91d0f15
+step 25 #b3b743a2053d766d
+step 26 #7e567c441c75b2b8
+step 27 #2e262544bee22903
+step 28 #a51bc1bfacca556d
+step 29 #1891200a83cb8cd5
+step 30 #704942c3cede8c21
+step 31 #5fce52c39863ff9b
+step 32 #93da68c57e76bae2
+step 33 #bc063be1c3b70dce
+step 34 #4c3489589db9c21e
+step 35 #e785aa8c1ae0e373
+step 36 #53c229471cdee15e
+step 37 #dacdaffbd50ce52c
+step 38 #51f2031916e46cb4
+step 39 #2cb8224e482c3727
+step 40 #a3783b8e6c692e27
+step 41 #991831cdb4d9c9e5
+step 42 #a9b6ecc2f4337df4
+step 43 #e25c3243382101ba
+step 44 #cdf71758f2594bfe
+step 45 #c11f0eb12169e9ae
+step 46 #8e8062d1d25fc699
+step 47 #a03b17d002024f8b
+step 48 #975039bcbb764c93
+step 49 #6ef6f034618fcb23
+step 50 #449731745e16f8f2
+step 51 #55dc2f4bcc33855a
+step 52 #c008d73f8a17e84e
+step 53 #c00dcd4657fed44c
+step 54 #ebf8f2305c099b54
+step 55 #b80dcade044c4809
+step 56 #3b17098d4cb9ac8c
+step 57 #43094806c1ecad66
+step 58 #e3c040bf23a480f3
+step 59 #ad42dfc13590e00e
+step 60 #3d6390336dc03d0c
+step 61 #3cc9102f3ba784ab
+step 62 #498042be78cded41
+step 63 #7eabb28e60e66ca0
+step 64 #d8e0690e2406cef1
+step 65 #3f3a12c324996b5f
+step 66 #13be0cba78758186
+step 67 #449167c60576be3a
+step 68 #16be32c3b3f7d94c
+step 69 #e392fa848d08b4c2
+step 70 #1992fc504efa0199
+step 71 #a1f6c57c0c41d392
+step 72 #a86595d399917a2f
+step 73 #8cc9e26216056aab
+step 74 #88c4d1c5a3c6b930
+step 75 #c286e5ecaadb1eae
+step 76 #67be8c386a88d645
+step 77 #4d0f7f9b0f51f1ad
+step 78 #86f3633583462736
+state #5a26f737fafa1237
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #abba7c7af3fd8264
-step 1 #e91887093630949b
-step 2 #2452487c20536c3e
-step 3 #fbbd0a90ab8cb17e
-step 4 #c78d593fd4b0ec28
-step 5 #33c4ecbde2b9dd51
-step 6 #50c02600a40d6792
-step 7 #ada60fba0515bebc
-step 8 #005d9b30136ea3e8
-step 9 #2b84951b725e1646
-step 10 #6b17e9a34faccf74
-step 11 #286e417cc214cec0
-step 12 #c91724106dd466d9
-step 13 #7b77215d36c55ea0
-step 14 #2a0ad53730377a94
-step 15 #7cdbea3daa7cb318
-step 16 #6db502fdd1c33f5a
-step 17 #c73a3aecad60530e
-step 18 #c64f86e449280fb0
-step 19 #11e00298d4f1782c
-step 20 #e5123d3db42af513
-step 21 #84336bbc96255938
-step 22 #a205949b4b9170c7
-step 23 #e30093e6a62ef808
-step 24 #cf4a039e6078d836
-step 25 #456ab3c06a1cc32f
-step 26 #26622c0959c8b468
-step 27 #8234c73b9ecf8ad6
-step 28 #325cb116fd8f3cad
-step 29 #5612cf844f49add1
-step 30 #72444271d9b2c116
-step 31 #562bf52e7de215c1
-step 32 #064162d8ceb60dec
-step 33 #284532c19521058e
-step 34 #687d71527c89f9fc
-step 35 #b165faa9d360b6bf
-step 36 #ceb321b3fa32d26c
-step 37 #4031080450a62189
-step 38 #582eb3eee8928401
-step 39 #cc70ace9dd809747
-step 40 #234b68e3695e69f5
-step 41 #204f37c262f39b03
-step 42 #9db4b80a46abf458
-step 43 #2d6d4bac85337196
-step 44 #bbeb3f6637527c7e
-step 45 #f34506d8ad312732
-step 46 #773c1800e413d310
-step 47 #ec6ad24eee324f25
-step 48 #c8194e740d10e194
-step 49 #d3e91fc52f32f83c
-step 50 #4aea37bc382f1a63
-step 51 #aa818665e501ea7c
-step 52 #8827813f2c90d06b
-step 53 #5280ba7c7d257d89
-step 54 #3803209e580cfd95
-step 55 #4a799fd10cf3aef3
-step 56 #f0f75a372356fd14
-step 57 #7031a9ff24d6aaea
-step 58 #d94d84b5bdd2aff3
-step 59 #dba46d08509ffc4c
-step 60 #478d96a7e21c4804
-step 61 #367d77bd41fd02ea
-step 62 #a4b7f743efadc8b2
-step 63 #89f2c07b5865ec84
-step 64 #b96882de41519e86
-step 65 #2ceb825547b53e9a
-step 66 #73bb627104559ee3
-step 67 #ffdef9d3728d3cb2
-step 68 #145751ca82c7a5b1
-step 69 #5390fa09a8aee66c
-step 70 #d8702613050b3523
-step 71 #dadf62f97edcb1b3
-step 72 #225aecc610bf5ca9
-step 73 #465142c3e3e8f83a
-step 74 #dd3bf94e633da3ca
-step 75 #492ffbcb089b572e
-step 76 #8bbda1f22fbde510
-step 77 #1172e214eb363382
-step 78 #32a151b112dde962
-state #bf54e6a82c35d49f
+create {"finished":false,"deadlock":false} #5bf8ad50a2b7e38d
+step 1 #727a3ad464fe0c5d
+step 2 #d35eef2fb74a557e
+step 3 #69f1490fb6503b10
+step 4 #9c49f73f504e3a8f
+step 5 #d0fdaba71da041ad
+step 6 #2769ae1179fc988d
+step 7 #8c10774b58b5bff4
+step 8 #777205508d15e282
+step 9 #2622917c50c36477
+step 10 #792fb3e905cbf748
+step 11 #9ee85251420a0551
+step 12 #1629bd2339c41308
+step 13 #f5c92d448de4fba2
+step 14 #b0c1f9fbd5fd8848
+step 15 #83d215ca2c119926
+step 16 #c47763d15b837cb3
+step 17 #c2fd5d238c58e754
+step 18 #37f81ff81670e685
+step 19 #813c0b72f148c413
+step 20 #6380109a2769d268
+step 21 #fc76dd013ce068d7
+step 22 #faba8d2dbc0195de
+step 23 #b815d1b94d6ab16e
+step 24 #79d9d6cfb535db18
+step 25 #b707d2b133e55688
+step 26 #5a13c1c5a346d791
+step 27 #2e262544bee22903
+step 28 #a51bc1bfacca556d
+step 29 #1891200a83cb8cd5
+step 30 #704942c3cede8c21
+step 31 #5fce52c39863ff9b
+step 32 #93da68c57e76bae2
+step 33 #bc063be1c3b70dce
+step 34 #4c3489589db9c21e
+step 35 #e785aa8c1ae0e373
+step 36 #53c229471cdee15e
+step 37 #dacdaffbd50ce52c
+step 38 #51f2031916e46cb4
+step 39 #2cb8224e482c3727
+step 40 #a3783b8e6c692e27
+step 41 #991831cdb4d9c9e5
+step 42 #a9b6ecc2f4337df4
+step 43 #e25c3243382101ba
+step 44 #cdf71758f2594bfe
+step 45 #c11f0eb12169e9ae
+step 46 #8e8062d1d25fc699
+step 47 #a03b17d002024f8b
+step 48 #975039bcbb764c93
+step 49 #6ef6f034618fcb23
+step 50 #449731745e16f8f2
+step 51 #55dc2f4bcc33855a
+step 52 #c008d73f8a17e84e
+step 53 #c00dcd4657fed44c
+step 54 #ebf8f2305c099b54
+step 55 #b80dcade044c4809
+step 56 #3b17098d4cb9ac8c
+step 57 #43094806c1ecad66
+step 58 #e3c040bf23a480f3
+step 59 #ad42dfc13590e00e
+step 60 #3d6390336dc03d0c
+step 61 #3cc9102f3ba784ab
+step 62 #498042be78cded41
+step 63 #7eabb28e60e66ca0
+step 64 #d8e0690e2406cef1
+step 65 #3f3a12c324996b5f
+step 66 #13be0cba78758186
+step 67 #449167c60576be3a
+step 68 #16be32c3b3f7d94c
+step 69 #e392fa848d08b4c2
+step 70 #1992fc504efa0199
+step 71 #a1f6c57c0c41d392
+step 72 #a86595d399917a2f
+step 73 #8cc9e26216056aab
+step 74 #88c4d1c5a3c6b930
+step 75 #c286e5ecaadb1eae
+step 76 #67be8c386a88d645
+step 77 #4d0f7f9b0f51f1ad
+step 78 #86f3633583462736
+state #40b446a2b7e7ebcf
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #754b753ef9dee2d2
-step 1 ENTER Dormilon[1]: entra a Timer.demorar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #77b07758c6e532ce
-step 2 BLOCKED Dormilon[2]: espera para entrar a Timer.demorar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #9da1f98503b166e5
-step 3 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #1d6b1684f743df08
-step 4 BLOCKED Dormilon[0]: espera para entrar a Timer.demorar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #e9732d0b65bde65b
-step 5 DECL Dormilon[1]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #7d93191355922269
-step 6 ASSIGN Dormilon[1]: hora_de_despertar = 3 | BLOCKED Reloj: espera para entrar a Timer.tick | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #530da37f0d0a84c5
-step 7 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #923ab18eab74cdbb
-step 8 ASSIGN Reloj: hora_actual = 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #2e3dbb9819db459c
-step 9 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #ed8bd918f0a92665
-step 10 RETURN Reloj: retorna de Timer.tick, libera el monitor | ENTER Dormilon[2]: entra a Timer.demorar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #d6737062383d1255
-step 11 ASSIGN Reloj: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #5635b67d056afbb0
-step 12 DECL Dormilon[2]: int hora_de_despertar = 0 | DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #8983c018f2e285cb
-step 13 ASSIGN Dormilon[2]: hora_de_despertar = 5 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #9738391bc270bf2c
-step 14 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #c32a41af09fd5e99
-step 15 BLOCKED Reloj: espera para entrar a Timer.tick | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #1d94c5d513437acd
-step 16 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #624ea38824a9749c
-step 17 ASSIGN Reloj: hora_actual = 2 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #630dc382d6887a91
-step 18 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #88a7b228cce1c56f
-step 19 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #5f9524e2b2825177
-step 20 ASSIGN Reloj: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #9c6ee65ba9c6e9d7
-step 21 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Dormilon[0]: entra a Timer.demorar | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #09fd1658795b5475
-step 22 DELAY Reloj: delay(1) - se demora 1 instante | DECL Dormilon[0]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #bf8d668c7f6d57cc
-step 23 ASSIGN Dormilon[0]: hora_de_despertar = 4 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #454fa2192077fb58
-step 24 WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #2892d52beeeb77c1
-step 25 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #7b91016bbacc6112
-step 26 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #8160dac25e705d23
-step 27 ASSIGN Reloj: hora_actual = 3 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #8049476ebff165e6
-step 28 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 3 proceso(s) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #712c7077ebec7d9b
-step 29 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #0eb5690a602ae006
-step 30 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[0]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #16f48a68dbb31b66
-step 31 ASSIGN Reloj: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #ad61b5ab9ca126a4
-step 32 WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #428f42aaac3b8a82
-step 33 RETURN Dormilon[1]: retorna de Timer.demorar, libera el monitor | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #955ada43a6c63a83
-step 34 DELAY Reloj: delay(1) - se demora 1 instante | WRITE Dormilon[1]: write(Dormilon 1: desperté) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #b861c468220dbfac
-step 35 TERMINATED Dormilon[1]: termina | {"finished":false,"deadlock":false,"instant":35,"waiting":true} #85a5d1ff4f5ce073
-step 36 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #8a39d041781879c8
-step 37 ASSIGN Reloj: hora_actual = 4 | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #c553246e8ed73436
-step 38 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #a6a34a7b8bc188e7
-step 39 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #20003feeee15023a
-step 40 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[0]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #1ff41ebe2f88390c
-step 41 RETURN Dormilon[0]: retorna de Timer.demorar, libera el monitor | ASSIGN Reloj: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #7f025023a7a7e09b
-step 42 DELAY Reloj: delay(1) - se demora 1 instante | WRITE Dormilon[0]: write(Dormilon 0: desperté) | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #b324b78e48ffd326
-step 43 TERMINATED Dormilon[0]: termina | {"finished":false,"deadlock":false,"instant":43,"waiting":true} #1eba42c4c80707af
-step 44 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #033c6a3855f76cdd
-step 45 ASSIGN Reloj: hora_actual = 5 | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #1528bd248c93196a
-step 46 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #21e8e7a37d7d16ff
-step 47 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #b63fcd698f775438
-step 48 ASSIGN Reloj: for#1++ => 6 | RETURN Dormilon[2]: retorna de Timer.demorar, libera el monitor | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #d2699a65efa5d026
-step 49 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #f8b0d8a14b72d3ca
-step 50 WRITE Dormilon[2]: write(Dormilon 2: desperté) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #3df5132201d3ab87
-step 51 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #f816066ec77ceb7b
-step 52 TERMINATED Dormilon[2]: termina | ASSIGN Reloj: hora_actual = 6 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #a6d79cfe308ad819
-step 53 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #18b05e0fe901e0ae
-step 54 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #896fce5888bc1c69
-step 55 ASSIGN Reloj: for#1++ => 7 | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #a1a25b82f45542c2
-step 56 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":56,"waiting":true} #5a2e8b77035f84d5
-step 57 {"finished":false,"deadlock":false,"instant":57,"waiting":true} #1af530f1845d56dd
-step 58 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #f39acb8799f33ca0
-step 59 ASSIGN Reloj: hora_actual = 7 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #c89559009f4e3623
-step 60 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #f532c421d4f92b9a
-step 61 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #c6c0dfeb68b1c745
-step 62 ASSIGN Reloj: for#1++ => 8 | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #f2866203137ac7d0
-step 63 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":63,"waiting":true} #d707cdb9eda1f5ee
-step 64 {"finished":false,"deadlock":false,"instant":64,"waiting":true} #1e37aa63e294bf90
-step 65 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #0a65ddfa7944f9c9
-step 66 ASSIGN Reloj: hora_actual = 8 | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #7bcb390f3a0ec330
-step 67 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #84952f23b39ed628
-step 68 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #766a06e9289cb12e
-step 69 ASSIGN Reloj: for#1++ => 9 | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #41d926e827f95051
-step 70 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":70,"waiting":true} #b216b6f15faf3b79
-step 71 {"finished":false,"deadlock":false,"instant":71,"waiting":true} #2fdc2607a1c9e07e
-step 72 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #6c42ac5fb6495efc
-step 73 ASSIGN Reloj: hora_actual = 9 | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #32b8d302ee242175
-step 74 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #64b8e84d01a8c1be
-step 75 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #dd105629e774c498
-step 76 ASSIGN Reloj: for#1++ => 10 | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #59fbb98fc3154914
-step 77 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":77,"waiting":true} #39ccfd9217b572d9
-step 78 {"finished":false,"deadlock":false,"instant":78,"waiting":true} #a3dce88a14e72e7d
-step 79 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #12f4b5f6545acebc
-step 80 ASSIGN Reloj: hora_actual = 10 | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #060558e663cd20fb
-step 81 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #324a1c303cab05bb
-step 82 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #f8cb660fca03df03
-step 83 ASSIGN Reloj: for#1++ => 11 | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #8fe0d2ebb5301ff1
-step 84 TERMINATED Reloj: termina | {"finished":true,"deadlock":false,"instant":84,"waiting":false} #58efa0829dcb3a14
-state #def054ceba84bbb1
+create {"finished":false,"deadlock":false} #da8ab7ef99fce58a
+step 1 ENTER Dormilon[1]: entra a Timer.demorar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #2707842b69028f15
+step 2 BLOCKED Dormilon[2]: espera para entrar a Timer.demorar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #d3119ef4d2c23233
+step 3 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #31aca1155c6f5d57
+step 4 BLOCKED Dormilon[0]: espera para entrar a Timer.demorar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #215e396a0a5b5ddc
+step 5 DECL Dormilon[1]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #1c3e38d315516893
+step 6 ASSIGN Dormilon[1]: hora_de_despertar = 3 | BLOCKED Reloj: espera para entrar a Timer.tick | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #032b622f52b2fe87
+step 7 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #495c34b315b45f8e
+step 8 ASSIGN Reloj: hora_actual = 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #c4bd99c49dcb4cc4
+step 9 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #571a8611a67fface
+step 10 RETURN Reloj: retorna de Timer.tick, libera el monitor | ENTER Dormilon[2]: entra a Timer.demorar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #0c006c219953f7fb
+step 11 ASSIGN Reloj: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #52525a1a00f4d030
+step 12 DECL Dormilon[2]: int hora_de_despertar = 0 | DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #4bed44ab08c44ae2
+step 13 ASSIGN Dormilon[2]: hora_de_despertar = 5 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #ddefc32b89cdb165
+step 14 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #bcb83ae490d94628
+step 15 BLOCKED Reloj: espera para entrar a Timer.tick | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #7bb9d9bf0a1b200f
+step 16 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #efdf6298db0a6c2d
+step 17 ASSIGN Reloj: hora_actual = 2 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #c03c4fe0321d335e
+step 18 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #27d9a3ef552360a9
+step 19 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #90bfca58b8bda8d8
+step 20 ASSIGN Reloj: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #2b9655016fbc67fd
+step 21 WAIT Dormilon[1]: wait(chequear) - libera el monitor y se demora | ENTER Dormilon[0]: entra a Timer.demorar | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #6d4c651788ada339
+step 22 DELAY Reloj: delay(1) - se demora 1 instante | DECL Dormilon[0]: int hora_de_despertar = 0 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #8af73c161dbf6e86
+step 23 ASSIGN Dormilon[0]: hora_de_despertar = 4 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #8e881ee0ac4840ac
+step 24 WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #08686b8b5151c19a
+step 25 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #d76ef4157fa9373d
+step 26 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #605a3ac6a7db2487
+step 27 ASSIGN Reloj: hora_actual = 3 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #c81e9dd729a250cb
+step 28 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 3 proceso(s) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #a84e7569e805bafc
+step 29 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #81d8c751d2a6b287
+step 30 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[0]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #1bfb530e58e9a0a9
+step 31 ASSIGN Reloj: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #353edf2d697d09ac
+step 32 WAIT Dormilon[0]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[1]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #24fa7727f4129cf5
+step 33 RETURN Dormilon[1]: retorna de Timer.demorar, libera el monitor | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #b34d9869d0f5e5ff
+step 34 DELAY Reloj: delay(1) - se demora 1 instante | WRITE Dormilon[1]: write(Dormilon 1: desperté) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #f8977482eccecb02
+step 35 TERMINATED Dormilon[1]: termina | {"finished":false,"deadlock":false,"instant":35,"waiting":true} #8fefe20cb468eb00
+step 36 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #71ec62743be35b81
+step 37 ASSIGN Reloj: hora_actual = 4 | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #b565f3aa13ac2281
+step 38 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #42f013fa0f5ab825
+step 39 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #85e5b13b0c32fcfb
+step 40 WAIT Dormilon[2]: wait(chequear) - libera el monitor y se demora | REENTER Dormilon[0]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #4d1435bcd5d140e8
+step 41 RETURN Dormilon[0]: retorna de Timer.demorar, libera el monitor | ASSIGN Reloj: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #200772e370c337e1
+step 42 DELAY Reloj: delay(1) - se demora 1 instante | WRITE Dormilon[0]: write(Dormilon 0: desperté) | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #eb473734468787de
+step 43 TERMINATED Dormilon[0]: termina | {"finished":false,"deadlock":false,"instant":43,"waiting":true} #508496fc281caf90
+step 44 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #1727b39a6482dfbc
+step 45 ASSIGN Reloj: hora_actual = 5 | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #60c700f1f3e71f55
+step 46 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #0e0b44eb09521e7d
+step 47 RETURN Reloj: retorna de Timer.tick, libera el monitor | REENTER Dormilon[2]: reingresa a Timer | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #cf4c96818b247067
+step 48 ASSIGN Reloj: for#1++ => 6 | RETURN Dormilon[2]: retorna de Timer.demorar, libera el monitor | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #9ff1b20afad4c351
+step 49 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #4f51dad674fea319
+step 50 WRITE Dormilon[2]: write(Dormilon 2: desperté) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #f28edffcfcdcf148
+step 51 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #b06dd8348e7d492d
+step 52 TERMINATED Dormilon[2]: termina | ASSIGN Reloj: hora_actual = 6 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #9831816b16fa883b
+step 53 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #fb233d3c625a3926
+step 54 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #3981e73b3f439411
+step 55 ASSIGN Reloj: for#1++ => 7 | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #e62bb2d69c03f469
+step 56 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":56,"waiting":true} #3dbaa2bfde889fad
+step 57 {"finished":false,"deadlock":false,"instant":57,"waiting":true} #5ffdf52e7d8315b0
+step 58 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #097b8662480bbce2
+step 59 ASSIGN Reloj: hora_actual = 7 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #150975ae33d64503
+step 60 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #05acc71e2b70d9ff
+step 61 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #5e95c246603d495e
+step 62 ASSIGN Reloj: for#1++ => 8 | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #b9bee29c2f058a6a
+step 63 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":63,"waiting":true} #eb88d5c6382115f7
+step 64 {"finished":false,"deadlock":false,"instant":64,"waiting":true} #e72ce9505a933d44
+step 65 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #e5c6acb7995b5ab9
+step 66 ASSIGN Reloj: hora_actual = 8 | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #a991a63e350e85b3
+step 67 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #5d722534b90271d5
+step 68 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #bc9e018428ee0d3d
+step 69 ASSIGN Reloj: for#1++ => 9 | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #42c716d2c797dfbf
+step 70 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":70,"waiting":true} #46fddfe9a9c53ba3
+step 71 {"finished":false,"deadlock":false,"instant":71,"waiting":true} #cf89970c3eb25174
+step 72 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #42961aa9b31a9ed0
+step 73 ASSIGN Reloj: hora_actual = 9 | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #4aa42f5f80bf8e35
+step 74 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #f886d25f757b8ab2
+step 75 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #7f0f3d8709c0b3af
+step 76 ASSIGN Reloj: for#1++ => 10 | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #47582a4b612777d9
+step 77 DELAY Reloj: delay(1) - se demora 1 instante | {"finished":false,"deadlock":false,"instant":77,"waiting":true} #424515db4da469ac
+step 78 {"finished":false,"deadlock":false,"instant":78,"waiting":true} #4808c5a4f8b74267
+step 79 ENTER Reloj: entra a Timer.tick | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #6c762c843a8d39d3
+step 80 ASSIGN Reloj: hora_actual = 10 | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #066252085df7f112
+step 81 SIGNAL_ALL Reloj: signal_all(chequear) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #2a29e0268e62753c
+step 82 RETURN Reloj: retorna de Timer.tick, libera el monitor | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #54679133b4bfc241
+step 83 ASSIGN Reloj: for#1++ => 11 | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #25f3b79685ce94e3
+step 84 TERMINATED Reloj: termina | {"finished":true,"deadlock":false,"instant":84,"waiting":false} #45573f72f6369eed
+state #f8a89579a4b1ba5e

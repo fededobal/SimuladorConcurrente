@@ -41,7 +41,8 @@ public record Snapshot(int instant,
      * instante (0 el primero que avanzo) o -1 si no avanzo. {@code holding} son los monitores
      * que tiene tomados: con llamadas cerradas puede retener uno mientras espera en otro.
      * {@code delayRemaining} son los instantes que le quedan demorado por un delay (0: vuelve
-     * a estar listo en el proximo), o null si no esta demorado.
+     * a estar listo en el proximo), o null si no esta demorado. {@code chosenToEnter} es true
+     * si el usuario lo eligio para entrar primero al monitor por el que compite (ADR 0011).
      */
     public record ProcessView(int id,
                               String name,
@@ -56,5 +57,6 @@ public record Snapshot(int instant,
                               boolean advanced,
                               int advanceOrder,
                               List<String> holding,
-                              Integer delayRemaining) { }
+                              Integer delayRemaining,
+                              boolean chosenToEnter) { }
 }

@@ -1,85 +1,85 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #3f6a04a052934bb1
-step 1 DECL E: double d = -2.5 | DECL C: int r = 0 | DECL D: double r = 0.0 | ENTER A: entra a M.inc | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #de2035e00888a109
-step 2 BLOCKED D: espera para entrar a M.modd | BLOCKED C: espera para entrar a M.div | DECL E: int i = -3 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #9ace48596b8953a6
-step 3 DECL B: int r = 0 | DECL E: bool b = false | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #66bd7032f935426a
-step 4 BLOCKED B: espera para entrar a M.neg | ERROR A: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE A: libera M al terminar con error | ENTER D: entra a M.modd | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #b3a372e14f8f73fc
-step 5 DECL E: bool c = true | ERROR D: error de ejecución - Módulo por cero | RELEASE D: libera M al terminar con error | ENTER C: entra a M.div | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #7b1b9b2cd4234c43
-step 6 DECL E: double m = 1.5 | ERROR C: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE C: libera M al terminar con error | ENTER B: entra a M.neg | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #ad2cde09d21fed94
-step 7 WRITE E: write(-2.5-3falsetrue1.5) | ERROR B: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE B: libera M al terminar con error | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #4982295ea9a0c3d1
-step 8 TERMINATED E: termina | {"finished":true,"deadlock":false,"instant":8,"waiting":false} #c9328ef360278145
-state #457799e5660c0028
+create {"finished":false,"deadlock":false} #0bec458968647590
+step 1 DECL E: double d = -2.5 | DECL C: int r = 0 | DECL D: double r = 0.0 | ENTER A: entra a M.inc | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #74b4eccbc8c92b14
+step 2 BLOCKED D: espera para entrar a M.modd | BLOCKED C: espera para entrar a M.div | DECL E: int i = -3 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #5e7c1a2960e889e4
+step 3 DECL B: int r = 0 | DECL E: bool b = false | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #c6a5ed9eafd54418
+step 4 BLOCKED B: espera para entrar a M.neg | ERROR A: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE A: libera M al terminar con error | ENTER D: entra a M.modd | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #03efd97c08cad9ce
+step 5 DECL E: bool c = true | ERROR D: error de ejecución - Módulo por cero | RELEASE D: libera M al terminar con error | ENTER C: entra a M.div | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #2326da8ce00b08a2
+step 6 DECL E: double m = 1.5 | ERROR C: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE C: libera M al terminar con error | ENTER B: entra a M.neg | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #cdfe2ee3a95adefa
+step 7 WRITE E: write(-2.5-3falsetrue1.5) | ERROR B: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE B: libera M al terminar con error | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #f540faf956b9708d
+step 8 TERMINATED E: termina | {"finished":true,"deadlock":false,"instant":8,"waiting":false} #5245f14c99a28fb8
+state #3f04cf39db2ed7d9
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #4ab1219640d67575
-step 1 #40166c5a674ab173
-step 2 #cfe971115e7ea0ac
-step 3 #de84a87bb6aa791b
-step 4 #43f80d38af80ce3a
-step 5 #f42b908c44a345c5
-step 6 #1332f39e4ae80f84
-step 7 #c16f1dc57b2c0d50
-step 8 #918e4f711d3dd06e
-step 9 #42b98c9111403857
-state #f5269fd2d1abadc9
+create {"finished":false,"deadlock":false} #78f63618a8530a1b
+step 1 #025eb82dec71abe4
+step 2 #49abc6362b5142d3
+step 3 #0d0cd38d35767cef
+step 4 #8a9a4b351a036ae9
+step 5 #16f051e80adf028e
+step 6 #c8cb49fc214d4242
+step 7 #fff679eab84cc464
+step 8 #c9a2914c3c773214
+step 9 #a2301b04e207a94a
+state #81e959ba2de459d8
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #502cbca48fbcc598
-step 1 #60124f3be0323354
-step 2 #55a126dab31d1d39
-step 3 #27bb269b64d33fd1
-step 4 #0c5fd5d872ab8af6
-step 5 #d8b1e69411f559b7
-step 6 #db8d0756c1caa27d
-step 7 #969f7544b3ad4747
-step 8 #918e4f711d3dd06e
-step 9 #42b98c9111403857
-state #9fbf62a9009a8895
+create {"finished":false,"deadlock":false} #ae46477d7ea3590b
+step 1 #ac595989db73a838
+step 2 #741de04b6aa5cc19
+step 3 #d6c3957fa5d061c9
+step 4 #8fbb37d26cf7b3f4
+step 5 #ebab99bde4d207f0
+step 6 #0053d597e3357e02
+step 7 #a6090cc76a3ed35f
+step 8 #c9a2914c3c773214
+step 9 #a2301b04e207a94a
+state #527b073140c4b0e0
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #3f6a04a052934bb1
-step 1 ENTER A: entra a M.inc | DECL B: int r = 0 | DECL C: int r = 0 | DECL D: double r = 0.0 | DECL E: double d = -2.5 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #e3bba56963599709
-step 2 BLOCKED B: espera para entrar a M.neg | BLOCKED C: espera para entrar a M.div | BLOCKED D: espera para entrar a M.modd | DECL E: int i = -3 | ERROR A: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE A: libera M al terminar con error | ENTER B: entra a M.neg | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #35774673178af5ed
-step 3 DECL E: bool b = false | ERROR B: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE B: libera M al terminar con error | ENTER D: entra a M.modd | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #9f4a6f3932b23628
-step 4 ERROR D: error de ejecución - Módulo por cero | RELEASE D: libera M al terminar con error | ENTER C: entra a M.div | DECL E: bool c = true | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #501ab64d03387a5e
-step 5 DECL E: double m = 1.5 | ERROR C: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE C: libera M al terminar con error | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #c47e06929ab8283a
-step 6 WRITE E: write(-2.5-3falsetrue1.5) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #3e4d5a1b2dc5ab81
-step 7 TERMINATED E: termina | {"finished":true,"deadlock":false,"instant":7,"waiting":false} #7c1bbafb41a84808
-state #a7877aaef3cdc192
+create {"finished":false,"deadlock":false} #0bec458968647590
+step 1 ENTER A: entra a M.inc | DECL B: int r = 0 | DECL C: int r = 0 | DECL D: double r = 0.0 | DECL E: double d = -2.5 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #97789f6ace04a0f0
+step 2 BLOCKED B: espera para entrar a M.neg | BLOCKED C: espera para entrar a M.div | BLOCKED D: espera para entrar a M.modd | DECL E: int i = -3 | ERROR A: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE A: libera M al terminar con error | ENTER B: entra a M.neg | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #53ab8ed5deec1eec
+step 3 DECL E: bool b = false | ERROR B: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE B: libera M al terminar con error | ENTER D: entra a M.modd | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #b3bfdc8a04272aef
+step 4 ERROR D: error de ejecución - Módulo por cero | RELEASE D: libera M al terminar con error | ENTER C: entra a M.div | DECL E: bool c = true | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #248150ce72d3ba55
+step 5 DECL E: double m = 1.5 | ERROR C: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE C: libera M al terminar con error | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #f972531b2e8ae2bc
+step 6 WRITE E: write(-2.5-3falsetrue1.5) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #92a556623398c68a
+step 7 TERMINATED E: termina | {"finished":true,"deadlock":false,"instant":7,"waiting":false} #e42047f7bf0b6741
+state #088ef7c2d5455659
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #4ab1219640d67575
-step 1 #e3bba56963599709
-step 2 #35774673178af5ed
-step 3 #e7961ad147e85b27
-step 4 #787bc2c9c5d5efb8
-step 5 #34f7087bcca76371
-step 6 #3e4d5a1b2dc5ab81
-step 7 #7c1bbafb41a84808
-state #4dc8e3a6dbd499e4
+create {"finished":false,"deadlock":false} #78f63618a8530a1b
+step 1 #97789f6ace04a0f0
+step 2 #53ab8ed5deec1eec
+step 3 #2af3270d33b9728a
+step 4 #b9ee8d3f10ebf5ab
+step 5 #0d8b68309e146089
+step 6 #92a556623398c68a
+step 7 #e42047f7bf0b6741
+state #7bde699cfe04050a
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #502cbca48fbcc598
-step 1 #e3bba56963599709
-step 2 #95759fb566f75e56
-step 3 #2b6defc49a3d24ea
-step 4 #3bedd0fa8e413a4e
-step 5 #34f7087bcca76371
-step 6 #3e4d5a1b2dc5ab81
-step 7 #7c1bbafb41a84808
-state #343f93df82a841de
+create {"finished":false,"deadlock":false} #ae46477d7ea3590b
+step 1 #97789f6ace04a0f0
+step 2 #e59d0b9b5bf6c4f6
+step 3 #c241f2ad6948fe4e
+step 4 #abe6a0a561d2acf5
+step 5 #0d8b68309e146089
+step 6 #92a556623398c68a
+step 7 #e42047f7bf0b6741
+state #31dfc50773f9999e
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #3f6a04a052934bb1
-step 1 DECL B: int r = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #9664dec26cfa4fba
-step 2 DECL C: int r = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #bb7dbff0bb97dd50
-step 3 DECL D: double r = 0.0 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #979cd9ce3328d72c
-step 4 ENTER A: entra a M.inc | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #a8493c9069e41069
-step 5 BLOCKED B: espera para entrar a M.neg | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #e7004f2e5f4581a0
-step 6 BLOCKED C: espera para entrar a M.div | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #d16231629e0249f7
-step 7 BLOCKED D: espera para entrar a M.modd | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #f818dd85efd1081e
-step 8 ERROR A: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE A: libera M al terminar con error | ENTER B: entra a M.neg | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #a2a77c03515cce79
-step 9 ERROR B: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE B: libera M al terminar con error | ENTER D: entra a M.modd | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #4d1249ce22efb24e
-step 10 DECL E: double d = -2.5 | ERROR D: error de ejecución - Módulo por cero | RELEASE D: libera M al terminar con error | ENTER C: entra a M.div | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #1df56072aae20bea
-step 11 ERROR C: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE C: libera M al terminar con error | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #40aed77c327a591f
-step 12 DECL E: int i = -3 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #fdd5249d521bf12c
-step 13 DECL E: bool b = false | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #247539084916069d
-step 14 DECL E: bool c = true | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #32898590080f7132
-step 15 DECL E: double m = 1.5 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #7bcabdb274941bac
-step 16 WRITE E: write(-2.5-3falsetrue1.5) | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #0231cedbdb3e2071
-step 17 TERMINATED E: termina | {"finished":true,"deadlock":false,"instant":17,"waiting":false} #c95d4f122f75463e
-state #af055d6e01a9ca47
+create {"finished":false,"deadlock":false} #0bec458968647590
+step 1 DECL B: int r = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #4f2cf7d48b96b5a6
+step 2 DECL C: int r = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #3b93167a5c2bbc2f
+step 3 DECL D: double r = 0.0 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #4e02c2fc9b1ce577
+step 4 ENTER A: entra a M.inc | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #37295756ece08743
+step 5 BLOCKED B: espera para entrar a M.neg | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #a2bff06053ecf7ab
+step 6 BLOCKED C: espera para entrar a M.div | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #cc1550416ef33b83
+step 7 BLOCKED D: espera para entrar a M.modd | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #22097a0507e80fa8
+step 8 ERROR A: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE A: libera M al terminar con error | ENTER B: entra a M.neg | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #1d7a9a745da8ab41
+step 9 ERROR B: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE B: libera M al terminar con error | ENTER D: entra a M.modd | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #c97f58e1726722be
+step 10 DECL E: double d = -2.5 | ERROR D: error de ejecución - Módulo por cero | RELEASE D: libera M al terminar con error | ENTER C: entra a M.div | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #796787a071330ff9
+step 11 ERROR C: error de ejecución - Desborde de entero: el resultado no entra en un int | RELEASE C: libera M al terminar con error | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #3d0030d488a3ea4d
+step 12 DECL E: int i = -3 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #2274c47b4dcb91fd
+step 13 DECL E: bool b = false | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #47ec22b2305a7c61
+step 14 DECL E: bool c = true | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #3f2956394a25b11b
+step 15 DECL E: double m = 1.5 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #5dd76789b28a3559
+step 16 WRITE E: write(-2.5-3falsetrue1.5) | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #187a4cb26d9c93ab
+step 17 TERMINATED E: termina | {"finished":true,"deadlock":false,"instant":17,"waiting":false} #268f0156caebb60f
+state #51983dfbee384f9a

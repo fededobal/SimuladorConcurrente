@@ -3,6 +3,7 @@
 - Estado: aceptada
 - Fecha: 2026-11-13
 - Reemplaza en parte a: 0005 (el orden de la cola de entrada)
+- Complementada por: 0011 (el usuario puede elegir quién entra)
 
 ## Contexto
 El ADR 0005 resolvió dos cosas a la vez: que el monitor no quede un instante libre con

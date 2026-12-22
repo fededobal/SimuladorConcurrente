@@ -1,265 +1,265 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #90ff6d32ce273966
-step 1 ENTER P[1]: entra a A.inc | BLOCKED P[4]: espera para entrar a A.inc | BLOCKED P[3]: espera para entrar a A.inc | ENTER Q: entra a B.esperar | BLOCKED P[5]: espera para entrar a A.inc | BLOCKED P[6]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #172105b034f8b62b
-step 2 ASSIGN P[1]: a = 1 | BLOCKED P[2]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #53ef65dab603cda2
-step 3 RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[6]: entra a A.inc | WAIT Q: wait(c) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #40f0ec5100e87ddd
-step 4 ASSIGN P[6]: a = 2 | ENTER P[1]: entra a B.inc | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #d60b8021ad8c57a2
-step 5 ASSIGN P[1]: b = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #5aee736907eeef75
-step 6 SIGNAL P[1]: signal(c) - despierta a Q (compite por el monitor) | RETURN P[6]: retorna de A.inc, libera el monitor | ENTER P[5]: entra a A.inc | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #64bda221b7dc0818
-step 7 ASSIGN P[5]: a = 3 | RETURN P[1]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | BLOCKED P[6]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #4efc6da89257f2b2
-step 8 BLOCKED P[1]: espera para entrar a A.inc | RETURN P[5]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[6]: entra a B.inc | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #c2ab3cd51332d194
-step 9 BLOCKED P[5]: espera para entrar a B.inc | ASSIGN P[6]: b = 2 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #83ae4c9b9dac9a72
-step 10 ASSIGN P[3]: a = 4 | SIGNAL P[6]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #42dedee91d72b13a
-step 11 RETURN P[6]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | RETURN P[3]: retorna de A.inc, libera el monitor | ENTER P[2]: entra a A.inc | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #cb95ef91de7bd4f1
-step 12 BLOCKED P[3]: espera para entrar a B.inc | ASSIGN P[2]: a = 5 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #b8ad6b2d79127750
-step 13 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[5]: entra a B.inc | BLOCKED P[6]: espera para entrar a A.inc | RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[4]: entra a A.inc | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #3904931b90a18a30
-step 14 BLOCKED P[2]: espera para entrar a B.inc | ASSIGN P[4]: a = 6 | ASSIGN P[5]: b = 3 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #e0254f55bc2b550f
-step 15 SIGNAL P[5]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #c854ade3905ce0b3
-step 16 RETURN P[4]: retorna de A.inc, libera el monitor | ENTER P[6]: entra a A.inc | RETURN P[5]: retorna de B.inc, libera el monitor | ENTER P[3]: entra a B.inc | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #a9b243a077b71317
-step 17 ASSIGN P[6]: a = 7 | ASSIGN P[3]: b = 4 | BLOCKED P[5]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #c0edc91ecaacdd24
-step 18 BLOCKED P[4]: espera para entrar a B.inc | RETURN P[6]: retorna de A.inc, libera el monitor | ENTER P[1]: entra a A.inc | SIGNAL P[3]: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #1c0f46ad40c61a86
-step 19 TERMINATED P[6]: termina | RETURN P[3]: retorna de B.inc, libera el monitor | ENTER P[2]: entra a B.inc | ASSIGN P[1]: a = 8 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #9ab42ce58003be0e
-step 20 ASSIGN P[2]: b = 5 | RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[5]: entra a A.inc | BLOCKED P[3]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #812eaf9989e41d11
-step 21 SIGNAL P[2]: signal(c) - sin efecto (cola vacía) | ASSIGN P[5]: a = 9 | TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #6d1c26c643888ad4
-step 22 RETURN P[2]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #e072a996d46380b4
-step 23 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[4]: entra a B.inc | BLOCKED P[2]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #1d0bc7fbd863c1d6
-step 24 RETURN P[5]: retorna de A.inc, libera el monitor | ENTER P[2]: entra a A.inc | ASSIGN P[4]: b = 6 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #087aa76f6fee6bfd
-step 25 ASSIGN P[2]: a = 10 | TERMINATED P[5]: termina | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #c35dd2da839472d4
-step 26 SIGNAL P[4]: signal(c) - despierta a Q (compite por el monitor) | RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #3caa1902c8437e88
-step 27 TERMINATED P[2]: termina | ASSIGN P[3]: a = 11 | RETURN P[4]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #6668bb430f45c05d
-step 28 RETURN P[3]: retorna de A.inc, libera el monitor | RETURN Q: retorna de B.esperar, libera el monitor | ENTER P[4]: entra a A.inc | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #e57d00920c4fe656
-step 29 ASSIGN P[4]: a = 12 | TERMINATED P[3]: termina | BLOCKED Q: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #29270f9fb41dbac8
-step 30 RETURN P[4]: retorna de A.inc, libera el monitor | ENTER Q: entra a A.inc | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #216a4f3f4c2ae5d5
-step 31 ASSIGN Q: a = 13 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #09905608c723dce7
-step 32 TERMINATED P[4]: termina | RETURN Q: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #4a83f335dd3264d3
-step 33 TERMINATED Q: termina | {"finished":true,"deadlock":false,"instant":33,"waiting":false} #82d2ba4157003645
-state #100707f8b2db91ae
+create {"finished":false,"deadlock":false} #39611088c79f112a
+step 1 ENTER P[1]: entra a A.inc | BLOCKED P[4]: espera para entrar a A.inc | BLOCKED P[3]: espera para entrar a A.inc | ENTER Q: entra a B.esperar | BLOCKED P[5]: espera para entrar a A.inc | BLOCKED P[6]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #283e63666d2b97a0
+step 2 ASSIGN P[1]: a = 1 | BLOCKED P[2]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #b225dea3640979f4
+step 3 RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[6]: entra a A.inc | WAIT Q: wait(c) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #3601e1311cc90bca
+step 4 ASSIGN P[6]: a = 2 | ENTER P[1]: entra a B.inc | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #205d3fc134fe5bb1
+step 5 ASSIGN P[1]: b = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #5c12f9544a1aac19
+step 6 SIGNAL P[1]: signal(c) - despierta a Q (compite por el monitor) | RETURN P[6]: retorna de A.inc, libera el monitor | ENTER P[5]: entra a A.inc | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #1f25dbb319648689
+step 7 ASSIGN P[5]: a = 3 | RETURN P[1]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | BLOCKED P[6]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #decefca84ae6728d
+step 8 BLOCKED P[1]: espera para entrar a A.inc | RETURN P[5]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[6]: entra a B.inc | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #a492fd765ef6bdf1
+step 9 BLOCKED P[5]: espera para entrar a B.inc | ASSIGN P[6]: b = 2 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #a046e23c54e2627e
+step 10 ASSIGN P[3]: a = 4 | SIGNAL P[6]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #44c15c5e50a4f55a
+step 11 RETURN P[6]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | RETURN P[3]: retorna de A.inc, libera el monitor | ENTER P[2]: entra a A.inc | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #50de212ab4787bf8
+step 12 BLOCKED P[3]: espera para entrar a B.inc | ASSIGN P[2]: a = 5 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #75b1a4436d9cd00f
+step 13 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[5]: entra a B.inc | BLOCKED P[6]: espera para entrar a A.inc | RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[4]: entra a A.inc | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #aba4fc0bee71fca7
+step 14 BLOCKED P[2]: espera para entrar a B.inc | ASSIGN P[4]: a = 6 | ASSIGN P[5]: b = 3 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #167ef2f61dc9c15d
+step 15 SIGNAL P[5]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #097ea380066be0d3
+step 16 RETURN P[4]: retorna de A.inc, libera el monitor | ENTER P[6]: entra a A.inc | RETURN P[5]: retorna de B.inc, libera el monitor | ENTER P[3]: entra a B.inc | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #b2f27e804c1d86ee
+step 17 ASSIGN P[6]: a = 7 | ASSIGN P[3]: b = 4 | BLOCKED P[5]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #5ab22444dbfb75aa
+step 18 BLOCKED P[4]: espera para entrar a B.inc | RETURN P[6]: retorna de A.inc, libera el monitor | ENTER P[1]: entra a A.inc | SIGNAL P[3]: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #453e5735221dab36
+step 19 TERMINATED P[6]: termina | RETURN P[3]: retorna de B.inc, libera el monitor | ENTER P[2]: entra a B.inc | ASSIGN P[1]: a = 8 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #f72cfec8c2ed333b
+step 20 ASSIGN P[2]: b = 5 | RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[5]: entra a A.inc | BLOCKED P[3]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #7698768b845401d8
+step 21 SIGNAL P[2]: signal(c) - sin efecto (cola vacía) | ASSIGN P[5]: a = 9 | TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #7dead8a11a451b3b
+step 22 RETURN P[2]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #3038295123c753a4
+step 23 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[4]: entra a B.inc | BLOCKED P[2]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #83f60ff44bfd2d2b
+step 24 RETURN P[5]: retorna de A.inc, libera el monitor | ENTER P[2]: entra a A.inc | ASSIGN P[4]: b = 6 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #4febbf3f4f37e286
+step 25 ASSIGN P[2]: a = 10 | TERMINATED P[5]: termina | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #9426eb3bbeefb301
+step 26 SIGNAL P[4]: signal(c) - despierta a Q (compite por el monitor) | RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #505a3af6e8b097a2
+step 27 TERMINATED P[2]: termina | ASSIGN P[3]: a = 11 | RETURN P[4]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #5dab65b8fdf90bbe
+step 28 RETURN P[3]: retorna de A.inc, libera el monitor | RETURN Q: retorna de B.esperar, libera el monitor | ENTER P[4]: entra a A.inc | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #7418fe415af74695
+step 29 ASSIGN P[4]: a = 12 | TERMINATED P[3]: termina | BLOCKED Q: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #d756eb4027b2cdd3
+step 30 RETURN P[4]: retorna de A.inc, libera el monitor | ENTER Q: entra a A.inc | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #cd3e9f8621cc8279
+step 31 ASSIGN Q: a = 13 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #54a6c168d980eff9
+step 32 TERMINATED P[4]: termina | RETURN Q: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #b87e96e0bf987129
+step 33 TERMINATED Q: termina | {"finished":true,"deadlock":false,"instant":33,"waiting":false} #be2e3cca0559210b
+state #24ce9a2e623ebbb2
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #2f809188c55ed403
-step 1 #b17e69663396867c
-step 2 #95e61db7c6456e36
-step 3 #922c7791f686b613
-step 4 #03ccb2fecb15b0fa
-step 5 #620e95b971ee5abb
-step 6 #254fea3a97564535
-step 7 #8ec60799346d1974
-step 8 #64af27b9eb60926a
-step 9 #39d81db84d9aeb78
-step 10 #6424a171a4ad70a4
-step 11 #f5df949d6e7ee347
-step 12 #18ee4b51073f818b
-step 13 #180314428ba685b5
-step 14 #07f30c87921c6bcc
-step 15 #878e1ac25d74235d
-step 16 #6a5dada02beccc8b
-step 17 #2969ce200e742348
-step 18 #5681a93d522d5a0f
-step 19 #2801396a50cca9c8
-step 20 #8c0c002c5c17c216
-step 21 #bc34b6116a7667b1
-step 22 #c062116cba5a97e4
-step 23 #84c36537a2d0f2d8
-step 24 #91a646754b26447a
-step 25 #f0305535f42c8fdd
-step 26 #9accee6a84a3e76e
-step 27 #b114bf83e78f0100
-step 28 #8c0072fa2c280555
-step 29 #58036b4708b2ac86
-step 30 #1a00ca7cd452ee2b
-step 31 #09540a2dd00f85f4
-step 32 #fe0e8ee6eccb3afc
-step 33 #0e82db41390e7487
-step 34 #ba76fad312a1e175
-step 35 #861a21da6d338b50
-step 36 #c658347bc91cdf19
-step 37 #39e5acb04272eed5
-step 38 #b4764873ef3b5ec3
-step 39 #cb25b60ec4b081fb
-state #4e7153661f98a8b9
+create {"finished":false,"deadlock":false} #3b2ee5f60f03c779
+step 1 #90fda7ef849cdaed
+step 2 #ae61e227e390ea55
+step 3 #5a8b979422d12b83
+step 4 #5e97146474b916f7
+step 5 #2765058335f480f5
+step 6 #a796a14351f8a714
+step 7 #d6336abf0f79496f
+step 8 #bce4154244fac4a5
+step 9 #1ee73a4f2c4d8e64
+step 10 #f1dbf34dddd877b8
+step 11 #c17bd929e54d00a1
+step 12 #f80094dab5a2287f
+step 13 #db8f7eb4ff137f74
+step 14 #8009cc0d10307684
+step 15 #1d1e7fb30c2d38b8
+step 16 #d977f381ebf74f6c
+step 17 #8e3af4090142e4f9
+step 18 #ed08819119c44120
+step 19 #07144b9ff9cafe83
+step 20 #6e5f498ab133f91d
+step 21 #9087511659534f5c
+step 22 #51967147bab658b6
+step 23 #f753ca1efa80df5e
+step 24 #25464411fdc2e766
+step 25 #295152e2fe653476
+step 26 #26452366d331efb4
+step 27 #1ea37c88c4eaae0c
+step 28 #69301204b5250cdd
+step 29 #78aeb1c897222855
+step 30 #28f556759b73d84d
+step 31 #e5f7719085fd4275
+step 32 #57adff9385737ee2
+step 33 #9acd8421656166d1
+step 34 #66e414b89ee46f4f
+step 35 #f4d4dc18bd0bdf97
+step 36 #ea01ff8226934589
+step 37 #b36a11eceb395dbc
+step 38 #98cdbf871a724f07
+step 39 #34f8058ff69debf1
+state #d11583427c811d5d
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #e906bf1f1d8a2e12
-step 1 #2bc7edd4482f5522
-step 2 #a7de487178a38374
-step 3 #5a6dba04654590cd
-step 4 #dd9aadc2b1141411
-step 5 #7e2668df168ed2c2
-step 6 #c5d6a6cff131ad08
-step 7 #a2a11a0d2e9b69a6
-step 8 #cc98d00661e0ad0d
-step 9 #92f3b8c918240143
-step 10 #004c86d0e8d1a59d
-step 11 #01fbe0d60a496f6b
-step 12 #20a1e630221d5578
-step 13 #3a7a4f2af3424701
-step 14 #73fbfcc2555783b9
-step 15 #5c744943be67d62b
-step 16 #d2b6a52156ed3097
-step 17 #f102ccf8b176bc87
-step 18 #41e63341d14f0fd4
-step 19 #e473eeffe6311d2e
-step 20 #63d4b97b67250f6e
-step 21 #19bf6a459a8c805e
-step 22 #3e3e2ad2aaa4cb4c
-step 23 #f6ff829b33f202fc
-step 24 #2c74ba8199884fb1
-step 25 #cafc666542f4599b
-step 26 #e3c652486bb11fc1
-step 27 #b66660371599ef6d
-step 28 #cfe9764c1c0a970f
-step 29 #de63c7c5b2dcb031
-step 30 #7962d85489eeb004
-step 31 #8369650698ddd216
-step 32 #117e112a18bae2de
-step 33 #1f8c7946e3baff3b
-state #f6f10f7caefe7ef4
+create {"finished":false,"deadlock":false} #72ccf01677f88c94
+step 1 #21a8770382cf2826
+step 2 #54a0d0c75a763112
+step 3 #436a13a0957b49d8
+step 4 #fb647702570e1c61
+step 5 #3c1ebba123f06f94
+step 6 #7562557e44703372
+step 7 #42f5fbb41b4f5824
+step 8 #224b3da185950ba3
+step 9 #be31ffeb99ab571c
+step 10 #09999f2b73025983
+step 11 #e2170a5cb43bcf26
+step 12 #be9bfb766d26b72d
+step 13 #9999b40ebfb1174e
+step 14 #0abe46967d375172
+step 15 #df4665c44e2600ef
+step 16 #7db43c2be54f3cec
+step 17 #f698dca02db4d0f8
+step 18 #7da8bd7900ab273a
+step 19 #1dd827ab2ff942b2
+step 20 #2ceba562d9ebd87b
+step 21 #e0df3b614b3f3305
+step 22 #30309d0c2c3d832f
+step 23 #3801dc0f30c523cb
+step 24 #eabef5519adf854c
+step 25 #f0f68df1e9eb01bf
+step 26 #ef60796ff0cbed88
+step 27 #fe49e428e09e51e1
+step 28 #86ba439d9200209b
+step 29 #8588fad86de535a2
+step 30 #124c4e71de791634
+step 31 #8bc9e4ded025ed0d
+step 32 #c3336b29cbd37750
+step 33 #f36a9bd6c49359c7
+state #6b9b9439e99d72b2
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #90ff6d32ce273966
-step 1 ENTER P[1]: entra a A.inc | BLOCKED P[2]: espera para entrar a A.inc | BLOCKED P[3]: espera para entrar a A.inc | BLOCKED P[4]: espera para entrar a A.inc | BLOCKED P[5]: espera para entrar a A.inc | BLOCKED P[6]: espera para entrar a A.inc | ENTER Q: entra a B.esperar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #585cee57b0627f28
-step 2 WAIT Q: wait(c) - libera el monitor y se demora | ASSIGN P[1]: a = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #b335e8193f8ce2be
-step 3 RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[2]: entra a A.inc | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #91c447b8b2e5f485
-step 4 ASSIGN P[2]: a = 2 | ENTER P[1]: entra a B.inc | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #7aeda1da8672e6e4
-step 5 ASSIGN P[1]: b = 1 | RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[6]: entra a A.inc | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #8432f45ec4fb1a9a
-step 6 BLOCKED P[2]: espera para entrar a B.inc | ASSIGN P[6]: a = 3 | SIGNAL P[1]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #3d69cfded4e5de62
-step 7 RETURN P[6]: retorna de A.inc, libera el monitor | ENTER P[4]: entra a A.inc | RETURN P[1]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #58d17c3d43821be6
-step 8 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[2]: entra a B.inc | BLOCKED P[1]: espera para entrar a A.inc | ASSIGN P[4]: a = 4 | BLOCKED P[6]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #027f01e7897650a5
-step 9 ASSIGN P[2]: b = 2 | RETURN P[4]: retorna de A.inc, libera el monitor | ENTER P[1]: entra a A.inc | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #e99d5b30d5defa95
-step 10 BLOCKED P[4]: espera para entrar a B.inc | ASSIGN P[1]: a = 5 | SIGNAL P[2]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #1c138f321325ef99
-step 11 RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | RETURN P[2]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #afe9d835f858c4f1
-step 12 BLOCKED P[2]: espera para entrar a A.inc | ASSIGN P[3]: a = 6 | WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[6]: entra a B.inc | TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #e593163e47ef83a8
-step 13 RETURN P[3]: retorna de A.inc, libera el monitor | ENTER P[2]: entra a A.inc | ASSIGN P[6]: b = 3 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #9d5f952b2770c237
-step 14 SIGNAL P[6]: signal(c) - despierta a Q (compite por el monitor) | ASSIGN P[2]: a = 7 | BLOCKED P[3]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #db60799f6d310749
-step 15 RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[5]: entra a A.inc | RETURN P[6]: retorna de B.inc, libera el monitor | ENTER P[3]: entra a B.inc | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #b313a7d7aef39e1a
-step 16 ASSIGN P[3]: b = 4 | ASSIGN P[5]: a = 8 | BLOCKED P[6]: espera para entrar a A.inc | TERMINATED P[2]: termina | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #982f7c65806e5b6b
-step 17 RETURN P[5]: retorna de A.inc, libera el monitor | ENTER P[6]: entra a A.inc | SIGNAL P[3]: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #92899bde8c045c4e
-step 18 ASSIGN P[6]: a = 9 | RETURN P[3]: retorna de B.inc, libera el monitor | ENTER P[4]: entra a B.inc | BLOCKED P[5]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #0911f9e239dc219e
-step 19 BLOCKED P[3]: espera para entrar a A.inc | ASSIGN P[4]: b = 5 | RETURN P[6]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #65bacf9595371036
-step 20 SIGNAL P[4]: signal(c) - sin efecto (cola vacía) | TERMINATED P[6]: termina | ASSIGN P[3]: a = 10 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #bc8feb05f534e7f3
-step 21 RETURN P[3]: retorna de A.inc, libera el monitor | RETURN P[4]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #082c5fa2eb20ad0b
-step 22 ENTER P[4]: entra a A.inc | WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[5]: entra a B.inc | TERMINATED P[3]: termina | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #7db05d2cac8b04e9
-step 23 ASSIGN P[5]: b = 6 | ASSIGN P[4]: a = 11 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #46122321c098d127
-step 24 RETURN P[4]: retorna de A.inc, libera el monitor | SIGNAL P[5]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #c249ca3f1a75cc1e
-step 25 RETURN P[5]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | TERMINATED P[4]: termina | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #21f0fb52b519ae11
-step 26 RETURN Q: retorna de B.esperar, libera el monitor | ENTER P[5]: entra a A.inc | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #2081436ff3b3cb73
-step 27 ASSIGN P[5]: a = 12 | BLOCKED Q: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #1702fc00161cc03e
-step 28 RETURN P[5]: retorna de A.inc, libera el monitor | ENTER Q: entra a A.inc | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #e524c5dd69971eb5
-step 29 ASSIGN Q: a = 13 | TERMINATED P[5]: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #a29c96dffef4cc47
-step 30 RETURN Q: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #33bb919a4b78c653
-step 31 TERMINATED Q: termina | {"finished":true,"deadlock":false,"instant":31,"waiting":false} #c416c8823afd330f
-state #b314cec6fe3482cd
+create {"finished":false,"deadlock":false} #39611088c79f112a
+step 1 ENTER P[1]: entra a A.inc | BLOCKED P[2]: espera para entrar a A.inc | BLOCKED P[3]: espera para entrar a A.inc | BLOCKED P[4]: espera para entrar a A.inc | BLOCKED P[5]: espera para entrar a A.inc | BLOCKED P[6]: espera para entrar a A.inc | ENTER Q: entra a B.esperar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #16b689e65dcbf163
+step 2 WAIT Q: wait(c) - libera el monitor y se demora | ASSIGN P[1]: a = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #ada82f3a105cef53
+step 3 RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[2]: entra a A.inc | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #a13fce121fddcf06
+step 4 ASSIGN P[2]: a = 2 | ENTER P[1]: entra a B.inc | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #73b28a7b66626750
+step 5 ASSIGN P[1]: b = 1 | RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[6]: entra a A.inc | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #f9c1734af205d7e8
+step 6 BLOCKED P[2]: espera para entrar a B.inc | ASSIGN P[6]: a = 3 | SIGNAL P[1]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #b9aaa437f3cfbb79
+step 7 RETURN P[6]: retorna de A.inc, libera el monitor | ENTER P[4]: entra a A.inc | RETURN P[1]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #7ee8b9608d268675
+step 8 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[2]: entra a B.inc | BLOCKED P[1]: espera para entrar a A.inc | ASSIGN P[4]: a = 4 | BLOCKED P[6]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #c332970a6f55b6fd
+step 9 ASSIGN P[2]: b = 2 | RETURN P[4]: retorna de A.inc, libera el monitor | ENTER P[1]: entra a A.inc | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #4d39169661fac18a
+step 10 BLOCKED P[4]: espera para entrar a B.inc | ASSIGN P[1]: a = 5 | SIGNAL P[2]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #b85d07ccc90faa4b
+step 11 RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | RETURN P[2]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #0c50aa2b89672da4
+step 12 BLOCKED P[2]: espera para entrar a A.inc | ASSIGN P[3]: a = 6 | WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[6]: entra a B.inc | TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #ca0b9d4ab197eaa1
+step 13 RETURN P[3]: retorna de A.inc, libera el monitor | ENTER P[2]: entra a A.inc | ASSIGN P[6]: b = 3 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #5b4278c952e6a1cc
+step 14 SIGNAL P[6]: signal(c) - despierta a Q (compite por el monitor) | ASSIGN P[2]: a = 7 | BLOCKED P[3]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #49855b4b4edfa26a
+step 15 RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[5]: entra a A.inc | RETURN P[6]: retorna de B.inc, libera el monitor | ENTER P[3]: entra a B.inc | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #7adb3cb340510fba
+step 16 ASSIGN P[3]: b = 4 | ASSIGN P[5]: a = 8 | BLOCKED P[6]: espera para entrar a A.inc | TERMINATED P[2]: termina | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #5e41c0f41dc4fb9a
+step 17 RETURN P[5]: retorna de A.inc, libera el monitor | ENTER P[6]: entra a A.inc | SIGNAL P[3]: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #6c23b3dd80a6302d
+step 18 ASSIGN P[6]: a = 9 | RETURN P[3]: retorna de B.inc, libera el monitor | ENTER P[4]: entra a B.inc | BLOCKED P[5]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #e99b02144da2561a
+step 19 BLOCKED P[3]: espera para entrar a A.inc | ASSIGN P[4]: b = 5 | RETURN P[6]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #1670190829d2584f
+step 20 SIGNAL P[4]: signal(c) - sin efecto (cola vacía) | TERMINATED P[6]: termina | ASSIGN P[3]: a = 10 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #f6f5abb1ab16d7a2
+step 21 RETURN P[3]: retorna de A.inc, libera el monitor | RETURN P[4]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #47a08bf3829240cc
+step 22 ENTER P[4]: entra a A.inc | WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[5]: entra a B.inc | TERMINATED P[3]: termina | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #35cfae2a3cfdfb41
+step 23 ASSIGN P[5]: b = 6 | ASSIGN P[4]: a = 11 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #722b8d7ad84dd562
+step 24 RETURN P[4]: retorna de A.inc, libera el monitor | SIGNAL P[5]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #7ea0e07ab4022696
+step 25 RETURN P[5]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | TERMINATED P[4]: termina | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #ca27b2838126b915
+step 26 RETURN Q: retorna de B.esperar, libera el monitor | ENTER P[5]: entra a A.inc | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #9a2321e19a0c629d
+step 27 ASSIGN P[5]: a = 12 | BLOCKED Q: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #412c55de554fa7d8
+step 28 RETURN P[5]: retorna de A.inc, libera el monitor | ENTER Q: entra a A.inc | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #bd2a62f9c779dc0c
+step 29 ASSIGN Q: a = 13 | TERMINATED P[5]: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #17562f09daa7be71
+step 30 RETURN Q: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #4f49ac8451ca7077
+step 31 TERMINATED Q: termina | {"finished":true,"deadlock":false,"instant":31,"waiting":false} #86e21aec012c9fa8
+state #2a16d54af35857db
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #2f809188c55ed403
-step 1 #585cee57b0627f28
-step 2 #b335e8193f8ce2be
-step 3 #91c447b8b2e5f485
-step 4 #7aeda1da8672e6e4
-step 5 #6ecf88fd6fbcfa0b
-step 6 #85e1b2474ecd337b
-step 7 #55164e45f967a3e5
-step 8 #eba84fc69d4ebf1b
-step 9 #db97e60431e699db
-step 10 #f0f0b8bf94a1df55
-step 11 #81b2faa603682888
-step 12 #4e4537fb9c5ec713
-step 13 #e2667538d3b9b5ac
-step 14 #80390d6e0864f879
-step 15 #0e6dcd28cf0a1362
-step 16 #d0f3c7cf8c8f8d27
-step 17 #fd743984b60289f3
-step 18 #25bced9eba7ae2dc
-step 19 #bc3d8b92cf1a6f28
-step 20 #d0d713bf826847b2
-step 21 #b7b41cd305d4b889
-step 22 #ad39b89f939a577b
-step 23 #f9a571ece87783e1
-step 24 #c82f6d3d2b41bec3
-step 25 #227fc294f6629cf3
-step 26 #9138428b2de11be1
-step 27 #723acf4ed7136276
-step 28 #3a844143a5dbdb19
-step 29 #9ab0c7216366d398
-state #9013b638164be7b0
+create {"finished":false,"deadlock":false} #3b2ee5f60f03c779
+step 1 #16b689e65dcbf163
+step 2 #ada82f3a105cef53
+step 3 #a13fce121fddcf06
+step 4 #73b28a7b66626750
+step 5 #0897f0721cae213f
+step 6 #231de6f282be8100
+step 7 #c32726359a4b43f4
+step 8 #eb8330f955b0f4a9
+step 9 #9eab50bfacd7fb21
+step 10 #c91f894b4aa5da88
+step 11 #cc64d9220e6f0812
+step 12 #540ac67de2b00743
+step 13 #9f2202db84d85959
+step 14 #100914790d1f3eb4
+step 15 #96be2f5f0c43ebf8
+step 16 #d3e731dc8665fa28
+step 17 #995107b8a386b7cd
+step 18 #f72a61a49dcedf7b
+step 19 #781f2f7d88fdc793
+step 20 #44fb24e2a8b7786a
+step 21 #031df14e662be5b0
+step 22 #51a55d314a9dac55
+step 23 #dfcc15237ec9e96d
+step 24 #4d63098bc2c764f2
+step 25 #876d5b5190d84c78
+step 26 #124b88c4ec5ee21e
+step 27 #9c9d99999826b9dc
+step 28 #22766b358ff0747c
+step 29 #08b00b54479f09c0
+state #56a34f3100938b91
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #e906bf1f1d8a2e12
-step 1 #585cee57b0627f28
-step 2 #b335e8193f8ce2be
-step 3 #ceecf91b5ed859f1
-step 4 #0994f60f70b408a3
-step 5 #0f240d2eaf0d656d
-step 6 #38d737b991ec0429
-step 7 #f5aee0bc401215be
-step 8 #48b5236a71508d7c
-step 9 #fc93002b3fda7d3d
-step 10 #e99434b7306da9c6
-step 11 #93985c4f752c107c
-step 12 #37883b1371893e9d
-step 13 #808f31369aac7c8b
-step 14 #1a9dc72a75e1c0fe
-step 15 #85a0ee4da8909bdb
-step 16 #9020220af611fe34
-step 17 #24b3d6a3c0ecaa7d
-step 18 #1a57f4af68f3498c
-step 19 #37362caccd64720d
-step 20 #8fc8c5f83c7dae46
-step 21 #661658143e1e16aa
-step 22 #656ec1ce061f6d1d
-step 23 #389ab9e484aa05ed
-step 24 #6adcc4e342c0056f
-step 25 #b1c938956dade5de
-step 26 #ba7902dcd1fd2acd
-step 27 #cfac2f222aea66aa
-step 28 #78d22cc255cff8bb
-step 29 #3fe1f434de525be6
-step 30 #c10850ef0b9165dc
-state #3e6706f4ff8e0b54
+create {"finished":false,"deadlock":false} #72ccf01677f88c94
+step 1 #16b689e65dcbf163
+step 2 #ada82f3a105cef53
+step 3 #5c1f1c1dbcdf50a7
+step 4 #f5c20d0336fcc38e
+step 5 #09f5731df983da90
+step 6 #8a8cd81b20d865a4
+step 7 #c7b6b589f724d05b
+step 8 #49809a01403fa11b
+step 9 #850c8aeb8d6424e6
+step 10 #4d2c81c9744ddf55
+step 11 #7f057aad792fca1e
+step 12 #667f9ebf48c4496e
+step 13 #51f97f6f94fc1ba5
+step 14 #7ce36bf0cb2610c2
+step 15 #35bcafddfe373a3f
+step 16 #ad40fce4cab10d55
+step 17 #1f4c9fce31e8c9ae
+step 18 #74ce2c0fec4af69a
+step 19 #289b5882e63952f2
+step 20 #3d9a6f968f7b4fcb
+step 21 #8f3bee7dcde0ee5c
+step 22 #64ec88a8ccf6e54d
+step 23 #865a1fed149b2fc3
+step 24 #e58e156259c14ada
+step 25 #722a4d2129f0ad55
+step 26 #006e4a59210bd8a7
+step 27 #16485c59924dc706
+step 28 #4dcddfbc4ef8c067
+step 29 #0edc5e12b9ec8f7c
+step 30 #a625cf5103bf2b8c
+state #b43a391a5cdefffb
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #90ff6d32ce273966
-step 1 ENTER P[2]: entra a A.inc | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #854cf598459ad8b7
-step 2 BLOCKED P[3]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #c050e796e998a169
-step 3 BLOCKED P[4]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #032f10fd7d376815
-step 4 BLOCKED P[1]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #bc821363b96c1b80
-step 5 ASSIGN P[2]: a = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #52d84fa364ca1d4e
-step 6 ENTER Q: entra a B.esperar | RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | BLOCKED P[5]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #9be77241486ff250
-step 7 ASSIGN P[3]: a = 2 | BLOCKED P[2]: espera para entrar a B.inc | WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[2]: entra a B.inc | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #641c41be2b61c05d
-step 8 ASSIGN P[2]: b = 1 | RETURN P[3]: retorna de A.inc, libera el monitor | ENTER P[1]: entra a A.inc | BLOCKED P[6]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #c13f5bd6ed3b0c8a
-step 9 SIGNAL P[2]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #cdb2d1ce159690f5
-step 10 BLOCKED P[3]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #929cd2e88257cd06
-step 11 RETURN P[2]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | ASSIGN P[1]: a = 3 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #53d7ade79c7f5169
-step 12 RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[5]: entra a A.inc | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #8a7a463191be9106
-step 13 BLOCKED P[2]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #a4c7cefa79733482
-step 14 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[3]: entra a B.inc | BLOCKED P[1]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #955afc1c1aaef209
-step 15 ASSIGN P[3]: b = 2 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #f500482753895274
-step 16 SIGNAL P[3]: signal(c) - despierta a Q (compite por el monitor) | ASSIGN P[5]: a = 4 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #9be47ee2b057bf19
-step 17 RETURN P[5]: retorna de A.inc, libera el monitor | ENTER P[2]: entra a A.inc | RETURN P[3]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #31072f749f5e661e
-step 18 BLOCKED P[3]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #087976e57ef0c7ed
-step 19 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[1]: entra a B.inc | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #9900bb2e844dea7a
-step 20 ASSIGN P[1]: b = 3 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #c738e9ee57a1fdb4
-step 21 ASSIGN P[2]: a = 5 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #c0fd14c607344c4e
-step 22 SIGNAL P[1]: signal(c) - despierta a Q (compite por el monitor) | BLOCKED P[5]: espera para entrar a B.inc | RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #39503ea65c98ad57
-step 23 ASSIGN P[3]: a = 6 | TERMINATED P[2]: termina | RETURN P[1]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #5375cf9efe3f25a7
-step 24 BLOCKED P[1]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #82c58479b82de236
-step 25 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[5]: entra a B.inc | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #df8104059f2ea26f
-step 26 RETURN P[3]: retorna de A.inc, libera el monitor | ENTER P[6]: entra a A.inc | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #51c268d53b9553bd
-step 27 ASSIGN P[6]: a = 7 | ASSIGN P[5]: b = 4 | TERMINATED P[3]: termina | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #aeb6eda62efaa396
-step 28 RETURN P[6]: retorna de A.inc, libera el monitor | ENTER P[1]: entra a A.inc | SIGNAL P[5]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #ed228383e7569902
-step 29 ASSIGN P[1]: a = 8 | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #45b4e0c28dfbaef1
-step 30 BLOCKED P[6]: espera para entrar a B.inc | RETURN P[5]: retorna de B.inc, libera el monitor | ENTER P[6]: entra a B.inc | RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[4]: entra a A.inc | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #ce37fc5e907ddc16
-step 31 ASSIGN P[4]: a = 9 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #fedebd7bd82c378e
-step 32 TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #cf8ed05dc296013f
-step 33 RETURN P[4]: retorna de A.inc, libera el monitor | ENTER P[5]: entra a A.inc | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #abf3f30ea9b4cbc4
-step 34 ASSIGN P[5]: a = 10 | BLOCKED P[4]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #fa9663870056246b
-step 35 ASSIGN P[6]: b = 5 | RETURN P[5]: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #26c3d438bd6983ac
-step 36 TERMINATED P[5]: termina | SIGNAL P[6]: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #f0fee6cbedfb298e
-step 37 RETURN P[6]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #6025092ab3c87cba
-step 38 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[4]: entra a B.inc | ENTER P[6]: entra a A.inc | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #fbd79d18f433ad82
-step 39 ASSIGN P[4]: b = 6 | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #47eee2d06c523d6f
-step 40 SIGNAL P[4]: signal(c) - despierta a Q (compite por el monitor) | ASSIGN P[6]: a = 11 | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #f8b29122fbfc0cfe
-step 41 RETURN P[6]: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #02d2558f3044dcb4
-step 42 RETURN P[4]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #5330febddbb358b7
-step 43 ENTER P[4]: entra a A.inc | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #bbc82549e7b18231
-step 44 ASSIGN P[4]: a = 12 | TERMINATED P[6]: termina | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #f067020f1dc80ba1
-step 45 RETURN Q: retorna de B.esperar, libera el monitor | RETURN P[4]: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #5a8dfddee5360016
-step 46 ENTER Q: entra a A.inc | TERMINATED P[4]: termina | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #6f6a0d7368288a51
-step 47 ASSIGN Q: a = 13 | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #6e760c109de36bf2
-step 48 RETURN Q: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #e75ae51dbeead55f
-step 49 TERMINATED Q: termina | {"finished":true,"deadlock":false,"instant":49,"waiting":false} #044b7f1f4b9ed82d
-state #9082d12c8bd4fe0b
+create {"finished":false,"deadlock":false} #39611088c79f112a
+step 1 ENTER P[2]: entra a A.inc | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #083dc41c6ddc432a
+step 2 BLOCKED P[3]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #02f1566acbefd864
+step 3 BLOCKED P[4]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #c6cb9d0bc9e7d065
+step 4 BLOCKED P[1]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #d9969be59b03622f
+step 5 ASSIGN P[2]: a = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #b9681be523e723b9
+step 6 ENTER Q: entra a B.esperar | RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | BLOCKED P[5]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #f4194074654696ca
+step 7 ASSIGN P[3]: a = 2 | BLOCKED P[2]: espera para entrar a B.inc | WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[2]: entra a B.inc | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #b6202eff0193cd53
+step 8 ASSIGN P[2]: b = 1 | RETURN P[3]: retorna de A.inc, libera el monitor | ENTER P[1]: entra a A.inc | BLOCKED P[6]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #15418679d6d55fab
+step 9 SIGNAL P[2]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #f260ddcc91fdb19f
+step 10 BLOCKED P[3]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #b21b0def35a8a2c2
+step 11 RETURN P[2]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | ASSIGN P[1]: a = 3 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #1f72d46ad45b48bc
+step 12 RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[5]: entra a A.inc | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #ec260ef43524ce28
+step 13 BLOCKED P[2]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #bb47f8115a37629f
+step 14 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[3]: entra a B.inc | BLOCKED P[1]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #00ba4cabc0ea302b
+step 15 ASSIGN P[3]: b = 2 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #eb786d59b0372768
+step 16 SIGNAL P[3]: signal(c) - despierta a Q (compite por el monitor) | ASSIGN P[5]: a = 4 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #ce143fc94f46cae6
+step 17 RETURN P[5]: retorna de A.inc, libera el monitor | ENTER P[2]: entra a A.inc | RETURN P[3]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #e02246982f2b9138
+step 18 BLOCKED P[3]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #19a3cf1c1729f4ad
+step 19 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[1]: entra a B.inc | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #307098ace46d8bea
+step 20 ASSIGN P[1]: b = 3 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #232b6e6f8eb6d1df
+step 21 ASSIGN P[2]: a = 5 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #634dd0a47fcd55c1
+step 22 SIGNAL P[1]: signal(c) - despierta a Q (compite por el monitor) | BLOCKED P[5]: espera para entrar a B.inc | RETURN P[2]: retorna de A.inc, libera el monitor | ENTER P[3]: entra a A.inc | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #c5176504896bed76
+step 23 ASSIGN P[3]: a = 6 | TERMINATED P[2]: termina | RETURN P[1]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #58dd309c87fcbb7d
+step 24 BLOCKED P[1]: espera para entrar a A.inc | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #5f60a6ae4be4f2f8
+step 25 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[5]: entra a B.inc | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #b25238c1a51eb750
+step 26 RETURN P[3]: retorna de A.inc, libera el monitor | ENTER P[6]: entra a A.inc | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #71612fa41cf8d2d4
+step 27 ASSIGN P[6]: a = 7 | ASSIGN P[5]: b = 4 | TERMINATED P[3]: termina | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #ffa58ced12ee554c
+step 28 RETURN P[6]: retorna de A.inc, libera el monitor | ENTER P[1]: entra a A.inc | SIGNAL P[5]: signal(c) - despierta a Q (compite por el monitor) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #b387fb4b84aa69ef
+step 29 ASSIGN P[1]: a = 8 | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #37f8eb72666da03c
+step 30 BLOCKED P[6]: espera para entrar a B.inc | RETURN P[5]: retorna de B.inc, libera el monitor | ENTER P[6]: entra a B.inc | RETURN P[1]: retorna de A.inc, libera el monitor | ENTER P[4]: entra a A.inc | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #603c5b9497c2dfca
+step 31 ASSIGN P[4]: a = 9 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #d249097f4b06dc08
+step 32 TERMINATED P[1]: termina | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #2d6fcfc68bfe12e6
+step 33 RETURN P[4]: retorna de A.inc, libera el monitor | ENTER P[5]: entra a A.inc | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #4ebd586d15e60303
+step 34 ASSIGN P[5]: a = 10 | BLOCKED P[4]: espera para entrar a B.inc | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #b9cda042e5dab6a2
+step 35 ASSIGN P[6]: b = 5 | RETURN P[5]: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #71e54a05b3c09ca4
+step 36 TERMINATED P[5]: termina | SIGNAL P[6]: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #abf0bd102cf1d96e
+step 37 RETURN P[6]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #0eed244b17dceb60
+step 38 WAIT Q: wait(c) - libera el monitor y se demora | ENTER P[4]: entra a B.inc | ENTER P[6]: entra a A.inc | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #da7b32acb475c2a3
+step 39 ASSIGN P[4]: b = 6 | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #58a695422a7660ae
+step 40 SIGNAL P[4]: signal(c) - despierta a Q (compite por el monitor) | ASSIGN P[6]: a = 11 | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #17d6a02dc84e5877
+step 41 RETURN P[6]: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #8a85f5d72569c77b
+step 42 RETURN P[4]: retorna de B.inc, libera el monitor | REENTER Q: reingresa a B | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #a8d97e0786036eac
+step 43 ENTER P[4]: entra a A.inc | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #eae754e86efd3ae5
+step 44 ASSIGN P[4]: a = 12 | TERMINATED P[6]: termina | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #c8986c3f696f2213
+step 45 RETURN Q: retorna de B.esperar, libera el monitor | RETURN P[4]: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #a26d7665bb1c882e
+step 46 ENTER Q: entra a A.inc | TERMINATED P[4]: termina | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #187ac6fde54b0cac
+step 47 ASSIGN Q: a = 13 | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #ce87a6a3bbfea84c
+step 48 RETURN Q: retorna de A.inc, libera el monitor | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #4ac67b6531d14a29
+step 49 TERMINATED Q: termina | {"finished":true,"deadlock":false,"instant":49,"waiting":false} #40e0b59aeb891342
+state #05ed4ba3e3b5076f

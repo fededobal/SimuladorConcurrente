@@ -1,159 +1,159 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #c38a53daa82ba824
-step 1 ENTER W[4]: entra a Gate.esperar | BLOCKED W[2]: espera para entrar a Gate.esperar | BLOCKED Opener: espera para entrar a Gate.abrir | BLOCKED W[3]: espera para entrar a Gate.esperar | BLOCKED W[0]: espera para entrar a Gate.esperar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #8ec9a22e72502da4
-step 2 WAIT W[4]: wait(g) - libera el monitor y se demora | ENTER W[0]: entra a Gate.esperar | BLOCKED W[1]: espera para entrar a Gate.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #b1e2bca3dcb3e6fa
-step 3 WAIT W[0]: wait(g) - libera el monitor y se demora | ENTER W[1]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #2b9b31026bd8e110
-step 4 WAIT W[1]: wait(g) - libera el monitor y se demora | ENTER W[3]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #048dc1fece8f789f
-step 5 WAIT W[3]: wait(g) - libera el monitor y se demora | ENTER W[2]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #a3a80973985e9936
-step 6 WAIT W[2]: wait(g) - libera el monitor y se demora | ENTER Opener: entra a Gate.abrir | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #4c4ff10eaf44aac1
-step 7 ASSIGN Opener: open = true | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #7563c0fcfc0c1076
-step 8 SIGNAL_ALL Opener: signal_all(g) - despierta a 5 proceso(s) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #4ef12d140474ad8f
-step 9 RETURN Opener: retorna de Gate.abrir, libera el monitor | REENTER W[4]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #3b0dd74fd830fad2
-step 10 TERMINATED Opener: termina | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #86f513b6bbfa7869
-step 11 ASSIGN W[4]: through = 1 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #d83a772166068251
-step 12 RETURN W[4]: retorna de Gate.esperar, libera el monitor | REENTER W[3]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #7cf52435c0ef744b
-step 13 ASSIGN W[3]: through = 2 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #c0bd3020f6214789
-step 14 TERMINATED W[4]: termina | RETURN W[3]: retorna de Gate.esperar, libera el monitor | REENTER W[1]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #88b9b3d09ef7b97a
-step 15 ASSIGN W[1]: through = 3 | TERMINATED W[3]: termina | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #57bb5615dc3ba74f
-step 16 RETURN W[1]: retorna de Gate.esperar, libera el monitor | REENTER W[2]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #c9beb955ec4da2e7
-step 17 ASSIGN W[2]: through = 4 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #ff6cba4c1f47d77f
-step 18 TERMINATED W[1]: termina | RETURN W[2]: retorna de Gate.esperar, libera el monitor | REENTER W[0]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #39653565aa7eb9e3
-step 19 ASSIGN W[0]: through = 5 | TERMINATED W[2]: termina | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #95d0b9cb4cd2979a
-step 20 RETURN W[0]: retorna de Gate.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #5fb40eae1eba236d
-step 21 TERMINATED W[0]: termina | {"finished":true,"deadlock":false,"instant":21,"waiting":false} #f3be83ce4a0b1642
-state #9d5c87abf5f93c88
+create {"finished":false,"deadlock":false} #17cfaa55f2d0c0a6
+step 1 ENTER W[4]: entra a Gate.esperar | BLOCKED W[2]: espera para entrar a Gate.esperar | BLOCKED Opener: espera para entrar a Gate.abrir | BLOCKED W[3]: espera para entrar a Gate.esperar | BLOCKED W[0]: espera para entrar a Gate.esperar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #79bb4cee2acb55bd
+step 2 WAIT W[4]: wait(g) - libera el monitor y se demora | ENTER W[0]: entra a Gate.esperar | BLOCKED W[1]: espera para entrar a Gate.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #8cab285ab15dc731
+step 3 WAIT W[0]: wait(g) - libera el monitor y se demora | ENTER W[1]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #afa0d0c84d6a8aed
+step 4 WAIT W[1]: wait(g) - libera el monitor y se demora | ENTER W[3]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #7a9519108904573f
+step 5 WAIT W[3]: wait(g) - libera el monitor y se demora | ENTER W[2]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #c7e8c4bb24dc7f7e
+step 6 WAIT W[2]: wait(g) - libera el monitor y se demora | ENTER Opener: entra a Gate.abrir | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #ff6b7ccb04f97d7f
+step 7 ASSIGN Opener: open = true | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #1924e4c9d6bc40b2
+step 8 SIGNAL_ALL Opener: signal_all(g) - despierta a 5 proceso(s) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #4fcec1506a2efec7
+step 9 RETURN Opener: retorna de Gate.abrir, libera el monitor | REENTER W[4]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #5451dae6ac26975b
+step 10 TERMINATED Opener: termina | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #14be5f0b32a4b3da
+step 11 ASSIGN W[4]: through = 1 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #6ed8b53f594f34bc
+step 12 RETURN W[4]: retorna de Gate.esperar, libera el monitor | REENTER W[3]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #af7f488dc43b61f9
+step 13 ASSIGN W[3]: through = 2 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #cc003db326ae7320
+step 14 TERMINATED W[4]: termina | RETURN W[3]: retorna de Gate.esperar, libera el monitor | REENTER W[1]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #1563288031c7a95b
+step 15 ASSIGN W[1]: through = 3 | TERMINATED W[3]: termina | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #875faf3a9b8085b8
+step 16 RETURN W[1]: retorna de Gate.esperar, libera el monitor | REENTER W[2]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #8f7a9726d2684672
+step 17 ASSIGN W[2]: through = 4 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #e488e54a85ebeb79
+step 18 TERMINATED W[1]: termina | RETURN W[2]: retorna de Gate.esperar, libera el monitor | REENTER W[0]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #0b796169fded88b9
+step 19 ASSIGN W[0]: through = 5 | TERMINATED W[2]: termina | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #d4189fad8bb410e9
+step 20 RETURN W[0]: retorna de Gate.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #095194f7b1ab4e38
+step 21 TERMINATED W[0]: termina | {"finished":true,"deadlock":false,"instant":21,"waiting":false} #328cf3d1a8f81fc8
+state #009dd17ff7ee6ce4
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #1c2c238bd6726d08
-step 1 #ea3858e9fb4275fd
-step 2 #f88461738c4d0686
-step 3 #0801d240dce9017f
-step 4 #5d4a083db9cfdc0e
-step 5 #9c72e00e49d156f9
-step 6 #72a00d45a768f17a
-step 7 #8bc8b28b14a8c814
-step 8 #2d7627bee811d8ce
-step 9 #43012b4d5975da78
-step 10 #88665240d9fbf4c3
-step 11 #b0dbcccff423a4c0
-step 12 #5caf5defe78bcac9
-step 13 #d28961fd6d1b24e2
-step 14 #c10411793b601ff1
-step 15 #9516fbdf20263491
-step 16 #2ec6e24d7418a8ae
-step 17 #c74a78c96a361bef
-step 18 #fb1db844dc7f42a0
-step 19 #914b31923851152e
-step 20 #b8bcbf31ae0fa896
-step 21 #4b9f3953390935d7
-state #71e022889d9c3599
+create {"finished":false,"deadlock":false} #8763383aa308324a
+step 1 #ae02f80e13293de3
+step 2 #1276cd3c2216ce31
+step 3 #9c3213625e504fd9
+step 4 #fb290fbc947e30c2
+step 5 #2caa311ffb91298a
+step 6 #0183e56a977be363
+step 7 #a0655a5f80dd84be
+step 8 #cc175226ee747674
+step 9 #d3281bada00e92f5
+step 10 #34c6dac87bab4484
+step 11 #9ae321ecc38a881d
+step 12 #f491b92b7f8abd83
+step 13 #58a5d187ddc5a7c5
+step 14 #e4d0fbce1fecc398
+step 15 #225f199526338781
+step 16 #1af2d10a0e178990
+step 17 #60a872fb268a0a4e
+step 18 #940d9552695b02d9
+step 19 #bf4997d146d7dede
+step 20 #81a20001c5528bc7
+step 21 #e6fe4f90f75b51fe
+state #e5d6abc110416452
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #ad15750cdaa5249f
-step 1 #fd71e91fbd565681
-step 2 #c0038530bb6b6be5
-step 3 #92f5586242ab6f06
-step 4 #4f07a143c490fa98
-step 5 #17a8c191753dae84
-step 6 #489634542ea7c52b
-step 7 #3d5fa56760da0ec8
-step 8 #64a049f54a06d486
-step 9 #59eb2fc4f3ac8a1d
-step 10 #285b909c6ea87cd5
-step 11 #3fd68f3fe3e7e441
-step 12 #abe65d9c7847f14b
-step 13 #176eb4cdc5faaa3f
-step 14 #808bf97984824968
-step 15 #7aa85092a5dcde92
-state #2006f18db80c783a
+create {"finished":false,"deadlock":false} #0014a56085a406a1
+step 1 #de08fb434e43b539
+step 2 #110157a901d32585
+step 3 #6bcc07321092105c
+step 4 #64d19895b76283ce
+step 5 #102154cb88717682
+step 6 #2e602218a8e83fb1
+step 7 #1a054b7c46b2b82c
+step 8 #8a2475e60c057e09
+step 9 #83c47ae3ced83a33
+step 10 #0382a8b9128fac2d
+step 11 #cdce36f0e475c561
+step 12 #abb41620af6f9ac2
+step 13 #4b0ed7784d334a36
+step 14 #6b864bae3fd4f49d
+step 15 #a96b80e6cae19249
+state #993ec7cbf4d67e79
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #c38a53daa82ba824
-step 1 ENTER W[0]: entra a Gate.esperar | BLOCKED W[1]: espera para entrar a Gate.esperar | BLOCKED W[2]: espera para entrar a Gate.esperar | BLOCKED W[3]: espera para entrar a Gate.esperar | BLOCKED W[4]: espera para entrar a Gate.esperar | BLOCKED Opener: espera para entrar a Gate.abrir | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #7a4db21da16a26e2
-step 2 WAIT W[0]: wait(g) - libera el monitor y se demora | ENTER W[1]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #f13f70545a29ee58
-step 3 WAIT W[1]: wait(g) - libera el monitor y se demora | ENTER Opener: entra a Gate.abrir | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #2319a8d7c0e2d1b7
-step 4 ASSIGN Opener: open = true | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #3406963dbe8ad175
-step 5 SIGNAL_ALL Opener: signal_all(g) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #42c3f75958f5225f
-step 6 RETURN Opener: retorna de Gate.abrir, libera el monitor | REENTER W[1]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #71772b88b1b5668c
-step 7 ASSIGN W[1]: through = 1 | TERMINATED Opener: termina | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #562a01d01195750f
-step 8 RETURN W[1]: retorna de Gate.esperar, libera el monitor | ENTER W[4]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #2ad58e977d078be4
-step 9 ASSIGN W[4]: through = 2 | TERMINATED W[1]: termina | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #2c301a2cfcb0ecf6
-step 10 RETURN W[4]: retorna de Gate.esperar, libera el monitor | REENTER W[0]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #31d808c4f11ab697
-step 11 ASSIGN W[0]: through = 3 | TERMINATED W[4]: termina | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #7d0aec0d86cbd057
-step 12 RETURN W[0]: retorna de Gate.esperar, libera el monitor | ENTER W[2]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #aba5213f4f19efd4
-step 13 ASSIGN W[2]: through = 4 | TERMINATED W[0]: termina | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #0208683025b86da3
-step 14 RETURN W[2]: retorna de Gate.esperar, libera el monitor | ENTER W[3]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #01e5bee7673f4122
-step 15 ASSIGN W[3]: through = 5 | TERMINATED W[2]: termina | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #69255b8c84646ad9
-step 16 RETURN W[3]: retorna de Gate.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #0e5b6724beb3cea8
-step 17 TERMINATED W[3]: termina | {"finished":true,"deadlock":false,"instant":17,"waiting":false} #15e3c1858a4949d3
-state #0d44f7d8f16b36c1
+create {"finished":false,"deadlock":false} #17cfaa55f2d0c0a6
+step 1 ENTER W[0]: entra a Gate.esperar | BLOCKED W[1]: espera para entrar a Gate.esperar | BLOCKED W[2]: espera para entrar a Gate.esperar | BLOCKED W[3]: espera para entrar a Gate.esperar | BLOCKED W[4]: espera para entrar a Gate.esperar | BLOCKED Opener: espera para entrar a Gate.abrir | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #1f38ffa5b53bac1d
+step 2 WAIT W[0]: wait(g) - libera el monitor y se demora | ENTER W[1]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #492c509cb098faa6
+step 3 WAIT W[1]: wait(g) - libera el monitor y se demora | ENTER Opener: entra a Gate.abrir | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #665345df232d2f7d
+step 4 ASSIGN Opener: open = true | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #58bb945c4d0a56ec
+step 5 SIGNAL_ALL Opener: signal_all(g) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #7ae1979d19d46aaf
+step 6 RETURN Opener: retorna de Gate.abrir, libera el monitor | REENTER W[1]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #d114e7155e267946
+step 7 ASSIGN W[1]: through = 1 | TERMINATED Opener: termina | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #523a21d29f54047c
+step 8 RETURN W[1]: retorna de Gate.esperar, libera el monitor | ENTER W[4]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #00a7636f86aa7df7
+step 9 ASSIGN W[4]: through = 2 | TERMINATED W[1]: termina | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #0261e686fd0ccf01
+step 10 RETURN W[4]: retorna de Gate.esperar, libera el monitor | REENTER W[0]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #6997642f40c7887c
+step 11 ASSIGN W[0]: through = 3 | TERMINATED W[4]: termina | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #40c218feddc241f8
+step 12 RETURN W[0]: retorna de Gate.esperar, libera el monitor | ENTER W[2]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #188271baf3e50cad
+step 13 ASSIGN W[2]: through = 4 | TERMINATED W[0]: termina | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #1bf69332ba70fd58
+step 14 RETURN W[2]: retorna de Gate.esperar, libera el monitor | ENTER W[3]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #b8fa4aa835b7fd95
+step 15 ASSIGN W[3]: through = 5 | TERMINATED W[2]: termina | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #0e6bd4799d8b6335
+step 16 RETURN W[3]: retorna de Gate.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #09c28c1a67c3bc6b
+step 17 TERMINATED W[3]: termina | {"finished":true,"deadlock":false,"instant":17,"waiting":false} #dfb9c10772e4856a
+state #1444fac636884758
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #1c2c238bd6726d08
-step 1 #7a4db21da16a26e2
-step 2 #f13f70545a29ee58
-step 3 #d7f3b9a45ab7d8c2
-step 4 #f7f78a052c48846b
-step 5 #bdf6b117b300d014
-step 6 #255dd1dcf7f5194a
-step 7 #a15c31a7fbaa0fa1
-step 8 #241d6d272680ff20
-step 9 #c2ef2a9ccfd5d9cc
-step 10 #76a829bcad831a73
-step 11 #3164bd53dd54d8bb
-step 12 #cc72e267329f8ae2
-step 13 #d118c65c84c207e5
-step 14 #dc07cbf10ca238fe
-step 15 #666c0af42021e891
-step 16 #be00e5e65f6cbaa6
-step 17 #c164d0a34265f32d
-step 18 #7fe18a6af747fffe
-step 19 #01885041cd3a4d4d
-step 20 #19617cf154b36ace
-state #e972d410df8674b6
+create {"finished":false,"deadlock":false} #8763383aa308324a
+step 1 #1f38ffa5b53bac1d
+step 2 #492c509cb098faa6
+step 3 #bfab8cf19ae8efb6
+step 4 #66d27289389e4716
+step 5 #43de98cb6c72346d
+step 6 #fcead6dec9eb8640
+step 7 #4812d90b9dae6821
+step 8 #ca21c0f143d5617b
+step 9 #b82c8be5ff8d3697
+step 10 #0c0fc5b76c1c8e89
+step 11 #772088f209705223
+step 12 #2665bd862c676e71
+step 13 #7ed0436d0cd3ab97
+step 14 #d4ba10c74f3a486a
+step 15 #40c1ccd555ba87a0
+step 16 #beaa34c6255d7b56
+step 17 #da3da864bbf1309b
+step 18 #bfc9c0292cd273e9
+step 19 #1e6467a533c0e68d
+step 20 #bb963b60e11317f9
+state #f85684bf91f3033d
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #ad15750cdaa5249f
-step 1 #7a4db21da16a26e2
-step 2 #bad5dd94c44e807d
-step 3 #e1268583ae92c874
-step 4 #3dcbf9db167ccb2c
-step 5 #38d4a4cff0a83e51
-step 6 #756996c58c0cceeb
-step 7 #c7b2cfd4ee745e92
-step 8 #fc4863b6c3f7d2f1
-step 9 #f599e820363dd8d9
-step 10 #d76a426cb9fdff5c
-step 11 #fe67719fc9bbe22a
-step 12 #e9fa491ac0a7f54e
-step 13 #ef41b46670593ee8
-step 14 #85307bb64485effe
-step 15 #b5cf417c7362b9e7
-step 16 #99b8d9b10e2995f0
-step 17 #bacde7201685f36f
-step 18 #64339b840b075ea1
-state #ba4c44b5e6e6d120
+create {"finished":false,"deadlock":false} #0014a56085a406a1
+step 1 #1f38ffa5b53bac1d
+step 2 #a7ad1ea0bd33ac0b
+step 3 #cc91a1ccbb0d9a30
+step 4 #67b010e4369fcb43
+step 5 #690d5148c23bec5d
+step 6 #4780bac710490bac
+step 7 #eb277bf826ddad44
+step 8 #3c5edde5ec53e768
+step 9 #cb677ea37ae7cb83
+step 10 #42214eecce11b429
+step 11 #db34e8d7bce056b2
+step 12 #639ceb49c1ea8ecd
+step 13 #1767fcb65e2882a1
+step 14 #f14d69179e240361
+step 15 #92b71c0c962d01b5
+step 16 #e2fd791a831e76d7
+step 17 #982c5771d8389c97
+step 18 #7059f61119213682
+state #7e89f483b513c412
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #c38a53daa82ba824
-step 1 ENTER W[1]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #d3ae6d66b9811fc2
-step 2 BLOCKED W[2]: espera para entrar a Gate.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #68a42fe5ebfc930a
-step 3 BLOCKED W[3]: espera para entrar a Gate.esperar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #aa8d3193c7153eab
-step 4 BLOCKED W[0]: espera para entrar a Gate.esperar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #e64e3533195e9240
-step 5 WAIT W[1]: wait(g) - libera el monitor y se demora | ENTER W[2]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #05e43dcf17248d42
-step 6 WAIT W[2]: wait(g) - libera el monitor y se demora | ENTER W[0]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #eeaba8737fbf0194
-step 7 WAIT W[0]: wait(g) - libera el monitor y se demora | ENTER W[3]: entra a Gate.esperar | BLOCKED Opener: espera para entrar a Gate.abrir | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #4f9bf956fdf04940
-step 8 BLOCKED W[4]: espera para entrar a Gate.esperar | WAIT W[3]: wait(g) - libera el monitor y se demora | ENTER Opener: entra a Gate.abrir | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #87b16a6778bc4256
-step 9 ASSIGN Opener: open = true | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #5bcd787e106239a6
-step 10 SIGNAL_ALL Opener: signal_all(g) - despierta a 4 proceso(s) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #a55e66ac97402361
-step 11 RETURN Opener: retorna de Gate.abrir, libera el monitor | ENTER W[4]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #fc5779f96b39971f
-step 12 TERMINATED Opener: termina | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #4de1bf105e65e9e4
-step 13 ASSIGN W[4]: through = 1 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #4daee483c9280543
-step 14 RETURN W[4]: retorna de Gate.esperar, libera el monitor | REENTER W[2]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #7aca5a268cfc20e4
-step 15 TERMINATED W[4]: termina | ASSIGN W[2]: through = 2 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #cee6355a455ef72f
-step 16 RETURN W[2]: retorna de Gate.esperar, libera el monitor | REENTER W[0]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #f0caa6f26eb5ab5e
-step 17 TERMINATED W[2]: termina | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #c77586ad18f27255
-step 18 ASSIGN W[0]: through = 3 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #3761db5433195896
-step 19 RETURN W[0]: retorna de Gate.esperar, libera el monitor | REENTER W[3]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #4edcccbc5847a80d
-step 20 TERMINATED W[0]: termina | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #64da62efd398bf5e
-step 21 ASSIGN W[3]: through = 4 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #90c69d87c3f38a03
-step 22 RETURN W[3]: retorna de Gate.esperar, libera el monitor | REENTER W[1]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #4a398d5b9a59487b
-step 23 TERMINATED W[3]: termina | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #f343f285a2085fec
-step 24 ASSIGN W[1]: through = 5 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #8898231090ebc3d4
-step 25 RETURN W[1]: retorna de Gate.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #fdb6dfb5223f7ebb
-step 26 TERMINATED W[1]: termina | {"finished":true,"deadlock":false,"instant":26,"waiting":false} #3d4511146021d135
-state #65ea26c67b9a144f
+create {"finished":false,"deadlock":false} #17cfaa55f2d0c0a6
+step 1 ENTER W[1]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #5d0e6968ce43a654
+step 2 BLOCKED W[2]: espera para entrar a Gate.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #ab2b951575033b40
+step 3 BLOCKED W[3]: espera para entrar a Gate.esperar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #92afcc34fe05d72b
+step 4 BLOCKED W[0]: espera para entrar a Gate.esperar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #48b1898d5df9bc6b
+step 5 WAIT W[1]: wait(g) - libera el monitor y se demora | ENTER W[2]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #8f27475f9989a5e4
+step 6 WAIT W[2]: wait(g) - libera el monitor y se demora | ENTER W[0]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #b5abada126910237
+step 7 WAIT W[0]: wait(g) - libera el monitor y se demora | ENTER W[3]: entra a Gate.esperar | BLOCKED Opener: espera para entrar a Gate.abrir | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #3c23f9fca88d794b
+step 8 BLOCKED W[4]: espera para entrar a Gate.esperar | WAIT W[3]: wait(g) - libera el monitor y se demora | ENTER Opener: entra a Gate.abrir | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #a6d958901855217b
+step 9 ASSIGN Opener: open = true | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #b963ab1e98406e63
+step 10 SIGNAL_ALL Opener: signal_all(g) - despierta a 4 proceso(s) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #48953a456eaaf422
+step 11 RETURN Opener: retorna de Gate.abrir, libera el monitor | ENTER W[4]: entra a Gate.esperar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #46a7f346a972a034
+step 12 TERMINATED Opener: termina | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #86893be96116c24d
+step 13 ASSIGN W[4]: through = 1 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #b31c97a9afd37e43
+step 14 RETURN W[4]: retorna de Gate.esperar, libera el monitor | REENTER W[2]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #b1525505f0267c0d
+step 15 TERMINATED W[4]: termina | ASSIGN W[2]: through = 2 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #8d331a7c538a470d
+step 16 RETURN W[2]: retorna de Gate.esperar, libera el monitor | REENTER W[0]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #74226a70452a5edc
+step 17 TERMINATED W[2]: termina | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #14e54ad8ce2065f6
+step 18 ASSIGN W[0]: through = 3 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #1b8e81b22b9ea6ea
+step 19 RETURN W[0]: retorna de Gate.esperar, libera el monitor | REENTER W[3]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #bebbfaf7a35b1821
+step 20 TERMINATED W[0]: termina | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #437c65a6f22735db
+step 21 ASSIGN W[3]: through = 4 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #121807f516be7a4c
+step 22 RETURN W[3]: retorna de Gate.esperar, libera el monitor | REENTER W[1]: reingresa a Gate | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #1e3c56f9069234c3
+step 23 TERMINATED W[3]: termina | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #74089347172b7295
+step 24 ASSIGN W[1]: through = 5 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #92abdf5cdc914d3f
+step 25 RETURN W[1]: retorna de Gate.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #fcaca375d467cee3
+step 26 TERMINATED W[1]: termina | {"finished":true,"deadlock":false,"instant":26,"waiting":false} #7361011befa8752a
+state #a9a95764a6bf7336

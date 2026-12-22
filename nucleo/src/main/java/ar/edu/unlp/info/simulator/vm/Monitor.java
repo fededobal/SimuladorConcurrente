@@ -36,6 +36,11 @@ public final class Monitor {
      * cualquiera de ellos, elegido al azar (ADR 0006).
      */
     private final List<Process> entryQueue = new ArrayList<>();
+    /**
+     * Proceso de la cola de entrada que el usuario eligio para que entre cuando se libere el
+     * monitor, en lugar del sorteo (ADR 0011), o null si no eligio ninguno.
+     */
+    private Process chosenEntrant;
 
     public Monitor(String name, String definition) {
         this.name = name;
@@ -85,4 +90,14 @@ public final class Monitor {
     public Process removeEntrant(int index) { return entryQueue.remove(index); }
 
     public List<Process> entryQueueSnapshot() { return new ArrayList<>(entryQueue); }
+
+    /** true si el proceso esta en la cola de entrada. */
+    public boolean hasEntrant(Process p) { return entryQueue.contains(p); }
+
+    /** Posicion del proceso en la cola de entrada, o -1 si no esta (o si es null). */
+    public int entrantIndex(Process p) { return entryQueue.indexOf(p); }
+
+    public Process chosenEntrant() { return chosenEntrant; }
+
+    public void setChosenEntrant(Process p) { this.chosenEntrant = p; }
 }

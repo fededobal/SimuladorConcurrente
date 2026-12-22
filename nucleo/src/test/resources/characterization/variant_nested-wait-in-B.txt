@@ -1,151 +1,151 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #eec6adbe136565ac
-step 1 ENTER R: entra a A.f | SKIP Q: skip | BLOCKED P: espera para entrar a A.f | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #8abd41ecfcc9c884
-step 2 SKIP Q: skip | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #16a21b326029f5fa
-step 3 ENTER Q: entra a B.abrir | ASSIGN R: dentro++ => 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #918e5fd89ef3c5eb
-step 4 BLOCKED R: espera para entrar a B.esperar | ASSIGN Q: listo = true | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #47e957ed2351d65f
-step 5 SIGNAL_ALL Q: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #c0031da48c340c2a
-step 6 RETURN Q: retorna de B.abrir, libera el monitor | ENTER R: entra a B.esperar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #1b896ce168cc73c4
-step 7 TERMINATED Q: termina | ASSIGN R: pasaron++ => 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #1d7f074f6ebd7e77
-step 8 RETURN R: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #36f3911be418ed9d
-step 9 ASSIGN R: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #2bcfabdb0c675709
-step 10 RETURN R: retorna de A.f, libera el monitor | ENTER P: entra a A.f | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #ea80366ba2b00498
-step 11 TERMINATED R: termina | ASSIGN P: dentro++ => 1 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #87ab8c0ba2e31b89
-step 12 ENTER P: entra a B.esperar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #7c3617b8c8d7da5c
-step 13 ASSIGN P: pasaron++ => 2 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #ec856c1ba22c8f9c
-step 14 RETURN P: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #bbd3270ebe03c0c4
-step 15 ASSIGN P: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #742e97130b0a1ba5
-step 16 RETURN P: retorna de A.f, libera el monitor | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #4eb1f0052c942ae8
-step 17 TERMINATED P: termina | {"finished":true,"deadlock":false,"instant":17,"waiting":false} #b692d32cc6c41875
-state #0f567d1b17b8fa09
+create {"finished":false,"deadlock":false} #8b4c1d30ece26741
+step 1 ENTER R: entra a A.f | SKIP Q: skip | BLOCKED P: espera para entrar a A.f | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #5c5466b6e42fecb6
+step 2 SKIP Q: skip | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #803db9aa26fcc5b0
+step 3 ENTER Q: entra a B.abrir | ASSIGN R: dentro++ => 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #05e1c7a46a72f3d8
+step 4 BLOCKED R: espera para entrar a B.esperar | ASSIGN Q: listo = true | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #93767400a678db5a
+step 5 SIGNAL_ALL Q: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #2e3377af61d1ce99
+step 6 RETURN Q: retorna de B.abrir, libera el monitor | ENTER R: entra a B.esperar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #b2565a34aee068db
+step 7 TERMINATED Q: termina | ASSIGN R: pasaron++ => 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #013cb380acd04346
+step 8 RETURN R: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #f9838815a61b2ce2
+step 9 ASSIGN R: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #33ecc62631e6d481
+step 10 RETURN R: retorna de A.f, libera el monitor | ENTER P: entra a A.f | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #edd25d64ac4c270f
+step 11 TERMINATED R: termina | ASSIGN P: dentro++ => 1 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #01cd6304beeb5c94
+step 12 ENTER P: entra a B.esperar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #74dc8a7c1e7d4b35
+step 13 ASSIGN P: pasaron++ => 2 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #36eeb3a1df2f48f9
+step 14 RETURN P: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #e179d9a75cf7954d
+step 15 ASSIGN P: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #fa400560d263cc88
+step 16 RETURN P: retorna de A.f, libera el monitor | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #bbd1a854b89a3768
+step 17 TERMINATED P: termina | {"finished":true,"deadlock":false,"instant":17,"waiting":false} #8cfbbe76273d96a8
+state #35bb72560e82ac0a
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #fdbcb7677220d977
-step 1 #c66b031e81590366
-step 2 #2aad3e4973c56192
-step 3 #197170c195e99b5d
-step 4 #9766e8dabf6624fc
-step 5 #c15bec072ca13b2a
-step 6 #7ad83865830a3df5
-step 7 #aef35ed909d5a714
-step 8 #c5d82bebca713960
-step 9 #e907b9c7ad95da87
-step 10 #eb2972e6805efdbb
-step 11 #cd50f9286253cf85
-step 12 #499910bd0a47e080
-step 13 #42b588083f3045f0
-step 14 #695dd967a7830c1d
-step 15 #214f16fa400a5445
-step 16 #25805d18d7cfdb27
-step 17 #99e913bf46a3fb5f
-step 18 #9eb640ab437bc303
-step 19 #859156f2a15c3677
-state #936e78701771bbcb
+create {"finished":false,"deadlock":false} #e9e6fe72d0cb4ff3
+step 1 #3810f381335d8134
+step 2 #59121e730bb78dbe
+step 3 #7d17cc3c3228f798
+step 4 #803ad5036e2e4461
+step 5 #e56a4da6f1309e2a
+step 6 #e191396de2e947c8
+step 7 #4dfbf7faf7dd5206
+step 8 #d531b9c95bdd36b9
+step 9 #40691c10bd4014e1
+step 10 #556222639feab65f
+step 11 #57b95264d7f6379f
+step 12 #4c609a8036627fad
+step 13 #58e5385a2214c0d2
+step 14 #4ee4856ed57b8563
+step 15 #76f6ffaf61429846
+step 16 #ab20e46b70273723
+step 17 #36de16a34615ad71
+step 18 #caa10c21ea42e04c
+step 19 #bc0bd56b31b7f6d3
+state #97c7e6b35a12dfb6
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #4526bb35b1ded644
-step 1 #d44b586e7c7c3fd8
-step 2 #98bb823ad2f5affe
-step 3 #d976245865cffe90
-step 4 #db3f130401db518b
-step 5 #cd5a3a713de3e0a2
-step 6 #c96023cfc0b38ed8
-step 7 #fde256612c35e10b
-step 8 #6940d8b39487f02a
-step 9 #435564303c994a5d
-step 10 #dce22be071a96ffc
-step 11 #59f422cd0a6de2b3
-step 12 #42d519e49fb814ed
-step 13 #aac5b6c9cd8f78b4
-step 14 #09ac341a494017ee
-step 15 #b361844d6fdddac8
-step 16 #cf68856f7a0b741d
-step 17 #60e9d28cf408ab33
-step 18 #768c5e79a98c10ef
-step 19 #46c7ffe1e1b9d5c9
-state #06a72442b0af2832
+create {"finished":false,"deadlock":false} #8d2f9b2d6c0bf676
+step 1 #d8798491a99bf4f8
+step 2 #0d7146cb12e2dc65
+step 3 #fc3483018ce3f1cc
+step 4 #8a49d0387be04c6c
+step 5 #b01310dcb36219f0
+step 6 #46683b4f712e9e03
+step 7 #379740e594468c06
+step 8 #bfc085b3637bc42f
+step 9 #2201001ceb48a1f7
+step 10 #2bd216155731f240
+step 11 #b9e5c7c19c0deb4b
+step 12 #7475856c0c6ddd93
+step 13 #2a5905d640fb96bd
+step 14 #274e1ebd9477b58c
+step 15 #086f9602811aff75
+step 16 #e6753008c978b582
+step 17 #e6d9bd61dce30e36
+step 18 #1fbab90b2fe29eaa
+step 19 #203e2c6681c305ca
+state #06b2c71992b2a337
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #eec6adbe136565ac
-step 1 ENTER P: entra a A.f | SKIP Q: skip | BLOCKED R: espera para entrar a A.f | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #a675b747eba63b84
-step 2 SKIP Q: skip | ASSIGN P: dentro++ => 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #3389c15266ddfa65
-step 3 ENTER P: entra a B.esperar | BLOCKED Q: espera para entrar a B.abrir | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #1451df781cd6819e
-step 4 WAIT P: wait(c) - libera el monitor y se demora | ENTER Q: entra a B.abrir | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #cf50d064406d59b1
-step 5 ASSIGN Q: listo = true | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #92a21390f157dc64
-step 6 SIGNAL_ALL Q: signal_all(c) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #14d57e974e1908ca
-step 7 RETURN Q: retorna de B.abrir, libera el monitor | REENTER P: reingresa a B | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #b7855a1f03e5c710
-step 8 ASSIGN P: pasaron++ => 1 | TERMINATED Q: termina | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #94b728146291a086
-step 9 RETURN P: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #bb15838e9df727fd
-step 10 ASSIGN P: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #b0e634a95773dcfb
-step 11 RETURN P: retorna de A.f, libera el monitor | ENTER R: entra a A.f | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #e21f74c7907f8093
-step 12 ASSIGN R: dentro++ => 1 | TERMINATED P: termina | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #3b1699ada71ad872
-step 13 ENTER R: entra a B.esperar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #51be8eae8ac18124
-step 14 ASSIGN R: pasaron++ => 2 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #b393dbc4290e5763
-step 15 RETURN R: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #9bf355db0c58fb0a
-step 16 ASSIGN R: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #98a90a8da9da21ee
-step 17 RETURN R: retorna de A.f, libera el monitor | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #e1d2ba07c618750c
-step 18 TERMINATED R: termina | {"finished":true,"deadlock":false,"instant":18,"waiting":false} #0f6ef88b383b037b
-state #8f3a2185661551fa
+create {"finished":false,"deadlock":false} #8b4c1d30ece26741
+step 1 ENTER P: entra a A.f | SKIP Q: skip | BLOCKED R: espera para entrar a A.f | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #dfb24e0738587dfb
+step 2 SKIP Q: skip | ASSIGN P: dentro++ => 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #a705b37a2de0be76
+step 3 ENTER P: entra a B.esperar | BLOCKED Q: espera para entrar a B.abrir | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #155ff8f7e39e745d
+step 4 WAIT P: wait(c) - libera el monitor y se demora | ENTER Q: entra a B.abrir | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #9ef7bd579e8e0550
+step 5 ASSIGN Q: listo = true | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #160253d225fa7c7c
+step 6 SIGNAL_ALL Q: signal_all(c) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #d9db9bdb47070609
+step 7 RETURN Q: retorna de B.abrir, libera el monitor | REENTER P: reingresa a B | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #413058e875d3ef1d
+step 8 ASSIGN P: pasaron++ => 1 | TERMINATED Q: termina | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #33f5074d2cab8b1c
+step 9 RETURN P: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #44ce1b06e5f58b6f
+step 10 ASSIGN P: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #d32e5f8674250f01
+step 11 RETURN P: retorna de A.f, libera el monitor | ENTER R: entra a A.f | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #5cfb96a78acd59a2
+step 12 ASSIGN R: dentro++ => 1 | TERMINATED P: termina | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #3ecb1da3d8517ca6
+step 13 ENTER R: entra a B.esperar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #767cad8ec114e530
+step 14 ASSIGN R: pasaron++ => 2 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #665813728fb27038
+step 15 RETURN R: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #9277415dfe4284ec
+step 16 ASSIGN R: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #368b2c44bd56c0bb
+step 17 RETURN R: retorna de A.f, libera el monitor | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #b064eb562afaafd8
+step 18 TERMINATED R: termina | {"finished":true,"deadlock":false,"instant":18,"waiting":false} #51b7e1fed42fcf5a
+state #5d8c4b0196717095
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #fdbcb7677220d977
-step 1 #a675b747eba63b84
-step 2 #3389c15266ddfa65
-step 3 #1451df781cd6819e
-step 4 #cf50d064406d59b1
-step 5 #92a21390f157dc64
-step 6 #14d57e974e1908ca
-step 7 #b7855a1f03e5c710
-step 8 #94b728146291a086
-step 9 #bb15838e9df727fd
-step 10 #b0e634a95773dcfb
-step 11 #e21f74c7907f8093
-step 12 #3b1699ada71ad872
-step 13 #51be8eae8ac18124
-step 14 #b393dbc4290e5763
-step 15 #9bf355db0c58fb0a
-step 16 #98a90a8da9da21ee
-step 17 #e1d2ba07c618750c
-step 18 #0f6ef88b383b037b
-state #8f3a2185661551fa
+create {"finished":false,"deadlock":false} #e9e6fe72d0cb4ff3
+step 1 #dfb24e0738587dfb
+step 2 #a705b37a2de0be76
+step 3 #155ff8f7e39e745d
+step 4 #9ef7bd579e8e0550
+step 5 #160253d225fa7c7c
+step 6 #d9db9bdb47070609
+step 7 #413058e875d3ef1d
+step 8 #33f5074d2cab8b1c
+step 9 #44ce1b06e5f58b6f
+step 10 #d32e5f8674250f01
+step 11 #5cfb96a78acd59a2
+step 12 #3ecb1da3d8517ca6
+step 13 #767cad8ec114e530
+step 14 #665813728fb27038
+step 15 #9277415dfe4284ec
+step 16 #368b2c44bd56c0bb
+step 17 #b064eb562afaafd8
+step 18 #51b7e1fed42fcf5a
+state #5d8c4b0196717095
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #4526bb35b1ded644
-step 1 #a675b747eba63b84
-step 2 #3389c15266ddfa65
-step 3 #1451df781cd6819e
-step 4 #cf50d064406d59b1
-step 5 #92a21390f157dc64
-step 6 #14d57e974e1908ca
-step 7 #b7855a1f03e5c710
-step 8 #94b728146291a086
-step 9 #bb15838e9df727fd
-step 10 #b0e634a95773dcfb
-step 11 #e21f74c7907f8093
-step 12 #3b1699ada71ad872
-step 13 #51be8eae8ac18124
-step 14 #b393dbc4290e5763
-step 15 #9bf355db0c58fb0a
-step 16 #98a90a8da9da21ee
-step 17 #e1d2ba07c618750c
-step 18 #0f6ef88b383b037b
-state #8f3a2185661551fa
+create {"finished":false,"deadlock":false} #8d2f9b2d6c0bf676
+step 1 #dfb24e0738587dfb
+step 2 #a705b37a2de0be76
+step 3 #155ff8f7e39e745d
+step 4 #9ef7bd579e8e0550
+step 5 #160253d225fa7c7c
+step 6 #d9db9bdb47070609
+step 7 #413058e875d3ef1d
+step 8 #33f5074d2cab8b1c
+step 9 #44ce1b06e5f58b6f
+step 10 #d32e5f8674250f01
+step 11 #5cfb96a78acd59a2
+step 12 #3ecb1da3d8517ca6
+step 13 #767cad8ec114e530
+step 14 #665813728fb27038
+step 15 #9277415dfe4284ec
+step 16 #368b2c44bd56c0bb
+step 17 #b064eb562afaafd8
+step 18 #51b7e1fed42fcf5a
+state #5d8c4b0196717095
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #eec6adbe136565ac
-step 1 SKIP Q: skip | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #43c22e1232143016
-step 2 ENTER R: entra a A.f | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #633332678d18390f
-step 3 ASSIGN R: dentro++ => 1 | SKIP Q: skip | BLOCKED P: espera para entrar a A.f | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #f8b6a7762863bb66
-step 4 ENTER Q: entra a B.abrir | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #825a62053804491e
-step 5 ASSIGN Q: listo = true | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #06d8f1cdc9563421
-step 6 BLOCKED R: espera para entrar a B.esperar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #3bf354aff39e6823
-step 7 SIGNAL_ALL Q: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #629df30511a11090
-step 8 RETURN Q: retorna de B.abrir, libera el monitor | ENTER R: entra a B.esperar | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #4a0aedfe0ff47fe6
-step 9 TERMINATED Q: termina | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #e8a5219b04562a75
-step 10 ASSIGN R: pasaron++ => 1 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #06e659129968ab28
-step 11 RETURN R: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #12524a04e9d13a58
-step 12 ASSIGN R: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #23f53c04841aad6e
-step 13 RETURN R: retorna de A.f, libera el monitor | ENTER P: entra a A.f | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #12a6310586fb0cf8
-step 14 TERMINATED R: termina | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #358a6498058f2a1b
-step 15 ASSIGN P: dentro++ => 1 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #3e54a5e6b43cde0e
-step 16 ENTER P: entra a B.esperar | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #f080df2211775bb8
-step 17 ASSIGN P: pasaron++ => 2 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #2db1f96e1af6403b
-step 18 RETURN P: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #d84fde95fdd33109
-step 19 ASSIGN P: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #2bd708e8958033c3
-step 20 RETURN P: retorna de A.f, libera el monitor | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #39c13d275673f60f
-step 21 TERMINATED P: termina | {"finished":true,"deadlock":false,"instant":21,"waiting":false} #f294ae98e9b4b54d
-state #c7c44d765f867404
+create {"finished":false,"deadlock":false} #8b4c1d30ece26741
+step 1 SKIP Q: skip | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #64fd303058557b04
+step 2 ENTER R: entra a A.f | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #8f2681d7981ab37e
+step 3 ASSIGN R: dentro++ => 1 | SKIP Q: skip | BLOCKED P: espera para entrar a A.f | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #ff5ea3878d02dcee
+step 4 ENTER Q: entra a B.abrir | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #b30769fe5e5ce303
+step 5 ASSIGN Q: listo = true | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #dfa9d08961c6957a
+step 6 BLOCKED R: espera para entrar a B.esperar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #65c532349a4c9862
+step 7 SIGNAL_ALL Q: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #214079892ee1b8b8
+step 8 RETURN Q: retorna de B.abrir, libera el monitor | ENTER R: entra a B.esperar | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #740c40bd8e11293e
+step 9 TERMINATED Q: termina | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #354c059aa4995f4d
+step 10 ASSIGN R: pasaron++ => 1 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #726a92f90e7ae107
+step 11 RETURN R: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #9cc6199aa292bb3e
+step 12 ASSIGN R: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #460d78bd78854778
+step 13 RETURN R: retorna de A.f, libera el monitor | ENTER P: entra a A.f | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #f3e1b59700d12a4d
+step 14 TERMINATED R: termina | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #a7a6346e582a4d5e
+step 15 ASSIGN P: dentro++ => 1 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #76d5616af00e74c8
+step 16 ENTER P: entra a B.esperar | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #8618357fa411e1a8
+step 17 ASSIGN P: pasaron++ => 2 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #ce428b7e1dc4ccc8
+step 18 RETURN P: retorna de B.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #42ca4731926b2572
+step 19 ASSIGN P: dentro-- => 0 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #970b1f025b1ea9ce
+step 20 RETURN P: retorna de A.f, libera el monitor | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #d79983c5f30459f6
+step 21 TERMINATED P: termina | {"finished":true,"deadlock":false,"instant":21,"waiting":false} #691ba324b06c7457
+state #eddf0dc0e39eb244

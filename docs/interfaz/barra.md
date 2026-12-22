@@ -15,7 +15,7 @@ simulación.
 | Menú del programa | Muestra el nombre del programa abierto. Permite renombrarlo, empezar uno nuevo, abrir o descargar un archivo, guardarlo y abrir un ejemplo ([Programas y archivos](./programas)) |
 | **Ejecutar** / **Pausar** (F5) | La simulación avanza sola, un instante por vez, hasta pausarla o hasta que termina o se traba |
 | **Paso** (F10) | Avanza un solo instante |
-| Flecha junto a **Paso** | Lista los procesos; al elegir uno, en ese instante avanza solo ese proceso ([Ejecución paso a paso](/operacion/paso-a-paso)) |
+| Flecha junto a **Paso** | Lista los procesos; al elegir uno, en ese instante avanza solo ese proceso. Si hay procesos compitiendo por un monitor, permite además elegir cuál entra cuando se libere ([Ejecución paso a paso](/operacion/paso-a-paso)) |
 | Detener (Shift + F5) | Vuelve al principio del programa y vacía la línea de tiempo y la salida |
 | Repetir | Vuelve al instante 0 con la misma semilla: la ejecución se repite igual |
 | Velocidad | Cuánto dura cada instante en pantalla (tabla siguiente) |

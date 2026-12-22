@@ -1,382 +1,382 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #1fbe2fcf1afbef7a
-step 1 ENTER Prod: entra a Buf.enviar | DECL Cons: int k = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #3942358e763c324d
-step 2 ASSIGN Prod: dato = 1 | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #7b56f53f4b8e4e66
-step 3 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #cab3f754195ec0e6
-step 4 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #99983e73f6e6fe98
-step 5 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #894b2fa0c32dae96
-step 6 ASSIGN Prod: i++ => 2 | ASSIGN Cons: suma = 1 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #4ad4b4cae105da37
-step 7 ASSIGN Cons: recibidos = 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #bf41a5a6695b9983
-step 8 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #b84407cc0717f6e9
-step 9 BLOCKED Prod: espera para entrar a Buf.enviar | SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #c362e8fd4099bb19
-step 10 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #f4fdf0ff1fb592e0
-step 11 ASSIGN Cons: k++ => 2 | ASSIGN Prod: dato = 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #d3aae42f658181bf
-step 12 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #63f03109d0c768a9
-step 13 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #83e8994c3d86a11f
-step 14 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #fc504841b983b6b3
-step 15 ASSIGN Prod: i++ => 3 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #b74051ddd21066e5
-step 16 ASSIGN Cons: suma = 3 | BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #65fd962f2eaeb300
-step 17 ASSIGN Cons: recibidos = 2 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #26085a205cf030b1
-step 18 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #5564af4ee6a784cf
-step 19 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #89980e03e88fab89
-step 20 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #7b394317989c4cc3
-step 21 ASSIGN Cons: k++ => 3 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #f859eb0bac45d971
-step 22 ASSIGN Prod: dato = 3 | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #1df493013a5f620f
-step 23 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #dff48b98ae33db85
-step 24 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #28c46d40c7b69d93
-step 25 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #81b3f544389d3faf
-step 26 ASSIGN Cons: suma = 6 | ASSIGN Prod: i++ => 4 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #d177392bbde86153
-step 27 BLOCKED Prod: espera para entrar a Buf.enviar | ASSIGN Cons: recibidos = 3 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #dd5e9b0f3b988547
-step 28 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #fb9ea3ab33e80575
-step 29 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #89c75068a22c4493
-step 30 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #70056619e884c7d1
-step 31 ASSIGN Cons: k++ => 4 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #7045041823d3426f
-step 32 ASSIGN Prod: dato = 4 | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #a6dbbd4151548a70
-step 33 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #4b3130a3fb21a8e1
-step 34 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #0af4a839987c3bdc
-step 35 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #d0965d00c2c40c43
-step 36 ASSIGN Cons: suma = 10 | ASSIGN Prod: i++ => 5 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #7551292c646e29e6
-step 37 ASSIGN Cons: recibidos = 4 | BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #8b55acdb974838e7
-step 38 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #53290fd685179aab
-step 39 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #98dfa28d904003a7
-step 40 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #2da1974277f39f0d
-step 41 ASSIGN Prod: dato = 5 | ASSIGN Cons: k++ => 5 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #6816bd315c85755f
-step 42 ASSIGN Prod: hay = true | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #d0f207743b9df37f
-step 43 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #876934048654dcf8
-step 44 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #ca9ab652931114a1
-step 45 ASSIGN Cons: suma = 15 | ASSIGN Prod: i++ => 6 | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #034916d12a7754ed
-step 46 ASSIGN Cons: recibidos = 5 | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #82666b40c7fbefdc
-step 47 ASSIGN Cons: hay = false | TERMINATED Prod: termina | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #2f0f7bc1bf50b5e0
-step 48 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #83511ee916a77a4b
-step 49 RETURN Cons: retorna de Buf.recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #97e7d2e1d5eea214
-step 50 ASSIGN Cons: k++ => 6 | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #789c202e7d7ea7ac
-step 51 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":51,"waiting":false} #6f2822850a1c5a55
-state #cc2769f9a2263810
+create {"finished":false,"deadlock":false} #62258d32b07aeb2d
+step 1 ENTER Prod: entra a Buf.enviar | DECL Cons: int k = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #22fe0affb16130c2
+step 2 ASSIGN Prod: dato = 1 | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #308ef41d9e232e83
+step 3 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #6fc9b35bda4c46bc
+step 4 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #0564c40902d40411
+step 5 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #18753325bd669c0c
+step 6 ASSIGN Prod: i++ => 2 | ASSIGN Cons: suma = 1 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #83054ff3ee4d86ca
+step 7 ASSIGN Cons: recibidos = 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #286cfd38af1fda4a
+step 8 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #886f2e0cb3986451
+step 9 BLOCKED Prod: espera para entrar a Buf.enviar | SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #8877e4bb84c89f63
+step 10 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #20f8be95f73c121b
+step 11 ASSIGN Cons: k++ => 2 | ASSIGN Prod: dato = 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #e4c79dde3120a704
+step 12 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #3ecdc6c8df840951
+step 13 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #991766c79b36e252
+step 14 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #0ce2ab066ad99872
+step 15 ASSIGN Prod: i++ => 3 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #42feb52686bb24dd
+step 16 ASSIGN Cons: suma = 3 | BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #9fbbda61c29a858e
+step 17 ASSIGN Cons: recibidos = 2 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #90b8b6453fcb93eb
+step 18 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #8eb245d73fa35a9b
+step 19 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #1e0c7597d043581d
+step 20 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #294b06658509eea5
+step 21 ASSIGN Cons: k++ => 3 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #0a255de23d87b2eb
+step 22 ASSIGN Prod: dato = 3 | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #a4e98e12e63686e6
+step 23 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #9ad96cffbc5ac279
+step 24 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #86e32d71a2a2d907
+step 25 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #1f4f2742e06621f6
+step 26 ASSIGN Cons: suma = 6 | ASSIGN Prod: i++ => 4 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #f2dffd93ec7e3afb
+step 27 BLOCKED Prod: espera para entrar a Buf.enviar | ASSIGN Cons: recibidos = 3 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #f0fcdd8f98faf7b7
+step 28 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #e9c143b59ef8d1c7
+step 29 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #cc34893a3d6f8dca
+step 30 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #5004560290ade7b8
+step 31 ASSIGN Cons: k++ => 4 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #e62776daf8474786
+step 32 ASSIGN Prod: dato = 4 | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #836b6c98632ef1ff
+step 33 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #7e7a7ceefd7601a9
+step 34 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #80ffff07b9ab19cc
+step 35 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #152d11eebd327398
+step 36 ASSIGN Cons: suma = 10 | ASSIGN Prod: i++ => 5 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #93720cdf326e7982
+step 37 ASSIGN Cons: recibidos = 4 | BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #a82736a9584c42a5
+step 38 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #981c9a4c3a7fe661
+step 39 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #22d31c881fafec6c
+step 40 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #b2e34728b8b08f55
+step 41 ASSIGN Prod: dato = 5 | ASSIGN Cons: k++ => 5 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #7ee6f3998a9e91a4
+step 42 ASSIGN Prod: hay = true | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #b635bfd6358baa47
+step 43 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #2ab797715ece2d86
+step 44 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #a8b393a4ae27d946
+step 45 ASSIGN Cons: suma = 15 | ASSIGN Prod: i++ => 6 | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #252a7540fd4645ee
+step 46 ASSIGN Cons: recibidos = 5 | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #4a39e1550b4cf071
+step 47 ASSIGN Cons: hay = false | TERMINATED Prod: termina | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #71f7da81bd74c3d1
+step 48 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #6ec902e095f9caaf
+step 49 RETURN Cons: retorna de Buf.recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #d32f34d41f1b5e90
+step 50 ASSIGN Cons: k++ => 6 | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #af69daffe2fb18c3
+step 51 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":51,"waiting":false} #fefcaca407a539e7
+state #18deff90e008a1e6
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #fe1d1150cb43ce43
-step 1 #e0b9dea0bab7996d
-step 2 #2ca4079425829214
-step 3 #9ceb42a5ea08c280
-step 4 #dc5acd0e8de494d6
-step 5 #a462b1b2ce00f541
-step 6 #0542c07eb34bb901
-step 7 #d4b2872ae7af5f1e
-step 8 #69fffff8d6f3140d
-step 9 #8167056cbeccd75b
-step 10 #da5dbef71c0f7f55
-step 11 #53c69890fd69cff2
-step 12 #68c1aace88c9d1db
-step 13 #993382c3108865bd
-step 14 #10d8bf7c3ec6e051
-step 15 #e56dfd491561b491
-step 16 #1fcf52d8ffcb7a71
-step 17 #a3994d71c6850e8f
-step 18 #079a0f5e392a8092
-step 19 #f4bc5c1569bf7678
-step 20 #304ebc8800aefa7b
-step 21 #aeae8f2b26097a71
-step 22 #6cef370f8c21f853
-step 23 #2223737a1c8648cc
-step 24 #ea7ccf4aa6fe325e
-step 25 #da22648df69d411f
-step 26 #c90d8a3f37135163
-step 27 #2c659639034fa2cf
-step 28 #10dd3b56f5908978
-step 29 #4976c6e0fe5b016f
-step 30 #4534baa9df6f4948
-step 31 #e75152b9a52f762d
-step 32 #a8a8e55e0fe3f082
-step 33 #990a5c87e119ee81
-step 34 #16a0985c75b2c381
-step 35 #fc0ede4f7a564320
-step 36 #385d53f985a79c62
-step 37 #20cfa406f5ac2968
-step 38 #7805d0726ebe56c3
-step 39 #db72a5ce223d8093
-step 40 #d4360e7fa38059ec
-step 41 #7f6396f8c76b6bd1
-step 42 #c3e2b3956d3e406b
-step 43 #1c1afea584fe52e9
-step 44 #b8794e14e0faea84
-step 45 #6a7d8a6d091e2f61
-step 46 #f004332979002df0
-step 47 #16ee2e96343f860f
-step 48 #024e76e0ce5ecd4f
-step 49 #b470d751fa2b72d1
-step 50 #9978abdef7ad410b
-step 51 #8b57d446b6ecd8c2
-step 52 #0589977e1cdd2e82
-step 53 #db5e05695181fe16
-step 54 #52558a578d3b6a39
-step 55 #d4523a1943b93767
-step 56 #d7c0976503715182
-step 57 #66759ec0131c44f1
-state #ad46fb2b60e5e6c5
+create {"finished":false,"deadlock":false} #a2ce39f4c1cf8297
+step 1 #9ab68280db44d03d
+step 2 #022c1982617695ea
+step 3 #6e8d7a82cd44549b
+step 4 #e5fb1ebb56f19e62
+step 5 #e82db803b97fd8cc
+step 6 #c3e345250ba55319
+step 7 #bde7b95f1789a13b
+step 8 #23ce8685f4171b94
+step 9 #2e3fad2415b66300
+step 10 #1922dae4bc46a4d5
+step 11 #6b303160490278b3
+step 12 #3ac642e6d29f25d0
+step 13 #028572a3b3015794
+step 14 #1cd6004323161894
+step 15 #73e3cfa3679e9dc0
+step 16 #e5e62ef1909d1b87
+step 17 #a468f047b8cef468
+step 18 #59270003fd025e9e
+step 19 #e7b3929b3db83b2d
+step 20 #597a1fae1699d226
+step 21 #b8c165d773a75b9e
+step 22 #9f1e2dad7c95e744
+step 23 #222be04db5eefcdc
+step 24 #752df949a44bd142
+step 25 #b51f5360ef57ba30
+step 26 #856da70e92e12e33
+step 27 #67c5191af0b2d735
+step 28 #68cdf5ccc863fdbd
+step 29 #6e3b2273ede96fb9
+step 30 #27713274ccc9c214
+step 31 #f611ceaba18d3f65
+step 32 #e4e26638be50aa78
+step 33 #45034ac40a536eef
+step 34 #df23962f31dfcb14
+step 35 #3423d2cb23689424
+step 36 #9477014be8946a69
+step 37 #8599115de68207d0
+step 38 #b03182ac070fa289
+step 39 #2bb723817ef28ae6
+step 40 #55a3fa28f236284a
+step 41 #fc1a2371046ccca5
+step 42 #9316a787366e465c
+step 43 #8301b00fb350f298
+step 44 #a8d2c5bc76d1194c
+step 45 #39df6d2e682e1248
+step 46 #cc320e2a7e3f0f41
+step 47 #4303814f73a3bd3c
+step 48 #db3cf6ba3c08a373
+step 49 #a785bcd81769c598
+step 50 #22b1d68d9f0adbf4
+step 51 #dc477e44e67e6f88
+step 52 #4ef56cd3e5a2c890
+step 53 #efc0afcc26e44252
+step 54 #069ba12749595425
+step 55 #6daba1f3017f321a
+step 56 #73cc7c504365d0de
+step 57 #bfc186e4ae6f790e
+state #b83b2eb86336f140
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #e0325349fdee344b
-step 1 #3942358e763c324d
-step 2 #889c9654247f13de
-step 3 #36bb2c2b843f3cbd
-step 4 #99983e73f6e6fe98
-step 5 #894b2fa0c32dae96
-step 6 #72a7585a04b0b701
-step 7 #d8f2fa2ae93e2d75
-step 8 #21215a3443f05d1b
-step 9 #c78d30326fe53cf0
-step 10 #f4fdf0ff1fb592e0
-step 11 #533b811e345212b1
-step 12 #7e365ed9985f10ce
-step 13 #9d3dd5ed12acc498
-step 14 #64ec77df660d7525
-step 15 #7e170991de5b5ee7
-step 16 #80e4b9c351b939e6
-step 17 #123ec3cf3b1c5889
-step 18 #185928359dfb085b
-step 19 #345ce2b86f8935cd
-step 20 #d56f119ba202e260
-step 21 #4235b12a05b5d17b
-step 22 #59d4e129bbd94735
-step 23 #ab22a52844123cd3
-step 24 #b76f9d17b75a2cd9
-step 25 #d0c25d3c630dad29
-step 26 #d1b8ec7221615622
-step 27 #a0fd89ead7a96f35
-step 28 #47dca137410e7c5d
-step 29 #568da4214c19b29a
-step 30 #e5ca1dd564e9a3b3
-step 31 #381e613fc6e7153a
-step 32 #b316d58d08560a3e
-step 33 #5fa7d4eceedf8034
-step 34 #4f76daace474a9b5
-step 35 #9b91092de05aa6e0
-step 36 #837f171d60c13c81
-step 37 #3b516ebb5b33522c
-step 38 #e7d035206b54702a
-step 39 #789f226850e8d160
-step 40 #51dc153e3a4efa16
-step 41 #7340547cf15a3aeb
-step 42 #cd7fc61dea221743
-step 43 #fce26e974560332f
-step 44 #550651b34a725507
-step 45 #b0029de5185b5188
-step 46 #4dd473e819a9a0d3
-step 47 #e0e5ac41150d0ec2
-step 48 #71e044189b9d1d65
-step 49 #8b4487a52b5f88e6
-step 50 #a67ae053643a888c
-state #12ab7c4ef57f5a64
+create {"finished":false,"deadlock":false} #04a76bc01de32c6f
+step 1 #22fe0affb16130c2
+step 2 #b4556ce369b1e9f0
+step 3 #6d385c8da88c454c
+step 4 #0564c40902d40411
+step 5 #18753325bd669c0c
+step 6 #5c776f159b3cba82
+step 7 #d2eb05a14e16e8c5
+step 8 #f62170c381c8d533
+step 9 #69f4729f90615933
+step 10 #20f8be95f73c121b
+step 11 #0b677a3a3debba0f
+step 12 #25c08be65a1f4df1
+step 13 #6f1c05e3e04fa058
+step 14 #3ee202c22d3a3e32
+step 15 #dbcfb23705160b3f
+step 16 #4edc392d1adbc8f8
+step 17 #eb16369811d05ce3
+step 18 #d780c4ae924bccc7
+step 19 #78fb72f8df2f82af
+step 20 #4ea5ccd6450c08e9
+step 21 #b61e7fbed020d77f
+step 22 #21773b457d4d0e61
+step 23 #dc96f36a26fd3742
+step 24 #79e9bef2e309d681
+step 25 #8ef816d897cff665
+step 26 #bfd59a267f13a48f
+step 27 #b594e98666b1d84f
+step 28 #99d2d045ec5f0c71
+step 29 #733e871402017ea1
+step 30 #a205ee8c7a4cfbd1
+step 31 #be460f5cc496bf67
+step 32 #5c0abb346e401f5d
+step 33 #dd7a346adb4d1cb5
+step 34 #1b45f7dd8e4c90be
+step 35 #f2fe1aaa6de2180f
+step 36 #2d0d0ecec16d936d
+step 37 #4ccbd144e13acd51
+step 38 #7c551ebfd3b9fec1
+step 39 #8a8294a5ae24444f
+step 40 #55a8aeea79b70388
+step 41 #58d294203bf72d7e
+step 42 #8efa26117f5be12d
+step 43 #61cf8eac8d04fdd6
+step 44 #2b86f34522745a08
+step 45 #a4c4c0fbb9296ad9
+step 46 #31cf72c13b90c31d
+step 47 #378b930b09bc117d
+step 48 #91e8dd1bcb3606ff
+step 49 #28a558a3f9391bff
+step 50 #8f034c5fa350df00
+state #84710ec2894880ed
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #1fbe2fcf1afbef7a
-step 1 ENTER Prod: entra a Buf.enviar | DECL Cons: int k = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #3942358e763c324d
-step 2 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: dato = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #aa168754d1284f9a
-step 3 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #cab3f754195ec0e6
-step 4 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #99983e73f6e6fe98
-step 5 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #894b2fa0c32dae96
-step 6 ASSIGN Cons: suma = 1 | ASSIGN Prod: i++ => 2 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #72a7585a04b0b701
-step 7 BLOCKED Prod: espera para entrar a Buf.enviar | ASSIGN Cons: recibidos = 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #a2f3c23ed6c49c97
-step 8 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #21215a3443f05d1b
-step 9 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #c78d30326fe53cf0
-step 10 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #f4fdf0ff1fb592e0
-step 11 ASSIGN Prod: dato = 2 | ASSIGN Cons: k++ => 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #d066abfb01d0dea7
-step 12 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #9e21638c493ec39a
-step 13 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #9c7b0b065fabeead
-step 14 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #fc504841b983b6b3
-step 15 ASSIGN Cons: suma = 3 | ASSIGN Prod: i++ => 3 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #d0840d66c0ef7998
-step 16 BLOCKED Prod: espera para entrar a Buf.enviar | ASSIGN Cons: recibidos = 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #7bc5b16f1a490a1d
-step 17 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #000869b2a45d7658
-step 18 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #7ffb0c55b962bef0
-step 19 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #7778ffe7ed2074eb
-step 20 ASSIGN Prod: dato = 3 | ASSIGN Cons: k++ => 3 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #25305f8d77d8b7c0
-step 21 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #cf080851620aeeca
-step 22 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #65db84c196be30d8
-step 23 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #9c2d49aa8ce4f36e
-step 24 ASSIGN Cons: suma = 6 | ASSIGN Prod: i++ => 4 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #0d74cf7014fb2504
-step 25 BLOCKED Prod: espera para entrar a Buf.enviar | ASSIGN Cons: recibidos = 3 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #0d29e32858b722b0
-step 26 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #3e8c35b4fd9c8514
-step 27 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #1c49f3e4425965b2
-step 28 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #6b9cb98f2a820f66
-step 29 ASSIGN Prod: dato = 4 | ASSIGN Cons: k++ => 4 | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #4c10cdcbb0f6215a
-step 30 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #6836fc25a425d675
-step 31 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #b9e528c272446a87
-step 32 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #d941085b14691294
-step 33 ASSIGN Cons: suma = 10 | ASSIGN Prod: i++ => 5 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #0363d538fd403422
-step 34 BLOCKED Prod: espera para entrar a Buf.enviar | ASSIGN Cons: recibidos = 4 | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #daa083bd7584a838
-step 35 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #1c46e2dc77f88041
-step 36 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #55465385032ffdf7
-step 37 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #70a0378369b24f0c
-step 38 ASSIGN Prod: dato = 5 | ASSIGN Cons: k++ => 5 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #d9b9a9d2f1ed19bc
-step 39 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #fa54144a9fa8e38c
-step 40 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #37e84f6dc505003f
-step 41 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #409c43bb68ad84ee
-step 42 ASSIGN Cons: suma = 15 | ASSIGN Prod: i++ => 6 | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #2f0d918aafe18977
-step 43 TERMINATED Prod: termina | ASSIGN Cons: recibidos = 5 | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #3413f4cbd1f50b49
-step 44 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #38df31e3d317de1b
-step 45 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #a825aaabfcef61d3
-step 46 RETURN Cons: retorna de Buf.recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #caf5e9cc69e2186d
-step 47 ASSIGN Cons: k++ => 6 | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #a088fc8d7c679b81
-step 48 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":48,"waiting":false} #7d6a808849cfdb76
-state #76eab71a9c589265
+create {"finished":false,"deadlock":false} #62258d32b07aeb2d
+step 1 ENTER Prod: entra a Buf.enviar | DECL Cons: int k = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #22fe0affb16130c2
+step 2 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: dato = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #524ad48c8e4bc1f7
+step 3 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #6fc9b35bda4c46bc
+step 4 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #0564c40902d40411
+step 5 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #18753325bd669c0c
+step 6 ASSIGN Cons: suma = 1 | ASSIGN Prod: i++ => 2 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #5c776f159b3cba82
+step 7 BLOCKED Prod: espera para entrar a Buf.enviar | ASSIGN Cons: recibidos = 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #d53ea9b744f41c93
+step 8 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #f62170c381c8d533
+step 9 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #69f4729f90615933
+step 10 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #20f8be95f73c121b
+step 11 ASSIGN Prod: dato = 2 | ASSIGN Cons: k++ => 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #45ab51dac9a14f3b
+step 12 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #439ffce8fa5d79fc
+step 13 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #50c18bb152c3ade1
+step 14 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #0ce2ab066ad99872
+step 15 ASSIGN Cons: suma = 3 | ASSIGN Prod: i++ => 3 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #b0a945bbccb9f3dc
+step 16 BLOCKED Prod: espera para entrar a Buf.enviar | ASSIGN Cons: recibidos = 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #8aad40f0f7415df0
+step 17 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #ef7ae8697d3bf140
+step 18 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #a4ff3226a706ec42
+step 19 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #d7b9e6f5c0922f13
+step 20 ASSIGN Prod: dato = 3 | ASSIGN Cons: k++ => 3 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #b2678c036de49bca
+step 21 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #10779a4fc13dde3f
+step 22 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #d7a9c26cf3e41769
+step 23 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #9294cfd602ac01cb
+step 24 ASSIGN Cons: suma = 6 | ASSIGN Prod: i++ => 4 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #6a9acb339b1ea266
+step 25 BLOCKED Prod: espera para entrar a Buf.enviar | ASSIGN Cons: recibidos = 3 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #3567f1c3150dd79d
+step 26 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #092a8b28fe3cc504
+step 27 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #5e2ffc6bf91f69fa
+step 28 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #4168de4bc5719124
+step 29 ASSIGN Prod: dato = 4 | ASSIGN Cons: k++ => 4 | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #09013cf60ff2771f
+step 30 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #32263f676c4f201b
+step 31 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #ac595f6772084fac
+step 32 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #bbd7190ef0fb4626
+step 33 ASSIGN Cons: suma = 10 | ASSIGN Prod: i++ => 5 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #aef06a5036fa9154
+step 34 BLOCKED Prod: espera para entrar a Buf.enviar | ASSIGN Cons: recibidos = 4 | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #f058bfc28d34e804
+step 35 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #abd38f4e31a24422
+step 36 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #3f56392fe69ca95f
+step 37 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #78301e01312ca51a
+step 38 ASSIGN Prod: dato = 5 | ASSIGN Cons: k++ => 5 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #128ba49fbe2cf48d
+step 39 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #90cbf0ed2f63f4c9
+step 40 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #6bcdd026ceadc4cc
+step 41 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #5d5853f0840b8b8f
+step 42 ASSIGN Cons: suma = 15 | ASSIGN Prod: i++ => 6 | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #6a12099a5c941199
+step 43 TERMINATED Prod: termina | ASSIGN Cons: recibidos = 5 | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #c0df3da1d4adbf64
+step 44 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #084db4d7f1d4b947
+step 45 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #cb6328e317d071c0
+step 46 RETURN Cons: retorna de Buf.recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #a9236f15011cb27d
+step 47 ASSIGN Cons: k++ => 6 | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #274e5878bc2a6d6a
+step 48 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":48,"waiting":false} #22a0bad7e93dda55
+state #9d827eec15fe58ca
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #fe1d1150cb43ce43
-step 1 #3942358e763c324d
-step 2 #aa168754d1284f9a
-step 3 #cab3f754195ec0e6
-step 4 #99983e73f6e6fe98
-step 5 #894b2fa0c32dae96
-step 6 #72a7585a04b0b701
-step 7 #a2f3c23ed6c49c97
-step 8 #21215a3443f05d1b
-step 9 #c78d30326fe53cf0
-step 10 #f4fdf0ff1fb592e0
-step 11 #d066abfb01d0dea7
-step 12 #9e21638c493ec39a
-step 13 #9c7b0b065fabeead
-step 14 #fc504841b983b6b3
-step 15 #d0840d66c0ef7998
-step 16 #7bc5b16f1a490a1d
-step 17 #000869b2a45d7658
-step 18 #7ffb0c55b962bef0
-step 19 #7778ffe7ed2074eb
-step 20 #25305f8d77d8b7c0
-step 21 #cf080851620aeeca
-step 22 #65db84c196be30d8
-step 23 #9c2d49aa8ce4f36e
-step 24 #0d74cf7014fb2504
-step 25 #0d29e32858b722b0
-step 26 #3e8c35b4fd9c8514
-step 27 #1c49f3e4425965b2
-step 28 #6b9cb98f2a820f66
-step 29 #4c10cdcbb0f6215a
-step 30 #6836fc25a425d675
-step 31 #b9e528c272446a87
-step 32 #d941085b14691294
-step 33 #0363d538fd403422
-step 34 #daa083bd7584a838
-step 35 #1c46e2dc77f88041
-step 36 #55465385032ffdf7
-step 37 #70a0378369b24f0c
-step 38 #d9b9a9d2f1ed19bc
-step 39 #fa54144a9fa8e38c
-step 40 #37e84f6dc505003f
-step 41 #409c43bb68ad84ee
-step 42 #2f0d918aafe18977
-step 43 #3413f4cbd1f50b49
-step 44 #38df31e3d317de1b
-step 45 #a825aaabfcef61d3
-step 46 #caf5e9cc69e2186d
-step 47 #a088fc8d7c679b81
-step 48 #7d6a808849cfdb76
-state #76eab71a9c589265
+create {"finished":false,"deadlock":false} #a2ce39f4c1cf8297
+step 1 #22fe0affb16130c2
+step 2 #524ad48c8e4bc1f7
+step 3 #6fc9b35bda4c46bc
+step 4 #0564c40902d40411
+step 5 #18753325bd669c0c
+step 6 #5c776f159b3cba82
+step 7 #d53ea9b744f41c93
+step 8 #f62170c381c8d533
+step 9 #69f4729f90615933
+step 10 #20f8be95f73c121b
+step 11 #45ab51dac9a14f3b
+step 12 #439ffce8fa5d79fc
+step 13 #50c18bb152c3ade1
+step 14 #0ce2ab066ad99872
+step 15 #b0a945bbccb9f3dc
+step 16 #8aad40f0f7415df0
+step 17 #ef7ae8697d3bf140
+step 18 #a4ff3226a706ec42
+step 19 #d7b9e6f5c0922f13
+step 20 #b2678c036de49bca
+step 21 #10779a4fc13dde3f
+step 22 #d7a9c26cf3e41769
+step 23 #9294cfd602ac01cb
+step 24 #6a9acb339b1ea266
+step 25 #3567f1c3150dd79d
+step 26 #092a8b28fe3cc504
+step 27 #5e2ffc6bf91f69fa
+step 28 #4168de4bc5719124
+step 29 #09013cf60ff2771f
+step 30 #32263f676c4f201b
+step 31 #ac595f6772084fac
+step 32 #bbd7190ef0fb4626
+step 33 #aef06a5036fa9154
+step 34 #f058bfc28d34e804
+step 35 #abd38f4e31a24422
+step 36 #3f56392fe69ca95f
+step 37 #78301e01312ca51a
+step 38 #128ba49fbe2cf48d
+step 39 #90cbf0ed2f63f4c9
+step 40 #6bcdd026ceadc4cc
+step 41 #5d5853f0840b8b8f
+step 42 #6a12099a5c941199
+step 43 #c0df3da1d4adbf64
+step 44 #084db4d7f1d4b947
+step 45 #cb6328e317d071c0
+step 46 #a9236f15011cb27d
+step 47 #274e5878bc2a6d6a
+step 48 #22a0bad7e93dda55
+state #9d827eec15fe58ca
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #e0325349fdee344b
-step 1 #3942358e763c324d
-step 2 #aa168754d1284f9a
-step 3 #cab3f754195ec0e6
-step 4 #99983e73f6e6fe98
-step 5 #894b2fa0c32dae96
-step 6 #72a7585a04b0b701
-step 7 #a2f3c23ed6c49c97
-step 8 #21215a3443f05d1b
-step 9 #c78d30326fe53cf0
-step 10 #f4fdf0ff1fb592e0
-step 11 #d066abfb01d0dea7
-step 12 #9e21638c493ec39a
-step 13 #9c7b0b065fabeead
-step 14 #fc504841b983b6b3
-step 15 #d0840d66c0ef7998
-step 16 #7bc5b16f1a490a1d
-step 17 #000869b2a45d7658
-step 18 #7ffb0c55b962bef0
-step 19 #7778ffe7ed2074eb
-step 20 #25305f8d77d8b7c0
-step 21 #cf080851620aeeca
-step 22 #65db84c196be30d8
-step 23 #9c2d49aa8ce4f36e
-step 24 #0d74cf7014fb2504
-step 25 #0d29e32858b722b0
-step 26 #3e8c35b4fd9c8514
-step 27 #1c49f3e4425965b2
-step 28 #6b9cb98f2a820f66
-step 29 #4c10cdcbb0f6215a
-step 30 #6836fc25a425d675
-step 31 #b9e528c272446a87
-step 32 #d941085b14691294
-step 33 #0363d538fd403422
-step 34 #daa083bd7584a838
-step 35 #1c46e2dc77f88041
-step 36 #55465385032ffdf7
-step 37 #70a0378369b24f0c
-step 38 #d9b9a9d2f1ed19bc
-step 39 #fa54144a9fa8e38c
-step 40 #37e84f6dc505003f
-step 41 #409c43bb68ad84ee
-step 42 #2f0d918aafe18977
-step 43 #3413f4cbd1f50b49
-step 44 #38df31e3d317de1b
-step 45 #a825aaabfcef61d3
-step 46 #caf5e9cc69e2186d
-step 47 #a088fc8d7c679b81
-step 48 #7d6a808849cfdb76
-state #76eab71a9c589265
+create {"finished":false,"deadlock":false} #04a76bc01de32c6f
+step 1 #22fe0affb16130c2
+step 2 #524ad48c8e4bc1f7
+step 3 #6fc9b35bda4c46bc
+step 4 #0564c40902d40411
+step 5 #18753325bd669c0c
+step 6 #5c776f159b3cba82
+step 7 #d53ea9b744f41c93
+step 8 #f62170c381c8d533
+step 9 #69f4729f90615933
+step 10 #20f8be95f73c121b
+step 11 #45ab51dac9a14f3b
+step 12 #439ffce8fa5d79fc
+step 13 #50c18bb152c3ade1
+step 14 #0ce2ab066ad99872
+step 15 #b0a945bbccb9f3dc
+step 16 #8aad40f0f7415df0
+step 17 #ef7ae8697d3bf140
+step 18 #a4ff3226a706ec42
+step 19 #d7b9e6f5c0922f13
+step 20 #b2678c036de49bca
+step 21 #10779a4fc13dde3f
+step 22 #d7a9c26cf3e41769
+step 23 #9294cfd602ac01cb
+step 24 #6a9acb339b1ea266
+step 25 #3567f1c3150dd79d
+step 26 #092a8b28fe3cc504
+step 27 #5e2ffc6bf91f69fa
+step 28 #4168de4bc5719124
+step 29 #09013cf60ff2771f
+step 30 #32263f676c4f201b
+step 31 #ac595f6772084fac
+step 32 #bbd7190ef0fb4626
+step 33 #aef06a5036fa9154
+step 34 #f058bfc28d34e804
+step 35 #abd38f4e31a24422
+step 36 #3f56392fe69ca95f
+step 37 #78301e01312ca51a
+step 38 #128ba49fbe2cf48d
+step 39 #90cbf0ed2f63f4c9
+step 40 #6bcdd026ceadc4cc
+step 41 #5d5853f0840b8b8f
+step 42 #6a12099a5c941199
+step 43 #c0df3da1d4adbf64
+step 44 #084db4d7f1d4b947
+step 45 #cb6328e317d071c0
+step 46 #a9236f15011cb27d
+step 47 #274e5878bc2a6d6a
+step 48 #22a0bad7e93dda55
+state #9d827eec15fe58ca
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #1fbe2fcf1afbef7a
-step 1 DECL Cons: int k = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #e0b9dea0bab7996d
-step 2 ENTER Prod: entra a Buf.enviar | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #63528a631ebbd2df
-step 3 ASSIGN Prod: dato = 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #458e9455ba19c37a
-step 4 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #5cca65036a32560b
-step 5 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #842995c64bf67b99
-step 6 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #eadca955ab5fb44e
-step 7 ASSIGN Prod: i++ => 2 | ASSIGN Cons: suma = 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #c023bf25a5f1dd94
-step 8 BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #75d6a3fee718ccfc
-step 9 ASSIGN Cons: recibidos = 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #d04d9938504763dd
-step 10 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #877665b97169314e
-step 11 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #89e6d43391b095c9
-step 12 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #293cf8ed11f52afc
-step 13 ASSIGN Cons: k++ => 2 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #5f270efab9bf720a
-step 14 BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #a0a44dba82e8e7b1
-step 15 ASSIGN Prod: dato = 2 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #fb33210f3eff5024
-step 16 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #93713f8830223f31
-step 17 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #6e4d8d58daa766d0
-step 18 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #13f27315038eb503
-step 19 ASSIGN Prod: i++ => 3 | ASSIGN Cons: suma = 3 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #7968ea84cb1043e7
-step 20 BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #1959a9fbb62ed662
-step 21 ASSIGN Cons: recibidos = 2 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #9553ed2d4b0bf151
-step 22 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #bad665d5bd9d1a4b
-step 23 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #c9898a94b4550ab7
-step 24 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #e1f4b7f621348a69
-step 25 ASSIGN Cons: k++ => 3 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #303e35b4ac4afa9d
-step 26 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: dato = 3 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #3fae3ccae8d4b515
-step 27 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #23e58582448cd2e0
-step 28 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #d2f6826f5f780178
-step 29 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #0adc1f2b611026f0
-step 30 ASSIGN Cons: suma = 6 | ASSIGN Prod: i++ => 4 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #2dcf1d2ee9c17c11
-step 31 BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #464572eef90d98f3
-step 32 ASSIGN Cons: recibidos = 3 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #d8e606e7433ca75a
-step 33 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #bc6ecd303ea4e29e
-step 34 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #8ed327c59b95f057
-step 35 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #3c4310c39216aa83
-step 36 ASSIGN Prod: dato = 4 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #135a9add49e8c894
-step 37 ASSIGN Cons: k++ => 4 | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #4e242674042f2b06
-step 38 ASSIGN Prod: hay = true | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #b632d34f40bd6a51
-step 39 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #b8dea3f16ff82291
-step 40 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #0cae1312625c0983
-step 41 ASSIGN Cons: suma = 10 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #b414e930792fd5ca
-step 42 ASSIGN Cons: recibidos = 4 | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #54ef40cbf48be711
-step 43 ASSIGN Prod: i++ => 5 | ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #ddf168c51f9fbe0a
-step 44 BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #e2814033ffa62ab7
-step 45 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #e4d9344f718d8093
-step 46 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #37c95f079a8ae1b1
-step 47 ASSIGN Cons: k++ => 5 | ASSIGN Prod: dato = 5 | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #2d1e5005eb5fe2ba
-step 48 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #c48b2462f982a1dc
-step 49 BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #f0ed91cf0f9dae00
-step 50 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #50aeb0e79a5b1d95
-step 51 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #e3765adb5c2c4810
-step 52 ASSIGN Prod: i++ => 6 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #9fa9912ad207120f
-step 53 ASSIGN Cons: suma = 15 | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #7276a798b950c6c5
-step 54 TERMINATED Prod: termina | ASSIGN Cons: recibidos = 5 | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #0952d0e725e39c96
-step 55 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #9ed664766d9ada0e
-step 56 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #ab54442a57696a89
-step 57 RETURN Cons: retorna de Buf.recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #e40f88dc514c76f9
-step 58 ASSIGN Cons: k++ => 6 | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #d83124cb552ad1d6
-step 59 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":59,"waiting":false} #7edbd96ab0852c1e
-state #aa4c5ea12617d056
+create {"finished":false,"deadlock":false} #62258d32b07aeb2d
+step 1 DECL Cons: int k = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #9ab68280db44d03d
+step 2 ENTER Prod: entra a Buf.enviar | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #868dbd966bab0263
+step 3 ASSIGN Prod: dato = 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #305097057a296937
+step 4 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #c6eb46b47c3332a2
+step 5 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #4de2ba5a4552b17d
+step 6 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #f74cc8df524534c2
+step 7 ASSIGN Prod: i++ => 2 | ASSIGN Cons: suma = 1 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #3e76b4a8f544b2b7
+step 8 BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #9dd955584c7a3658
+step 9 ASSIGN Cons: recibidos = 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #5910c8c63b96825d
+step 10 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #9864633662c1fe2c
+step 11 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #71f7af40623041cc
+step 12 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #d0886b1c6a84f148
+step 13 ASSIGN Cons: k++ => 2 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #786618be0c3222eb
+step 14 BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #4012409bcfc67285
+step 15 ASSIGN Prod: dato = 2 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #4c73b252aae2ec04
+step 16 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #316b55951f1e9eaf
+step 17 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #c76ffc603e05889a
+step 18 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #d3fa9e4ec125147b
+step 19 ASSIGN Prod: i++ => 3 | ASSIGN Cons: suma = 3 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #095a0892651b8234
+step 20 BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #32a6fafdc3dfa47b
+step 21 ASSIGN Cons: recibidos = 2 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #4dfebc1ec7c2dec2
+step 22 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #16d5986ded451eec
+step 23 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #83b6071a09a37e04
+step 24 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #55c285e4f66e6f58
+step 25 ASSIGN Cons: k++ => 3 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #21ac7f923166ed7e
+step 26 BLOCKED Cons: espera para entrar a Buf.recibir | ASSIGN Prod: dato = 3 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #649ee0951ba441fd
+step 27 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #a2aa1bd778da706f
+step 28 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #32cbbed814d4a90c
+step 29 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #4e48361ec5bfa1c2
+step 30 ASSIGN Cons: suma = 6 | ASSIGN Prod: i++ => 4 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #16469382b0654ae0
+step 31 BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #a8437b383c56ed6c
+step 32 ASSIGN Cons: recibidos = 3 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #4e736d31340bc852
+step 33 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #aaf0bfcdacaf923c
+step 34 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #45401723caa12ea1
+step 35 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #643e46ee60115d6a
+step 36 ASSIGN Prod: dato = 4 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #09549eebffe8380e
+step 37 ASSIGN Cons: k++ => 4 | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #9b608964721188e9
+step 38 ASSIGN Prod: hay = true | BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #31bee57461725fdf
+step 39 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #e4d6b51f8db5700d
+step 40 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #147f83e4fb678a69
+step 41 ASSIGN Cons: suma = 10 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #e60e847657971317
+step 42 ASSIGN Cons: recibidos = 4 | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #76f597bec898c275
+step 43 ASSIGN Prod: i++ => 5 | ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #dd4b9cf0d47ed6e7
+step 44 BLOCKED Prod: espera para entrar a Buf.enviar | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #c9f81d2b96f3eb06
+step 45 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #efb54326956da176
+step 46 RETURN Cons: retorna de Buf.recibir, libera el monitor | ENTER Prod: entra a Buf.enviar | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #f55b95680afc0465
+step 47 ASSIGN Cons: k++ => 5 | ASSIGN Prod: dato = 5 | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #ea6cb767a961d6cc
+step 48 ASSIGN Prod: hay = true | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #01b2fcd639d10bf3
+step 49 BLOCKED Cons: espera para entrar a Buf.recibir | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #940c12825eebc33c
+step 50 SIGNAL Prod: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #216e654516f0169d
+step 51 RETURN Prod: retorna de Buf.enviar, libera el monitor | ENTER Cons: entra a Buf.recibir | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #042eadfe81915869
+step 52 ASSIGN Prod: i++ => 6 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #3f98bcd4f6fbbaa1
+step 53 ASSIGN Cons: suma = 15 | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #5ba2fa9b64d2700e
+step 54 TERMINATED Prod: termina | ASSIGN Cons: recibidos = 5 | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #eb0368a19279d30f
+step 55 ASSIGN Cons: hay = false | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #77a66eb19cc65d21
+step 56 SIGNAL Cons: signal(p) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #207233c4b5390b6b
+step 57 RETURN Cons: retorna de Buf.recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #33ded7abb2cf8f81
+step 58 ASSIGN Cons: k++ => 6 | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #a166ab0a6d798f1b
+step 59 TERMINATED Cons: termina | {"finished":true,"deadlock":false,"instant":59,"waiting":false} #c0aa27ec2b4f9f91
+state #eb110d1911ceafa1

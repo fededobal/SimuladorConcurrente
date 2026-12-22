@@ -1,671 +1,671 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #c7cb4ee5ffbae756
-step 1 DECL Consumidor[1]: int dato = 0 | ENTER Productor[0]: entra a Buffer_Limitado.depositar | BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #f9a0a4a108bb3e96
-step 2 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | DECL Consumidor[0]: int dato = 0 | ASSIGN Productor[0]: buf[0] = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #8672b02aaed0e274
-step 3 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #50d1962b6bd8c6b3
-step 4 ASSIGN Productor[0]: libre = 1 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #50eb158f412fb3a2
-step 5 ASSIGN Productor[0]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #1bdadf1881f2c707
-step 6 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #f335bef16642fb32
-step 7 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #2627bcf68e0b8dfe
-step 8 ASSIGN Productor[0]: i++ => 2 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #a77f5982d14ddac7
-step 9 ASSIGN Consumidor[0]: resultado = 1 | BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #79476a84d552fd8d
-step 10 ASSIGN Consumidor[0]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #ffe9c99ca27adc05
-step 11 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #043c8e03a035eac9
-step 12 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #dc2e8f8b6b4f1a10
-step 13 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #a81472b43558277d
-step 14 ASSIGN Productor[0]: buf[1] = 2 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #106e40bd9368f5da
-step 15 ASSIGN Productor[0]: libre = 2 | WRITE Consumidor[0]: write(Consumidor 0: retiré 1) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #a68c1dc2fe8b1613
-step 16 ASSIGN Consumidor[0]: for#2++ => 2 | ASSIGN Productor[0]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #a6cc1778b43e6ff1
-step 17 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #a861fc266b2b0341
-step 18 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #b84f65ea8d6c8051
-step 19 ASSIGN Productor[0]: i++ => 3 | ASSIGN Consumidor[1]: resultado = 2 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #bfee29e94e3c8a8f
-step 20 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #a8902ee1e5510625
-step 21 ASSIGN Consumidor[1]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #21dfe194e5e9a591
-step 22 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #43fee601d11e944b
-step 23 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #4c39e56aa9c02d1e
-step 24 ASSIGN Productor[1]: buf[2] = 11 | WRITE Consumidor[1]: write(Consumidor 1: retiré 2) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #8e17a1c32a1e1b09
-step 25 ASSIGN Consumidor[1]: for#2++ => 2 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #cbc0bb7c43358f49
-step 26 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | ASSIGN Productor[1]: libre = 0 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #111120560a5f7ca7
-step 27 ASSIGN Productor[1]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #0e3e21b711c9ebc5
-step 28 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #d52c0d0286794e34
-step 29 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #468bcd5b2636820f
-step 30 ASSIGN Consumidor[1]: resultado = 11 | ASSIGN Productor[1]: i++ => 2 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #dd9cdda27bb1a3c7
-step 31 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: ocupado = 0 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #2ed6f9a10563fbb0
-step 32 ASSIGN Consumidor[1]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #7f0273578f62d4dd
-step 33 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #7f418a1420c2deea
-step 34 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #2d01b41a88b85ce8
-step 35 WAIT Consumidor[0]: wait(not_vacio) - libera el monitor y se demora | ENTER Productor[1]: entra a Buffer_Limitado.depositar | WRITE Consumidor[1]: write(Consumidor 1: retiré 11) | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #9f4daaa60f7aaf5f
-step 36 ASSIGN Productor[1]: buf[0] = 12 | ASSIGN Consumidor[1]: for#2++ => 3 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #717696509636f007
-step 37 ASSIGN Productor[1]: libre = 1 | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #7597a22a3e1fdbc1
-step 38 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | ASSIGN Productor[1]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #f4ccebb316aa34bd
-step 39 SIGNAL Productor[1]: signal(not_vacio) - despierta a Consumidor[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #7c39acca2cf89710
-step 40 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #8f07397d913f3b25
-step 41 ASSIGN Productor[0]: buf[1] = 3 | ASSIGN Productor[1]: i++ => 3 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #a51f485938d10596
-step 42 ASSIGN Productor[0]: libre = 2 | BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #e931368dd46d62f1
-step 43 ASSIGN Productor[0]: cantidad++ => 2 | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #a3800afc12873da9
-step 44 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #e4520149399c07ee
-step 45 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #986b93a02eeda78f
-step 46 ASSIGN Productor[0]: i++ => 4 | ASSIGN Productor[1]: buf[2] = 13 | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #b66289e70cd4cd46
-step 47 ASSIGN Productor[1]: libre = 0 | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #028a925afed7cf40
-step 48 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #d2e9ba37c5bdfe1f
-step 49 ASSIGN Productor[1]: cantidad++ => 3 | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #df27f15d4ff7fe05
-step 50 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #a4b364ef98d8da30
-step 51 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #a9c25266a9e52bbb
-step 52 ASSIGN Productor[1]: i++ => 4 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #85a907b705fbd749
-step 53 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: resultado = 12 | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #f5d6a962a080ee1f
-step 54 ASSIGN Consumidor[1]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #ab09db73cdacf0ca
-step 55 ASSIGN Consumidor[1]: cantidad-- => 2 | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #7d3940b77824ba63
-step 56 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #c9785ee1a53e234b
-step 57 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #72638700515a587d
-step 58 WRITE Consumidor[1]: write(Consumidor 1: retiré 12) | ASSIGN Productor[1]: buf[0] = 14 | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #705bb22c1ab6f0b7
-step 59 ASSIGN Consumidor[1]: for#2++ => 4 | ASSIGN Productor[1]: libre = 1 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #f9b557a8216bf127
-step 60 ASSIGN Productor[1]: cantidad++ => 3 | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #d834196c10daef57
-step 61 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #80012f6f20493b19
-step 62 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | REENTER Consumidor[0]: reingresa a Buffer_Limitado | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #cfec263541318909
-step 63 ASSIGN Consumidor[0]: resultado = 3 | ASSIGN Productor[1]: i++ => 5 | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #2f673e60202a492b
-step 64 TERMINATED Productor[1]: termina | ASSIGN Consumidor[0]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #558c2f957b27f37c
-step 65 ASSIGN Consumidor[0]: cantidad-- => 2 | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #fa44d774a166b5ff
-step 66 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #12eb026034d60e92
-step 67 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #8fb7aaa59e9edd33
-step 68 WRITE Consumidor[0]: write(Consumidor 0: retiré 3) | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #89ed156c8bdab69c
-step 69 ASSIGN Consumidor[0]: for#2++ => 3 | ASSIGN Productor[0]: buf[1] = 4 | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #33fdfcd63d3bfe2c
-step 70 ASSIGN Productor[0]: libre = 2 | BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #0772608f5b635987
-step 71 ASSIGN Productor[0]: cantidad++ => 3 | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #e2722763156b0d4d
-step 72 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #fc22658cfeb084b5
-step 73 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #12c5b56e3fa56f5c
-step 74 ASSIGN Productor[0]: i++ => 5 | ASSIGN Consumidor[0]: resultado = 13 | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #17dddbe1545a5d6c
-step 75 TERMINATED Productor[0]: termina | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #e8e6fdde85692790
-step 76 ASSIGN Consumidor[0]: ocupado = 0 | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #9ae7c58e0484d8c2
-step 77 ASSIGN Consumidor[0]: cantidad-- => 2 | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #0ebb5c5d8fadc8c7
-step 78 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #238179901ce28594
-step 79 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #9ac1bb0316d3779d
-step 80 WRITE Consumidor[0]: write(Consumidor 0: retiré 13) | ASSIGN Consumidor[1]: resultado = 14 | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #27fd54d3deb58a0d
-step 81 ASSIGN Consumidor[0]: for#2++ => 4 | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #6fe071d3012274b9
-step 82 ASSIGN Consumidor[1]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #238afe60f93106e2
-step 83 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #9f3ce3ed675d8825
-step 84 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":84,"waiting":false} #9e2cf61f1eb23f99
-step 85 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":85,"waiting":false} #579d1af8ca0cca5d
-step 86 ASSIGN Consumidor[0]: resultado = 4 | {"finished":false,"deadlock":false,"instant":86,"waiting":false} #d23574c230d4fc03
-step 87 WRITE Consumidor[1]: write(Consumidor 1: retiré 14) | {"finished":false,"deadlock":false,"instant":87,"waiting":false} #53610f42dac31384
-step 88 ASSIGN Consumidor[1]: for#2++ => 5 | ASSIGN Consumidor[0]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":88,"waiting":false} #df107b1eec6ad510
-step 89 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":89,"waiting":false} #876154e48410c12f
-step 90 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":90,"waiting":false} #b20e9eda36e84494
-step 91 TERMINATED Consumidor[1]: termina | RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | {"finished":false,"deadlock":false,"instant":91,"waiting":false} #8cb32160c9e8bb65
-step 92 WRITE Consumidor[0]: write(Consumidor 0: retiré 4) | {"finished":false,"deadlock":false,"instant":92,"waiting":false} #292321054a74540e
-step 93 ASSIGN Consumidor[0]: for#2++ => 5 | {"finished":false,"deadlock":false,"instant":93,"waiting":false} #4e497f08f6b3f428
-step 94 TERMINATED Consumidor[0]: termina | {"finished":true,"deadlock":false,"instant":94,"waiting":false} #d30a4586049f1bfd
-state #ccc6a800145f40fe
+create {"finished":false,"deadlock":false} #3a282f3f18a46ba7
+step 1 DECL Consumidor[1]: int dato = 0 | ENTER Productor[0]: entra a Buffer_Limitado.depositar | BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #1e437adc6f304279
+step 2 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | DECL Consumidor[0]: int dato = 0 | ASSIGN Productor[0]: buf[0] = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #91725b174e3805ae
+step 3 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #eb9ead02e78afe8c
+step 4 ASSIGN Productor[0]: libre = 1 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #dd4ba6c5b0b34ab2
+step 5 ASSIGN Productor[0]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #c2d83c13a4aee1d8
+step 6 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #454f95053fd78c48
+step 7 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #39e568241a8bdd82
+step 8 ASSIGN Productor[0]: i++ => 2 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #1c7c37a827250f60
+step 9 ASSIGN Consumidor[0]: resultado = 1 | BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #aea5a9a9eb6ae70d
+step 10 ASSIGN Consumidor[0]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #49a6e21c527c8bf5
+step 11 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #e68cc589bb116963
+step 12 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #e162c31ea14d4744
+step 13 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #977b68397b589b6f
+step 14 ASSIGN Productor[0]: buf[1] = 2 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #9da7125f480ea7b9
+step 15 ASSIGN Productor[0]: libre = 2 | WRITE Consumidor[0]: write(Consumidor 0: retiré 1) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #38828be1197a12f4
+step 16 ASSIGN Consumidor[0]: for#2++ => 2 | ASSIGN Productor[0]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #e16ea427a1e7e41f
+step 17 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #f1ec19a45b73fc5b
+step 18 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #6d7e95bc9c1dc7b2
+step 19 ASSIGN Productor[0]: i++ => 3 | ASSIGN Consumidor[1]: resultado = 2 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #7af7c9e87f69acd2
+step 20 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #223348792e91cf45
+step 21 ASSIGN Consumidor[1]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #d4df1c719cefe4ec
+step 22 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #3b4094945c28e198
+step 23 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #a47af37a3efb38f8
+step 24 ASSIGN Productor[1]: buf[2] = 11 | WRITE Consumidor[1]: write(Consumidor 1: retiré 2) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #363a959aa814c994
+step 25 ASSIGN Consumidor[1]: for#2++ => 2 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #6e78baf8a011a3d3
+step 26 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | ASSIGN Productor[1]: libre = 0 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #93db8daf1bed0790
+step 27 ASSIGN Productor[1]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #be40498811f29fb0
+step 28 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #bcf4ea99f30cb400
+step 29 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #6597577657163743
+step 30 ASSIGN Consumidor[1]: resultado = 11 | ASSIGN Productor[1]: i++ => 2 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #ace4e40530bde0bc
+step 31 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: ocupado = 0 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #f14a616c3827d624
+step 32 ASSIGN Consumidor[1]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #36f9a4f2cbd4a6ce
+step 33 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #630a5060dab2396d
+step 34 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #d50a07ed243de751
+step 35 WAIT Consumidor[0]: wait(not_vacio) - libera el monitor y se demora | ENTER Productor[1]: entra a Buffer_Limitado.depositar | WRITE Consumidor[1]: write(Consumidor 1: retiré 11) | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #6e26bec0cd880a6c
+step 36 ASSIGN Productor[1]: buf[0] = 12 | ASSIGN Consumidor[1]: for#2++ => 3 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #169c6c25ace21fa7
+step 37 ASSIGN Productor[1]: libre = 1 | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #f401470734e91b10
+step 38 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | ASSIGN Productor[1]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #d518207a55d2ecff
+step 39 SIGNAL Productor[1]: signal(not_vacio) - despierta a Consumidor[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #4f8ed772739ceddb
+step 40 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #5aad3566d9d5f316
+step 41 ASSIGN Productor[0]: buf[1] = 3 | ASSIGN Productor[1]: i++ => 3 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #8320087501ff15e3
+step 42 ASSIGN Productor[0]: libre = 2 | BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #e26a9663f5c054ab
+step 43 ASSIGN Productor[0]: cantidad++ => 2 | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #5e83710d29737189
+step 44 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #d8118f6ad6b4ca9d
+step 45 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #c4688e9329392b6e
+step 46 ASSIGN Productor[0]: i++ => 4 | ASSIGN Productor[1]: buf[2] = 13 | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #078214ec9b8755c5
+step 47 ASSIGN Productor[1]: libre = 0 | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #ee026597f6e6b673
+step 48 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #186c9cb733694226
+step 49 ASSIGN Productor[1]: cantidad++ => 3 | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #8e3dcc41c7387ed5
+step 50 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #0f91aca2d78685c8
+step 51 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #05c63bce8b81ae50
+step 52 ASSIGN Productor[1]: i++ => 4 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #42b0a115f472b79a
+step 53 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: resultado = 12 | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #e101bb968e3e67c7
+step 54 ASSIGN Consumidor[1]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #4486af5ee87e91db
+step 55 ASSIGN Consumidor[1]: cantidad-- => 2 | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #52d8b334124f24db
+step 56 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #70a31105ca3d85fa
+step 57 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #c613966fed112eda
+step 58 WRITE Consumidor[1]: write(Consumidor 1: retiré 12) | ASSIGN Productor[1]: buf[0] = 14 | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #fba1414a91466d0a
+step 59 ASSIGN Consumidor[1]: for#2++ => 4 | ASSIGN Productor[1]: libre = 1 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #2c41b2114aa3db7e
+step 60 ASSIGN Productor[1]: cantidad++ => 3 | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #47051f45eca92237
+step 61 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #17f961f8dfad27a6
+step 62 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | REENTER Consumidor[0]: reingresa a Buffer_Limitado | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #60d0901c47f3b6a9
+step 63 ASSIGN Consumidor[0]: resultado = 3 | ASSIGN Productor[1]: i++ => 5 | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #6d762ed43ea5c533
+step 64 TERMINATED Productor[1]: termina | ASSIGN Consumidor[0]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #04e91c3c04f548e7
+step 65 ASSIGN Consumidor[0]: cantidad-- => 2 | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #1cf9e408483833c0
+step 66 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #584b5d5da8aba9f7
+step 67 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #e85442fbb5685065
+step 68 WRITE Consumidor[0]: write(Consumidor 0: retiré 3) | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #95ec535bc1b1a6c1
+step 69 ASSIGN Consumidor[0]: for#2++ => 3 | ASSIGN Productor[0]: buf[1] = 4 | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #fb4022c05079c728
+step 70 ASSIGN Productor[0]: libre = 2 | BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #3129881067d36f57
+step 71 ASSIGN Productor[0]: cantidad++ => 3 | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #3cf0830e54407ac6
+step 72 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #7f3b3b8a9f40db44
+step 73 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #08a580418a1d5597
+step 74 ASSIGN Productor[0]: i++ => 5 | ASSIGN Consumidor[0]: resultado = 13 | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #98e43c60cf1a1c42
+step 75 TERMINATED Productor[0]: termina | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #cad3711540c8eed5
+step 76 ASSIGN Consumidor[0]: ocupado = 0 | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #213f6ed187de4e9d
+step 77 ASSIGN Consumidor[0]: cantidad-- => 2 | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #cb591d310adf68a2
+step 78 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #4e9c0ab059b021c1
+step 79 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #aee07526e379edaa
+step 80 WRITE Consumidor[0]: write(Consumidor 0: retiré 13) | ASSIGN Consumidor[1]: resultado = 14 | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #d579e1b023e3da76
+step 81 ASSIGN Consumidor[0]: for#2++ => 4 | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #dfc666608763dc3b
+step 82 ASSIGN Consumidor[1]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #68178d356b2288f0
+step 83 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #79167d959dd70ba6
+step 84 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":84,"waiting":false} #295136c423df5e63
+step 85 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":85,"waiting":false} #15994e30d03429f5
+step 86 ASSIGN Consumidor[0]: resultado = 4 | {"finished":false,"deadlock":false,"instant":86,"waiting":false} #7d09ac23c2fd6346
+step 87 WRITE Consumidor[1]: write(Consumidor 1: retiré 14) | {"finished":false,"deadlock":false,"instant":87,"waiting":false} #2f1669fbdbb981a4
+step 88 ASSIGN Consumidor[1]: for#2++ => 5 | ASSIGN Consumidor[0]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":88,"waiting":false} #f22b49079d221029
+step 89 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":89,"waiting":false} #3cf466b1d0fa3477
+step 90 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":90,"waiting":false} #cf1646f84fa6e134
+step 91 TERMINATED Consumidor[1]: termina | RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | {"finished":false,"deadlock":false,"instant":91,"waiting":false} #63e2772af314121c
+step 92 WRITE Consumidor[0]: write(Consumidor 0: retiré 4) | {"finished":false,"deadlock":false,"instant":92,"waiting":false} #819e2418313afca0
+step 93 ASSIGN Consumidor[0]: for#2++ => 5 | {"finished":false,"deadlock":false,"instant":93,"waiting":false} #83440f48edb476be
+step 94 TERMINATED Consumidor[0]: termina | {"finished":true,"deadlock":false,"instant":94,"waiting":false} #75d0ccdced56a684
+state #c617ec83b1a24f8f
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #635835cdafd61337
-step 1 #c64c940cc50f7c73
-step 2 #2825986aa4c40360
-step 3 #884c81f4e22843f9
-step 4 #6bd4d5dc042b52b2
-step 5 #f5bf948740adb825
-step 6 #ab82050cb5218767
-step 7 #4910010cc23d7ed8
-step 8 #7b730078f5b6a4af
-step 9 #9925c36edbbcef80
-step 10 #d7763ea5f751fe21
-step 11 #7f6808f7a0ca9f75
-step 12 #43ccce923a91831d
-step 13 #10f28a4c0b033794
-step 14 #20db8e3b2d4f6f7f
-step 15 #0e31d27efcc8d005
-step 16 #202b261bb519bfc2
-step 17 #e95360063db95b5a
-step 18 #18557419ec4e1bb2
-step 19 #e3a8cc2d467cf6c0
-step 20 #089e19bc229f6a88
-step 21 #8545dfe1de108615
-step 22 #b855c9a4e1bf8ef1
-step 23 #d8ea70c9839cb80e
-step 24 #42a9ca4bfbf43314
-step 25 #9f3a6ce5da5cdc29
-step 26 #86f3c5bf29d5a280
-step 27 #2513fe9ea5ba7cad
-step 28 #2a0338790fb385a3
-step 29 #11597d79f7a9f83f
-step 30 #12c6aae28dee0a38
-step 31 #2f63613576141c37
-step 32 #a61517c34a79ca73
-step 33 #c71a3f66516c7c5e
-step 34 #eb20d381cff89250
-step 35 #4996eb1ad9929c21
-step 36 #44a06422368a6e52
-step 37 #ff4e8e3db7e586d2
-step 38 #311c512713cdbf7e
-step 39 #a46ce1e45c49c5a4
-step 40 #fb62d7e1178c3b2d
-step 41 #c9356c68e31795fc
-step 42 #5fff674a4f80ffef
-step 43 #2884c74602b06375
-step 44 #e03c1442b069c266
-step 45 #3a66eb149f0de6a2
-step 46 #53bb2acc0daa23d1
-step 47 #721f7a9ef4eae11f
-step 48 #835de4d496e851c1
-step 49 #1e422ed2a9695831
-step 50 #e461d8bd5f41ec27
-step 51 #b4b8c4a0001cd3ff
-step 52 #fe07da25e3b56b98
-step 53 #fba61559cb67127c
-step 54 #8a5aeef4cedfe2c2
-step 55 #ddea7faa3226ba18
-step 56 #24ef3d11ab06bc8d
-step 57 #3adadaf2aab72e84
-step 58 #05a9043d1c6070d0
-step 59 #6dd9c4ea4e8c37d2
-step 60 #26b7289505a4c4c8
-step 61 #3dca1047f3b8b9ba
-step 62 #0a3a4e1114442df4
-step 63 #b45d256ad4407cab
-step 64 #e516a31723b87f2a
-step 65 #4a860489f65ad0e4
-step 66 #eba72272911f9e4d
-step 67 #1c4e96a5214ab1dc
-step 68 #4ce2ced19786ef78
-step 69 #b79d86339f45c503
-step 70 #613822eab50038cd
-step 71 #60e46a54d1dd898c
-step 72 #8643726bdf6a77b2
-step 73 #914b3b1b1f2855e3
-step 74 #5fab1867e38d127e
-step 75 #4ccfda3cc630a19a
-step 76 #71b0b8a883d38d29
-step 77 #1f38efaf257dc1a7
-step 78 #450d6af58db29b08
-step 79 #c372713f037a2680
-step 80 #df572fee284395a9
-step 81 #ad1c1048b9d27f9f
-step 82 #0029a9e6780b6268
-step 83 #a7dce0ae1e48a510
-step 84 #5f6331a02306e4df
-step 85 #f90002d1f7974d08
-step 86 #e6fe07b8f9f35248
-step 87 #552834617d0f03b9
-step 88 #2a247d9038b9051d
-step 89 #136cfdf23bc66bec
-step 90 #dc813201c0e9891c
-step 91 #d7fb560a3a849778
-step 92 #8b7fa6e14d55e0df
-step 93 #b937492f83904483
-step 94 #3095f74e48162ac5
-step 95 #495247e8035b6569
-step 96 #cda512324a0111d4
-state #074be745cb8e0c01
+create {"finished":false,"deadlock":false} #33571da052509cab
+step 1 #8c71a2c94a78a86c
+step 2 #a32f279f21773a6e
+step 3 #70c6e820979a1644
+step 4 #e78a6dda300da167
+step 5 #901aeba48230c3af
+step 6 #588d15d0eed3234e
+step 7 #b747fb28b4d6b08c
+step 8 #6451f45a6aca86f4
+step 9 #21f2049027d9a851
+step 10 #a20eed3e164e0132
+step 11 #5f94dc63222e3c4b
+step 12 #0b0bb44e1c04d15b
+step 13 #d1450dcde653f683
+step 14 #59bacca0375d9ed8
+step 15 #e7d244ef239a7733
+step 16 #c781913d21b098be
+step 17 #47d6e161a839dbcb
+step 18 #fdfcd2fb3f2c1f99
+step 19 #6cd21f8bf247a585
+step 20 #d5224f97a10442cd
+step 21 #0796c6779ff515b1
+step 22 #bf42f0b93ff0f075
+step 23 #6e9217aac87a4523
+step 24 #fddf3d6c3697c361
+step 25 #9587c64dbbda4e5e
+step 26 #96fba4bed06f1cbf
+step 27 #7b611f1b38685b76
+step 28 #8d92c80ce1bd6504
+step 29 #d77feecbc6a36294
+step 30 #caa74ec6b52c59b9
+step 31 #647b15a06b5cf4ec
+step 32 #212cd0085fcdce24
+step 33 #34e41d8f0724b3fc
+step 34 #3ec70963084e515b
+step 35 #adfd0b0f657ae168
+step 36 #a4fa21014da7b86b
+step 37 #0bdda5ff1f807578
+step 38 #692bbc1b96564822
+step 39 #61e1f01f1ee9fb01
+step 40 #175c38558abdf01a
+step 41 #51db952a10d828bc
+step 42 #aa941aea99d5c8d5
+step 43 #071f8a1084cd7655
+step 44 #00fdbe2d2945ab0e
+step 45 #ee7cc7b7ec870e7b
+step 46 #6d4fd77d27a39bfe
+step 47 #bd2ee9d3fb5abe86
+step 48 #20399ba1c3d1275d
+step 49 #d02bd1419f9462ba
+step 50 #1d7bc36ffb40b3c5
+step 51 #346628e84b8361bb
+step 52 #1b8c9a127c4e9d68
+step 53 #01d94cf07d7cd624
+step 54 #b1dfcfb1c8066715
+step 55 #18173fcd42e84a4e
+step 56 #41e8ee0754afa11c
+step 57 #22d88cf1f1c2760c
+step 58 #7d975834ff749d36
+step 59 #e536d0c102d36f19
+step 60 #62e60436f0589ba7
+step 61 #125643fdc55af9d0
+step 62 #1fa28a4322e651d5
+step 63 #30177986be66b2bc
+step 64 #57251900bc8ae73b
+step 65 #5af57dd83baad4ce
+step 66 #488160a76ee96ffa
+step 67 #d8445db8a8c2c212
+step 68 #4efcfa534617691e
+step 69 #953cba8d8a8ed211
+step 70 #e850b5c7e44044c0
+step 71 #e561fb12b313d4cd
+step 72 #37b3bb33ae24dfd4
+step 73 #ad7ac510c244aa79
+step 74 #eecb582bc6ec108e
+step 75 #41d172e097a6d8c9
+step 76 #4ec56f5973102ce9
+step 77 #b47e090b8057697d
+step 78 #58865aab5becceb8
+step 79 #a93af8318bb6aaf5
+step 80 #2d334e5830d001fe
+step 81 #7eb1c58454d05221
+step 82 #cdc66e71faeeeb53
+step 83 #7290153bab8ac190
+step 84 #028817dcf64c5385
+step 85 #5e2991b0f72941d6
+step 86 #4016bf19a7f37bcd
+step 87 #7cc36c040b7baeeb
+step 88 #2db0af5b8012efc3
+step 89 #c60adee1158fa2d1
+step 90 #52264e0460fb72d3
+step 91 #0df9ecaea6a7ad39
+step 92 #f8a6a643738830ab
+step 93 #8a259e6cf86b9492
+step 94 #9744c0fda861d9f9
+step 95 #9bd991e5be5c3f65
+step 96 #b61cf39e0f72f2f3
+state #a6262c77cb975093
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #7eddaeb4c0e3435a
-step 1 #dd3e04802b48329c
-step 2 #49173e59b291d5bc
-step 3 #c7760d6835688905
-step 4 #8e34f768c58669b4
-step 5 #f5bf948740adb825
-step 6 #159a216b418f2b60
-step 7 #54b7ba57fc38b07f
-step 8 #6792ca24d734ba43
-step 9 #0302b7bad8a229a9
-step 10 #7306201af1f2c68f
-step 11 #d5d4d48a6c4aab12
-step 12 #e7a74da1687b0a5d
-step 13 #bbce0ea65742bb38
-step 14 #d40d9ed69abe40b6
-step 15 #a6301df4b67934de
-step 16 #bb94a0c118ad56e8
-step 17 #c640a259c490fa6f
-step 18 #20ea326becbf6d1a
-step 19 #3fb4f023041c4160
-step 20 #bb50f601d7a6e337
-step 21 #ea7a864a84b97296
-step 22 #c5fd9a6602eb3ddf
-step 23 #1e9b8f5d557bc923
-step 24 #3c4ab1f9b493bf50
-step 25 #91f6392cf2af10c2
-step 26 #b6c03a036ee0898a
-step 27 #71978dac1cc04873
-step 28 #13cecf73c0d510b1
-step 29 #1a37b7a2a26c0bd1
-step 30 #90f8002ff1f6629c
-step 31 #56bbee6b988205a4
-step 32 #fb0564f3e4391024
-step 33 #eb8495f8d0549705
-step 34 #7594e176fd947bfe
-step 35 #785d33882b2833f7
-step 36 #b322e4ee56e6c9ef
-step 37 #d61b1891eb4cd81d
-step 38 #f0db6ff987c769fa
-step 39 #2b2e66d46b05a505
-step 40 #4d85593c210cb397
-step 41 #4811b9824d04e183
-step 42 #b186b4e1a7cead68
-step 43 #300a474d2ecd18ee
-step 44 #2cf59943980baa2e
-step 45 #e6c58bb1eef1ae1c
-step 46 #ccc31e9846a58eb2
-step 47 #286b92a40a0574b1
-step 48 #f3aec668817307a6
-step 49 #259ac0deb6e22173
-step 50 #0f7a6c80838fba9c
-step 51 #301711d731f4337e
-step 52 #cffc433366fe46fd
-step 53 #9e0c8fc4a0cf3af7
-step 54 #b9be690a611afa14
-step 55 #1c7e08fe76b92640
-step 56 #52a11a5b694a2ce6
-step 57 #cc1d5052f71e8e25
-step 58 #f059335bdd95deb8
-step 59 #df7cc64406508b03
-step 60 #0b4f9c7494f89f4b
-step 61 #a81a403e7430eae3
-step 62 #ee3f525cafd8aa46
-step 63 #6f5580a9bf10982f
-step 64 #1cbcf43d882fe0e5
-step 65 #79a7714a25d0632c
-step 66 #8db72b7e757a8ed3
-step 67 #b9d0f6e58905956f
-step 68 #4021733c9bfffdb1
-step 69 #770f1886a9339ff8
-step 70 #6b0e6d35c73c7605
-step 71 #05bf3acd54f129d2
-step 72 #042fc627a128d506
-step 73 #f9bd77c1881e505c
-step 74 #8d931931585a1945
-step 75 #ad11870ac768f417
-step 76 #8c98372755ac7945
-step 77 #4242045ee2b3e687
-step 78 #ef51fd0daba07515
-step 79 #7df5012f4e05c1c2
-step 80 #c586a5a0a791aa3d
-step 81 #c5f77dc9298594ca
-step 82 #a8e98e266c0d8fe3
-step 83 #b95eb9574a8dfb08
-step 84 #33739edc43e8d468
-step 85 #8c6a243d561b816e
-step 86 #4dfb87c7c5505ae9
-step 87 #a9ea4ff5d00db08e
-step 88 #bdd3d450fdf13217
-step 89 #e2219c215db4e45c
-step 90 #546a068c7c7e7d4b
-step 91 #e0f3941b295dcdec
-step 92 #214cb48d6af880cc
-state #5b26161ed1051dae
+create {"finished":false,"deadlock":false} #aa767c05d584de38
+step 1 #6f86d0d58f075417
+step 2 #b837e8e2a2b7a042
+step 3 #48f3873905fd213c
+step 4 #34f62bc5c8898509
+step 5 #901aeba48230c3af
+step 6 #3d6aca11353d4112
+step 7 #42345fc44d1a2edb
+step 8 #f301ae015c737e77
+step 9 #66d5f5e1ec2ba165
+step 10 #aab681ba9dd4a7b8
+step 11 #ebb99f7aba6a5a15
+step 12 #dc2f6d54db5973a4
+step 13 #058af6bfab100aec
+step 14 #5bb2bb56c97041d8
+step 15 #eca60eb51a7a7189
+step 16 #42bb87965594d272
+step 17 #b947b03fb6ea4b52
+step 18 #36d20f326f49f902
+step 19 #62f25a9d9c43b1bc
+step 20 #054add545558b649
+step 21 #7966dddec4796956
+step 22 #8a9db02a85b654cd
+step 23 #0f034dfedf5629e9
+step 24 #cfd6dbf490467be1
+step 25 #e1d5e6d7f33e97d4
+step 26 #d89f29c92704b6ab
+step 27 #0b9b7be14d820891
+step 28 #36202564f1bb2c14
+step 29 #185c29f623680d6f
+step 30 #cdf77774365e39fa
+step 31 #b5de5952a7665621
+step 32 #5b77a4509a425be5
+step 33 #aac11eb7a16f6f90
+step 34 #1d631a0d978e09fd
+step 35 #c0fede93539b4754
+step 36 #555e97576a847429
+step 37 #b86a930d3dffde97
+step 38 #5e89c3743e04f931
+step 39 #b78480d2f29ae59d
+step 40 #15c206fabe22b749
+step 41 #ea9040e800f46c25
+step 42 #8b57773e8a6d8f3e
+step 43 #7d608b72e64a65e0
+step 44 #00dc6b252a99edba
+step 45 #c5f84c04a262ac5e
+step 46 #31f280fc11ea1980
+step 47 #5ac0dc455a0710fa
+step 48 #ec49f5f74e4119cd
+step 49 #d82d802b8c9a93dc
+step 50 #40295b11fce950fa
+step 51 #f7288e55d52fccb9
+step 52 #74161f1ccb1aec36
+step 53 #422a18b99ad65dfd
+step 54 #3d115d40df69198f
+step 55 #b1d607f08e7ac374
+step 56 #1ddf0da6e28b8cb9
+step 57 #91cf2dac0039cf61
+step 58 #4d8ce88fa5cd0633
+step 59 #b5e837514f2bbb33
+step 60 #2982804d0f64243b
+step 61 #65938274f548dc5b
+step 62 #1c20850fcc066b93
+step 63 #9e17470f93034e22
+step 64 #ec5db8ee4fadd7f3
+step 65 #565d656c65bbe9cf
+step 66 #9dfb5027dcbb3cc6
+step 67 #7fae7d4a4cfe9a94
+step 68 #fe7cc89aa7cb28c8
+step 69 #e345783781800917
+step 70 #6f8461117ad0f636
+step 71 #d0500ca174bb18be
+step 72 #5f4619fbba1b76d9
+step 73 #1ba15d6d1be0633d
+step 74 #fbb3be12aae1600d
+step 75 #3be1698a74699930
+step 76 #a7335eb9f2b1bfd4
+step 77 #ccb8786b7c803858
+step 78 #038f447bb5891697
+step 79 #894dfb6dee78d2be
+step 80 #2e46ca9877f999d0
+step 81 #090bbe4557e5a089
+step 82 #08ea595da5e03fc3
+step 83 #1f5cc906d8aa9a48
+step 84 #f7dcb6ce7b3edb6d
+step 85 #3828d40ba9045413
+step 86 #50f709d8d642dc66
+step 87 #aab0409556df2bf8
+step 88 #cc154ec001d82e32
+step 89 #8e4325a9cc29dee7
+step 90 #4ad0fdd01a5fdb8e
+step 91 #e5dab5a58499cfa8
+step 92 #4587bf8dcc97578d
+state #d07e21b3306eeeaf
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #c7cb4ee5ffbae756
-step 1 ENTER Productor[0]: entra a Buffer_Limitado.depositar | BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | DECL Consumidor[0]: int dato = 0 | DECL Consumidor[1]: int dato = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #f69114bdc9e5c20e
-step 2 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | ASSIGN Productor[0]: buf[0] = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #d3d9e405510a9ccd
-step 3 ASSIGN Productor[0]: libre = 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #cda44e0d980b18a3
-step 4 ASSIGN Productor[0]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #4ce113d208abca8f
-step 5 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #88b98c4d18d21d2d
-step 6 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #d150b376bd9f6d7d
-step 7 ASSIGN Productor[1]: buf[1] = 11 | ASSIGN Productor[0]: i++ => 2 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #fe2663ca96d1553a
-step 8 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Productor[1]: libre = 2 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #e32b07fdf76610d7
-step 9 ASSIGN Productor[1]: cantidad++ => 2 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #b627ff612112868d
-step 10 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #e89fb4cf6d06eded
-step 11 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #a27ec7afb1f87224
-step 12 ASSIGN Consumidor[1]: resultado = 1 | ASSIGN Productor[1]: i++ => 2 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #6a037f558c56592a
-step 13 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #303436d1911e045f
-step 14 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #3192586a55f76807
-step 15 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #4285a9e55ababca4
-step 16 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #868da2b8615120ad
-step 17 ASSIGN Productor[0]: buf[2] = 2 | WRITE Consumidor[1]: write(Consumidor 1: retiré 1) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #3d1f5c885ea98823
-step 18 ASSIGN Consumidor[1]: for#2++ => 2 | ASSIGN Productor[0]: libre = 0 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #4750717a6bc6e62f
-step 19 ASSIGN Productor[0]: cantidad++ => 2 | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #f80183ad49b6f1bb
-step 20 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #f574cd8a0c97bf5b
-step 21 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #653d35313e330ca4
-step 22 ASSIGN Consumidor[1]: resultado = 11 | ASSIGN Productor[0]: i++ => 3 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #cf3386ead55adefa
-step 23 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #71612a43a9eb6186
-step 24 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #e7cd23daef48137f
-step 25 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #83827628e4d68ac6
-step 26 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #38b76450253a37a1
-step 27 ASSIGN Productor[0]: buf[0] = 3 | WRITE Consumidor[1]: write(Consumidor 1: retiré 11) | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #1625cca8ad1b4c2d
-step 28 ASSIGN Consumidor[1]: for#2++ => 3 | ASSIGN Productor[0]: libre = 1 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #fd7f2209fcb0813b
-step 29 ASSIGN Productor[0]: cantidad++ => 2 | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #eea747318d433d0b
-step 30 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #04f07e42ad1324fb
-step 31 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #97b16a1a7477409f
-step 32 ASSIGN Consumidor[1]: resultado = 2 | ASSIGN Productor[0]: i++ => 4 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #3feac186250b4da0
-step 33 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: ocupado = 0 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #e6129727c5240f7a
-step 34 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #3cd4064075f66838
-step 35 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #5118b8d5544468d0
-step 36 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #11587abac7b9a61a
-step 37 ASSIGN Productor[0]: buf[1] = 4 | WRITE Consumidor[1]: write(Consumidor 1: retiré 2) | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #e358cae965601bd5
-step 38 ASSIGN Consumidor[1]: for#2++ => 4 | ASSIGN Productor[0]: libre = 2 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #aedc24e4bd36bfe1
-step 39 ASSIGN Productor[0]: cantidad++ => 2 | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #19f4e1ae3ed4f383
-step 40 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #63a9687f98b65b4d
-step 41 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #fb2e05c9a5095158
-step 42 ASSIGN Consumidor[0]: resultado = 3 | ASSIGN Productor[0]: i++ => 5 | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #b42f580b4937f0ad
-step 43 TERMINATED Productor[0]: termina | ASSIGN Consumidor[0]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #80c3d8cc1458cce9
-step 44 ASSIGN Consumidor[0]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #305c0351e6b33f90
-step 45 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #e12904def38c679e
-step 46 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #e31d3148f6950358
-step 47 ASSIGN Consumidor[1]: resultado = 4 | WRITE Consumidor[0]: write(Consumidor 0: retiré 3) | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #4ab762e2d3f6e5bd
-step 48 ASSIGN Consumidor[0]: for#2++ => 2 | ASSIGN Consumidor[1]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #b5a9fc327892a900
-step 49 ASSIGN Consumidor[1]: cantidad-- => 0 | BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #90240be734722079
-step 50 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #63784df34cf8a454
-step 51 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #4ee1b2ac687a0b9e
-step 52 WAIT Consumidor[0]: wait(not_vacio) - libera el monitor y se demora | ENTER Productor[1]: entra a Buffer_Limitado.depositar | WRITE Consumidor[1]: write(Consumidor 1: retiré 4) | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #b3ab2ab9a984d445
-step 53 ASSIGN Consumidor[1]: for#2++ => 5 | ASSIGN Productor[1]: buf[2] = 12 | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #b0dcb4c09b3f1b2c
-step 54 ASSIGN Productor[1]: libre = 0 | TERMINATED Consumidor[1]: termina | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #9e4fb446f2fc8196
-step 55 ASSIGN Productor[1]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #f88377069360c860
-step 56 SIGNAL Productor[1]: signal(not_vacio) - despierta a Consumidor[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #f7bf235bfc41574f
-step 57 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | REENTER Consumidor[0]: reingresa a Buffer_Limitado | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #53fb521e942ec0ce
-step 58 ASSIGN Consumidor[0]: resultado = 12 | ASSIGN Productor[1]: i++ => 3 | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #427a0f388c084801
-step 59 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[0]: ocupado = 0 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #e1259a94c886650f
-step 60 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #3d38dbb42d4e3567
-step 61 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #4e819196884a59d8
-step 62 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #4e044a0b86cf4ca2
-step 63 ASSIGN Productor[1]: buf[0] = 13 | WRITE Consumidor[0]: write(Consumidor 0: retiré 12) | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #b8519bffc54f86f7
-step 64 ASSIGN Consumidor[0]: for#2++ => 3 | ASSIGN Productor[1]: libre = 1 | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #598eab692a08c8b5
-step 65 ASSIGN Productor[1]: cantidad++ => 1 | BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #9f7960a7f599d8c5
-step 66 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #b2fce70eda909cd9
-step 67 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #5355fef446bcf820
-step 68 ASSIGN Consumidor[0]: resultado = 13 | ASSIGN Productor[1]: i++ => 4 | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #480260ec4400f2aa
-step 69 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[0]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #fe2fb9cc040fed4b
-step 70 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #f8885160f4997de7
-step 71 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #a41c2210c132ba4b
-step 72 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #c116df50185d9c68
-step 73 ASSIGN Productor[1]: buf[1] = 14 | WRITE Consumidor[0]: write(Consumidor 0: retiré 13) | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #972d194c2e613e32
-step 74 ASSIGN Consumidor[0]: for#2++ => 4 | ASSIGN Productor[1]: libre = 2 | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #801d4c72284791b2
-step 75 ASSIGN Productor[1]: cantidad++ => 1 | BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #41828836781c1e7e
-step 76 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #20bcfaa514ec5693
-step 77 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #912346e51a73b4e7
-step 78 ASSIGN Consumidor[0]: resultado = 14 | ASSIGN Productor[1]: i++ => 5 | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #52a2d1042eea3e92
-step 79 TERMINATED Productor[1]: termina | ASSIGN Consumidor[0]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #27bdf492ecf5aa4b
-step 80 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #df93fa795c21bd97
-step 81 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #fe0e1a915e988615
-step 82 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #029e1b72e721c509
-step 83 WRITE Consumidor[0]: write(Consumidor 0: retiré 14) | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #9c6cfe8c7e96532c
-step 84 ASSIGN Consumidor[0]: for#2++ => 5 | {"finished":false,"deadlock":false,"instant":84,"waiting":false} #ec203436282cc172
-step 85 TERMINATED Consumidor[0]: termina | {"finished":true,"deadlock":false,"instant":85,"waiting":false} #9d5c1b26ca43ff5e
-state #f0003d8d661178e3
+create {"finished":false,"deadlock":false} #3a282f3f18a46ba7
+step 1 ENTER Productor[0]: entra a Buffer_Limitado.depositar | BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | DECL Consumidor[0]: int dato = 0 | DECL Consumidor[1]: int dato = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #6844d31cdb3ede9e
+step 2 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | ASSIGN Productor[0]: buf[0] = 1 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #f7f88abcc895bd6a
+step 3 ASSIGN Productor[0]: libre = 1 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #901444676512a2a8
+step 4 ASSIGN Productor[0]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #fa145ad8fd6a66a9
+step 5 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #510c8b71a9090359
+step 6 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #6f763d939ee46483
+step 7 ASSIGN Productor[1]: buf[1] = 11 | ASSIGN Productor[0]: i++ => 2 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #79006f2c07bd78ea
+step 8 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Productor[1]: libre = 2 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #39efd5c4de29bc3d
+step 9 ASSIGN Productor[1]: cantidad++ => 2 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #89abc3ee46874863
+step 10 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #d16af41009d65a39
+step 11 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #bd060e958cf99e20
+step 12 ASSIGN Consumidor[1]: resultado = 1 | ASSIGN Productor[1]: i++ => 2 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #7f293f0934432931
+step 13 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #e899ee058f53cac5
+step 14 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #c572360111d18045
+step 15 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #127f181f5aba92bc
+step 16 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #5b1794eab3b2a1c1
+step 17 ASSIGN Productor[0]: buf[2] = 2 | WRITE Consumidor[1]: write(Consumidor 1: retiré 1) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #8276e89bf424629e
+step 18 ASSIGN Consumidor[1]: for#2++ => 2 | ASSIGN Productor[0]: libre = 0 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #e4b48927943ac7d2
+step 19 ASSIGN Productor[0]: cantidad++ => 2 | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #e046fd77f7a383ac
+step 20 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #4deb6b1a38602069
+step 21 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #49efb56aee2b2009
+step 22 ASSIGN Consumidor[1]: resultado = 11 | ASSIGN Productor[0]: i++ => 3 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #de8037613770f646
+step 23 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #fd8a599283790dce
+step 24 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #dafbb9e3692505ae
+step 25 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #ab1d86e8f743480e
+step 26 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #2ee59760472e2dc4
+step 27 ASSIGN Productor[0]: buf[0] = 3 | WRITE Consumidor[1]: write(Consumidor 1: retiré 11) | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #dc7a5e921a41124d
+step 28 ASSIGN Consumidor[1]: for#2++ => 3 | ASSIGN Productor[0]: libre = 1 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #83a2121a06502a88
+step 29 ASSIGN Productor[0]: cantidad++ => 2 | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #39cf6ced518489f0
+step 30 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #4d8f696a6eb982e2
+step 31 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #59eb3d39001a17dc
+step 32 ASSIGN Consumidor[1]: resultado = 2 | ASSIGN Productor[0]: i++ => 4 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #c9730d5f28d0aa60
+step 33 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[1]: ocupado = 0 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #a251b2589ecef366
+step 34 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #15b061a8e5d0ae79
+step 35 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #9ce54b667ccb07b4
+step 36 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #cef7df0c5d993fe8
+step 37 ASSIGN Productor[0]: buf[1] = 4 | WRITE Consumidor[1]: write(Consumidor 1: retiré 2) | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #cca886b9c4c3b5ea
+step 38 ASSIGN Consumidor[1]: for#2++ => 4 | ASSIGN Productor[0]: libre = 2 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #5ed50e73b7c91ddb
+step 39 ASSIGN Productor[0]: cantidad++ => 2 | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #44b31f4d154517e3
+step 40 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #0d3ae45e1d69d35b
+step 41 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #84a1b5780f52dd4b
+step 42 ASSIGN Consumidor[0]: resultado = 3 | ASSIGN Productor[0]: i++ => 5 | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #21c22f068a1560d2
+step 43 TERMINATED Productor[0]: termina | ASSIGN Consumidor[0]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #f35aca0f9a210e1a
+step 44 ASSIGN Consumidor[0]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #15b2aa52dc50b37b
+step 45 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #26dd2bc79583efc2
+step 46 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #2be7acf1bbf0eb57
+step 47 ASSIGN Consumidor[1]: resultado = 4 | WRITE Consumidor[0]: write(Consumidor 0: retiré 3) | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #f9546491b75a01f5
+step 48 ASSIGN Consumidor[0]: for#2++ => 2 | ASSIGN Consumidor[1]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #b51c21735b51b521
+step 49 ASSIGN Consumidor[1]: cantidad-- => 0 | BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #b3c59037eb9717da
+step 50 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #c72787b955c9eda3
+step 51 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #5e1fbae48ffe1a92
+step 52 WAIT Consumidor[0]: wait(not_vacio) - libera el monitor y se demora | ENTER Productor[1]: entra a Buffer_Limitado.depositar | WRITE Consumidor[1]: write(Consumidor 1: retiré 4) | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #ea5767ded1c967fb
+step 53 ASSIGN Consumidor[1]: for#2++ => 5 | ASSIGN Productor[1]: buf[2] = 12 | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #f8268953d6a881ef
+step 54 ASSIGN Productor[1]: libre = 0 | TERMINATED Consumidor[1]: termina | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #bfe66d3823c59fbe
+step 55 ASSIGN Productor[1]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #24ae015f28e33924
+step 56 SIGNAL Productor[1]: signal(not_vacio) - despierta a Consumidor[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #ea3f24ac9dd32046
+step 57 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | REENTER Consumidor[0]: reingresa a Buffer_Limitado | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #3e99cf39a76202cc
+step 58 ASSIGN Consumidor[0]: resultado = 12 | ASSIGN Productor[1]: i++ => 3 | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #9259fd9ebbcf4a8b
+step 59 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[0]: ocupado = 0 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #7391bd96e5c5db18
+step 60 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #ef8ed9513dcfe5bd
+step 61 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #509de88fd8ce3005
+step 62 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #5ad3301edff8b60d
+step 63 ASSIGN Productor[1]: buf[0] = 13 | WRITE Consumidor[0]: write(Consumidor 0: retiré 12) | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #ef860630f1c63bd4
+step 64 ASSIGN Consumidor[0]: for#2++ => 3 | ASSIGN Productor[1]: libre = 1 | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #2da128767c3d2f6b
+step 65 ASSIGN Productor[1]: cantidad++ => 1 | BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #fe020ede7461a731
+step 66 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #ea1ed2739ddc7b5e
+step 67 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #2146bf89a53aa257
+step 68 ASSIGN Consumidor[0]: resultado = 13 | ASSIGN Productor[1]: i++ => 4 | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #984a3840fcce3e58
+step 69 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | ASSIGN Consumidor[0]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #8bae5747cf481dca
+step 70 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #cd23ebb2184bdbcc
+step 71 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #e2b5f5dff7d3f0ba
+step 72 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #6c2b94ffde242096
+step 73 ASSIGN Productor[1]: buf[1] = 14 | WRITE Consumidor[0]: write(Consumidor 0: retiré 13) | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #905e0415261d4bcb
+step 74 ASSIGN Consumidor[0]: for#2++ => 4 | ASSIGN Productor[1]: libre = 2 | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #eef2ed932e6a9520
+step 75 ASSIGN Productor[1]: cantidad++ => 1 | BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #aae4cc5af18e7760
+step 76 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #54c2edf632ff5c29
+step 77 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #69ba21c5eb5ccb3b
+step 78 ASSIGN Consumidor[0]: resultado = 14 | ASSIGN Productor[1]: i++ => 5 | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #0de4f5a28605255c
+step 79 TERMINATED Productor[1]: termina | ASSIGN Consumidor[0]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #7abf5b1477bf8c04
+step 80 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #4e69400133831b11
+step 81 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #635687f1f273781c
+step 82 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #a0cb8f32e4829b33
+step 83 WRITE Consumidor[0]: write(Consumidor 0: retiré 14) | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #f184879a43fd44a6
+step 84 ASSIGN Consumidor[0]: for#2++ => 5 | {"finished":false,"deadlock":false,"instant":84,"waiting":false} #eca6b77829ad63b8
+step 85 TERMINATED Consumidor[0]: termina | {"finished":true,"deadlock":false,"instant":85,"waiting":false} #1321d57d8acd796d
+state #a62e937a4c44fa96
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #635835cdafd61337
-step 1 #f69114bdc9e5c20e
-step 2 #d3d9e405510a9ccd
-step 3 #cda44e0d980b18a3
-step 4 #4ce113d208abca8f
-step 5 #88b98c4d18d21d2d
-step 6 #d150b376bd9f6d7d
-step 7 #fe2663ca96d1553a
-step 8 #e32b07fdf76610d7
-step 9 #b627ff612112868d
-step 10 #e89fb4cf6d06eded
-step 11 #a27ec7afb1f87224
-step 12 #6a037f558c56592a
-step 13 #303436d1911e045f
-step 14 #3192586a55f76807
-step 15 #4285a9e55ababca4
-step 16 #868da2b8615120ad
-step 17 #3d1f5c885ea98823
-step 18 #4750717a6bc6e62f
-step 19 #f80183ad49b6f1bb
-step 20 #f574cd8a0c97bf5b
-step 21 #351733dd394b17e1
-step 22 #8dc553420fedca30
-step 23 #19dceb469ff04ca3
-step 24 #f1f75670c67700f6
-step 25 #6a435d9259dc0949
-step 26 #04a4f7eb845d5456
-step 27 #6ff8e7537167c284
-step 28 #bd9b73e2fd8497e2
-step 29 #78eaad5dd6db9b7b
-step 30 #8743f38c0c0635b2
-step 31 #14081eca5825e95c
-step 32 #7eb9708acebda68e
-step 33 #97a0219b5ccaa72b
-step 34 #92fe6f1b0c36a824
-step 35 #69df14ccc895a29b
-step 36 #e3f91f15ea2b089c
-step 37 #e3af9f47569fe7fa
-step 38 #c3bcb91682a42765
-step 39 #682943efcf0527e4
-step 40 #f441e6e159f5456a
-step 41 #ce39a08c43021a3c
-step 42 #81e56d39fe5e974c
-step 43 #8ccd10c1cbeda499
-step 44 #cdcb4de2d4a67b75
-step 45 #6dc049f9c7a40b0a
-step 46 #453189cd82a9f88a
-step 47 #afcb0f37ef44741d
-step 48 #334eb8c31eccac75
-step 49 #fcd541d92af9244f
-step 50 #4d42436d9e43f224
-step 51 #150d1ee7744f8db7
-step 52 #32f7fd2363af26e4
-step 53 #c25aef346d3c76e7
-step 54 #fa32270bc3510ab9
-step 55 #29b4e6bfdaa65c59
-step 56 #cb0f35015b821b8c
-step 57 #585a7998af3e40f3
-step 58 #ba95d01bd57725f5
-step 59 #d53e73ea0e9806fd
-step 60 #aaea18bca53eed77
-step 61 #b707937e0b81ff56
-step 62 #0e9b6400d9c329b0
-step 63 #e8834f99832a2913
-step 64 #d71ccffbd0094fa5
-step 65 #b0ba8e2a7680e319
-step 66 #cc43778974cde011
-step 67 #794a14a5e51c7c21
-step 68 #df03184d98d1f9fd
-step 69 #0c9ec8db6f6705a8
-step 70 #e2c6348327b3c470
-step 71 #ceed1a58bb63e4b5
-step 72 #0de4a8956de0e112
-step 73 #8b2d4a121273abda
-step 74 #824b63d95dcc4a43
-step 75 #4625e8c3dc35d0b0
-step 76 #620ef469c714598c
-step 77 #723449507849f764
-step 78 #e75594264f80b4d0
-step 79 #c6481309f9d1a070
-step 80 #3d6e75f5f75a825e
-step 81 #821cdb0394052ff9
-step 82 #0100291c894b9496
-step 83 #2564936768ad7c9d
-step 84 #09b72a94e6d2ba7e
-step 85 #0a73d5bfc621a2ad
-step 86 #191269c899a55dec
-state #e33b04be94b1e32e
+create {"finished":false,"deadlock":false} #33571da052509cab
+step 1 #6844d31cdb3ede9e
+step 2 #f7f88abcc895bd6a
+step 3 #901444676512a2a8
+step 4 #fa145ad8fd6a66a9
+step 5 #510c8b71a9090359
+step 6 #6f763d939ee46483
+step 7 #79006f2c07bd78ea
+step 8 #39efd5c4de29bc3d
+step 9 #89abc3ee46874863
+step 10 #d16af41009d65a39
+step 11 #bd060e958cf99e20
+step 12 #7f293f0934432931
+step 13 #e899ee058f53cac5
+step 14 #c572360111d18045
+step 15 #127f181f5aba92bc
+step 16 #5b1794eab3b2a1c1
+step 17 #8276e89bf424629e
+step 18 #e4b48927943ac7d2
+step 19 #e046fd77f7a383ac
+step 20 #4deb6b1a38602069
+step 21 #c5fceae207349c54
+step 22 #37ea7aa0c31e5c71
+step 23 #fe4c43572cc1c599
+step 24 #022c92b09a51cd80
+step 25 #16d5aabf32994a65
+step 26 #a2c72b664cb1f342
+step 27 #ef4c3f5f262d4206
+step 28 #341dd0c48f9b2809
+step 29 #2fae20b2c4b0372a
+step 30 #002de69c77c16b4c
+step 31 #3b3f49a95c0c2cd8
+step 32 #942543419588db94
+step 33 #394db519a561635d
+step 34 #a7dc89dac9269eac
+step 35 #b96956206c9e902e
+step 36 #d05253f51eb84355
+step 37 #33468cc609437b24
+step 38 #d76de72fd65f62bd
+step 39 #801ee19788716d01
+step 40 #78512f41d35e326d
+step 41 #3bb4076aec102e98
+step 42 #28df18cef317f292
+step 43 #4944b464001407c0
+step 44 #c3de68527bc2948b
+step 45 #f12dc06605b50bf6
+step 46 #10fc3861f92f2652
+step 47 #65ffb17a4f352022
+step 48 #ff492b5bd4c5b252
+step 49 #6c954c83583e9636
+step 50 #8014c02beef0f609
+step 51 #6bebcacd04757148
+step 52 #78303ca54db7db7a
+step 53 #83b1a0ed93afa2ae
+step 54 #fc32d2b9d8cba2a8
+step 55 #9f633b9b206c7abe
+step 56 #a55d80da9b2d971c
+step 57 #3087edefddc1ce7e
+step 58 #cf41d6627b2d6c02
+step 59 #100c9c77ff9d87da
+step 60 #5c12971485cb938b
+step 61 #a5965c3c2a6c7c96
+step 62 #895b4886e2568016
+step 63 #15211498259d7ddb
+step 64 #377522150491dd67
+step 65 #99f88774329233ed
+step 66 #e68828f83d5563cf
+step 67 #059fccf602cc656e
+step 68 #872eac4b3e94d059
+step 69 #7d22b3a3af81236f
+step 70 #178a562e63d7e053
+step 71 #59dd0d0bce5925e7
+step 72 #9991fbb4efb3b11c
+step 73 #0dfeb6feef37b039
+step 74 #5d39ca1ddfbded9b
+step 75 #393ca1c8de545c57
+step 76 #e7c4da6d98d7730a
+step 77 #d8469d2a3b146651
+step 78 #a0d11ac56ee3abf7
+step 79 #b43d7b9892f03f6b
+step 80 #a31a625b8b93e371
+step 81 #18db5530cb1c4f0c
+step 82 #af0a20f3bf10b511
+step 83 #f75fa77a67ce2668
+step 84 #4380a1bca6d65c9a
+step 85 #3a22f43abaaa2c65
+step 86 #b85af2c60f3658b0
+state #b496f84f50f5e798
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #7eddaeb4c0e3435a
-step 1 #f69114bdc9e5c20e
-step 2 #d3d9e405510a9ccd
-step 3 #cda44e0d980b18a3
-step 4 #4ce113d208abca8f
-step 5 #88b98c4d18d21d2d
-step 6 #ab82050cb5218767
-step 7 #00f3c7c29a213dc1
-step 8 #372993d1ffde6bc8
-step 9 #203fb17e96493f5b
-step 10 #f58db35b2b17a11c
-step 11 #76d7143631094136
-step 12 #b4b94c32a728741d
-step 13 #28c6c706f0e1aa2b
-step 14 #d5882e79d886fdc5
-step 15 #fa8c08cb3ae1f7fc
-step 16 #8465187f9cf32683
-step 17 #e47596cac9a4c77d
-step 18 #d8b8fb417e019df3
-step 19 #de39caa1307f2718
-step 20 #aec7eaa1e8ffca76
-step 21 #cabca9137af39305
-step 22 #84d1842c72da1dac
-step 23 #bb4f1beedc4e1e4e
-step 24 #99f12509564044a3
-step 25 #6462920b930030d6
-step 26 #422188ef68e6178f
-step 27 #024cc852aaefb924
-step 28 #73b303c93e462b19
-step 29 #c59b26c9c7f3df45
-step 30 #97e7dce54c7c1016
-step 31 #bd356227a3c9debd
-step 32 #f9bd39a1e1e6b041
-step 33 #afa3570bfb86c893
-step 34 #1efba931a32df360
-step 35 #75db7d9f145ecb84
-step 36 #3fd19706c9d61276
-step 37 #971b1fa854073d53
-step 38 #9c1e13ca878d00e1
-step 39 #57da1ae6ebf875e4
-step 40 #97f8a099fe02fdab
-step 41 #92db5ea03936254e
-step 42 #b8710b9b9407c2e0
-step 43 #e4ba937747b31d03
-step 44 #583d313fa3570251
-step 45 #c3d5e6e326fd8c57
-step 46 #7bd0451ecaec9b58
-step 47 #1c623d841f0aa712
-step 48 #e3fa715009f24e4b
-step 49 #33958114a143c364
-step 50 #cef1ecc1b10c4b79
-step 51 #c26963c66475073f
-step 52 #1a6db6d20e1b4cab
-step 53 #57ac28ecc7b4ee10
-step 54 #6b4128f10ec0b87b
-step 55 #dbb84e9cc5ec27bc
-step 56 #3cca8fbce38645b2
-step 57 #78d742a6efadafd8
-step 58 #967460e3092a4eeb
-step 59 #b7228d27e8046f34
-step 60 #4d531a7ce5287e3c
-step 61 #d11b6624260429ad
-step 62 #e80df737db5c5a46
-step 63 #d55854d7b3180a87
-step 64 #cd66fefe8d1ee62c
-step 65 #d4544df26afd6285
-step 66 #b128bf889098580f
-step 67 #61c6abe16cbe4762
-step 68 #139416a48bd08707
-step 69 #d40e0bd0f12a822f
-step 70 #94ad3c622a86e155
-step 71 #e8f8bea7427894ad
-step 72 #4cedd89169b63d2c
-step 73 #11b97b946e206694
-step 74 #52c89f2fed294a5e
-step 75 #eb4370caddc78d59
-step 76 #21b1a07faaf3a921
-step 77 #abacdd1b30006eaa
-step 78 #e0432e234620646a
-step 79 #63a241c490b2c956
-step 80 #77af15c2657fa2f9
-step 81 #c908dcd3f664b3dd
-step 82 #fa677f15f93ee415
-step 83 #79d9000be8cba9f4
-step 84 #7a04dce3acdb2a9f
-step 85 #47c9808b3719056a
-state #c374405103f9218f
+create {"finished":false,"deadlock":false} #aa767c05d584de38
+step 1 #6844d31cdb3ede9e
+step 2 #f7f88abcc895bd6a
+step 3 #901444676512a2a8
+step 4 #fa145ad8fd6a66a9
+step 5 #510c8b71a9090359
+step 6 #588d15d0eed3234e
+step 7 #00f30e7aa338c92a
+step 8 #722d99e9ea6d27d7
+step 9 #b92a0ec9a75a3528
+step 10 #86bc6458f7a76361
+step 11 #70dd8e08da6ccd56
+step 12 #9371a7516b257b7d
+step 13 #a073ccb20c8011bf
+step 14 #4e0d995be6fe3076
+step 15 #9fe178f8c595aadd
+step 16 #ae39cb357e416a6a
+step 17 #184b54677d9e594b
+step 18 #9880185e88cbcb23
+step 19 #ae207596c0cdd643
+step 20 #d047728ff93449f7
+step 21 #962ae5f9599e5f23
+step 22 #43f28340ec3ad591
+step 23 #36abc8cec277b702
+step 24 #e43b4bd24e65f68f
+step 25 #215f594bce37a9a7
+step 26 #f84d4dbc237d61c6
+step 27 #c629cf4873d8d4df
+step 28 #aee02cb15830a58f
+step 29 #8f9ba9d16ac493e4
+step 30 #585c0afbcdad5875
+step 31 #3e76dde63dcb67a6
+step 32 #e9014c9980d2518f
+step 33 #427782c222bfbd03
+step 34 #caed6073a5b02e6a
+step 35 #911531fe81a9a282
+step 36 #911504092ebcc7ab
+step 37 #72ebc5c820331cc4
+step 38 #0416fb59800c8a7b
+step 39 #0b23bd2cd57ec091
+step 40 #9ffa46a584f629af
+step 41 #a6f5527d91d7c7da
+step 42 #3846bf05b4cee77a
+step 43 #84dff55881f1a2fe
+step 44 #8a9e75f6cb3314f6
+step 45 #bcc4a6270d7b0d38
+step 46 #1720fe4125405865
+step 47 #42baaf3efe3e7885
+step 48 #5056261298a441ca
+step 49 #62ef9f81096d8f09
+step 50 #37b5d09d36244c4b
+step 51 #bd8d3cb1671cf4ef
+step 52 #a2d44ccf67dfda94
+step 53 #e68a0463f4974fb9
+step 54 #f5c6752fcc7b12e2
+step 55 #cf83e21a475c08f5
+step 56 #446ee6619d69b3cd
+step 57 #9861ccbb657d0105
+step 58 #4a14a3f8c0530968
+step 59 #7a3fb9fba5ea3ae7
+step 60 #ae034fc916871950
+step 61 #dfcf451261c1f209
+step 62 #ca7509e2138a9b42
+step 63 #08c577828586be36
+step 64 #6b4f788a7f98f417
+step 65 #8d11e8a0d3e22fcc
+step 66 #5d19a0d1edb7b7da
+step 67 #0a9248a2d89fd156
+step 68 #d037f33dfc36e180
+step 69 #34309c294412a05e
+step 70 #be054a1655a027c7
+step 71 #170c30eaa01a2bb7
+step 72 #3505266972847610
+step 73 #de416b59d2665e56
+step 74 #dba2f8d9e2e3a514
+step 75 #7b068cd73302fd15
+step 76 #96da5722c67ba5f4
+step 77 #2133abd345866a0c
+step 78 #bcf60abf7414dd92
+step 79 #6592ba43dd30ef41
+step 80 #26c129663af389a4
+step 81 #34092380d7972dfd
+step 82 #439d46fcee0c77fd
+step 83 #992eeeebb9cf8222
+step 84 #64b42592ba5bb2b8
+step 85 #237bf6bd04997e1e
+state #68d6d6e924112049
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #c7cb4ee5ffbae756
-step 1 ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #dd0498f5303b83f1
-step 2 DECL Consumidor[0]: int dato = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #9f69c0f77766fceb
-step 3 DECL Consumidor[1]: int dato = 0 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #fb77012bf46800e1
-step 4 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #2b7931426f556886
-step 5 ASSIGN Productor[1]: buf[0] = 11 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #50f01262bed3db3d
-step 6 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #219b77d3b0202bdd
-step 7 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #d7cd6a90a115578d
-step 8 ASSIGN Productor[1]: libre = 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #26e79c95d31b9f27
-step 9 ASSIGN Productor[1]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #abcd2407a9222992
-step 10 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #9c05cafff37ea7d5
-step 11 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #c9d5951748411140
-step 12 ASSIGN Productor[1]: i++ => 2 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #91530176d2df4dc2
-step 13 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #dd6482bd8cc4c3d4
-step 14 ASSIGN Consumidor[1]: resultado = 11 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #9ff304f0f8f6edee
-step 15 ASSIGN Consumidor[1]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #1d1c770289e3d9e9
-step 16 ASSIGN Consumidor[1]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #93760abd34542a4b
-step 17 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #6a485348eb76b44a
-step 18 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #6eb1439c5deec1a8
-step 19 WRITE Consumidor[1]: write(Consumidor 1: retiré 11) | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #eafceb83dcaad8c8
-step 20 ASSIGN Consumidor[1]: for#2++ => 2 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #140e9ca4a7d48061
-step 21 ASSIGN Productor[1]: buf[1] = 12 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #46b3ec1f3651760f
-step 22 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #a64cc4923a03de9e
-step 23 ASSIGN Productor[1]: libre = 2 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #14f9699613319a6a
-step 24 ASSIGN Productor[1]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #1e5754e540404b9f
-step 25 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #7e319b60d5881281
-step 26 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #b44496ca003aa514
-step 27 ASSIGN Productor[1]: i++ => 3 | ASSIGN Productor[0]: buf[2] = 1 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #4aa0b3241e0a3282
-step 28 ASSIGN Productor[0]: libre = 0 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #7477eaff3345d9a6
-step 29 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #69b8d2c0b9746a7e
-step 30 ASSIGN Productor[0]: cantidad++ => 2 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #9f26a440bf042b6c
-step 31 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #69673f300ced0486
-step 32 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #8c8da7a195a56741
-step 33 ASSIGN Productor[0]: i++ => 2 | ASSIGN Consumidor[1]: resultado = 12 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #b8bbd462bc292877
-step 34 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #b3591326e2ba2dd8
-step 35 ASSIGN Consumidor[1]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #aaebd4250470bc4f
-step 36 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #72cb1a401b6c7549
-step 37 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #2e2f883ebd346088
-step 38 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #f3dfd4b16380f99e
-step 39 WRITE Consumidor[1]: write(Consumidor 1: retiré 12) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #f19b53f8eeb2c851
-step 40 ASSIGN Productor[0]: buf[0] = 2 | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #46416cdf1072e1b4
-step 41 ASSIGN Productor[0]: libre = 1 | ASSIGN Consumidor[1]: for#2++ => 3 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #52553e00f36a26dd
-step 42 ASSIGN Productor[0]: cantidad++ => 2 | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #6e4665fa90fbe869
-step 43 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #560951b443704461
-step 44 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #ed20b934bf69293e
-step 45 ASSIGN Productor[0]: i++ => 3 | ASSIGN Consumidor[0]: resultado = 1 | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #9f20d13aa428b043
-step 46 ASSIGN Consumidor[0]: ocupado = 0 | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #dd4a732b1ed6a7af
-step 47 ASSIGN Consumidor[0]: cantidad-- => 1 | BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #d081f600d5cf20c0
-step 48 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #7a39ac94e540e65a
-step 49 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #0f9077ce6e3bd55a
-step 50 WRITE Consumidor[0]: write(Consumidor 0: retiré 1) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #1367f0f6ea471a5d
-step 51 ASSIGN Productor[1]: buf[1] = 13 | ASSIGN Consumidor[0]: for#2++ => 2 | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #52b87c972696e985
-step 52 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #bd137898f4a0931e
-step 53 ASSIGN Productor[1]: libre = 2 | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #2a7fbafde7ed03c5
-step 54 ASSIGN Productor[1]: cantidad++ => 2 | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #57728ee69ace0823
-step 55 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #53fa7c9ccfd63583
-step 56 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #ade3f1bd7e9cb31d
-step 57 ASSIGN Productor[1]: i++ => 4 | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #b86ad9c9398a605e
-step 58 ASSIGN Consumidor[1]: resultado = 2 | BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #19ab77d78414a332
-step 59 ASSIGN Consumidor[1]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #94501bc28fec75f5
-step 60 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #21f9e2303c27c358
-step 61 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #9c1d3877bd4db908
-step 62 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #d93adc2531de6da3
-step 63 WRITE Consumidor[1]: write(Consumidor 1: retiré 2) | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #467a37fdbf89ad32
-step 64 ASSIGN Consumidor[1]: for#2++ => 4 | ASSIGN Consumidor[0]: resultado = 13 | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #437d2a6b2d86dd0b
-step 65 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #0349980b41c2ee81
-step 66 ASSIGN Consumidor[0]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #e8ff73502276e8b1
-step 67 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #287f57377171d931
-step 68 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #af1fd56f615e5a59
-step 69 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #459359fbf91e217b
-step 70 WRITE Consumidor[0]: write(Consumidor 0: retiré 13) | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #399b16cd38daad87
-step 71 ASSIGN Productor[0]: buf[2] = 3 | ASSIGN Consumidor[0]: for#2++ => 3 | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #bb6b822fcdf37483
-step 72 ASSIGN Productor[0]: libre = 0 | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #c562b554b05b1b68
-step 73 ASSIGN Productor[0]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #b526f9f95f19bf37
-step 74 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #3e0ea49626dabfcc
-step 75 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #ddb8580cd935b155
-step 76 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #435cc0308321ddf4
-step 77 ASSIGN Consumidor[1]: resultado = 3 | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #7ef262dbafc1ea0a
-step 78 ASSIGN Consumidor[1]: ocupado = 0 | ASSIGN Productor[0]: i++ => 4 | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #37898120e096808e
-step 79 ASSIGN Consumidor[1]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #5a2fd0fe883511bb
-step 80 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #468fe6720fba3f66
-step 81 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #4c2c1e4ed0eaf79b
-step 82 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #a5b55e11ce14b7a6
-step 83 WRITE Consumidor[1]: write(Consumidor 1: retiré 3) | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #3a39823eb8f0f638
-step 84 ASSIGN Productor[1]: buf[0] = 14 | ASSIGN Consumidor[1]: for#2++ => 5 | {"finished":false,"deadlock":false,"instant":84,"waiting":false} #cd9f05ca321099c3
-step 85 ASSIGN Productor[1]: libre = 1 | {"finished":false,"deadlock":false,"instant":85,"waiting":false} #c5067605416622fa
-step 86 ASSIGN Productor[1]: cantidad++ => 1 | TERMINATED Consumidor[1]: termina | {"finished":false,"deadlock":false,"instant":86,"waiting":false} #9f42c8709c619fef
-step 87 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":87,"waiting":false} #ecba4fce0d52b390
-step 88 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":88,"waiting":false} #ea073bc203eb7819
-step 89 ASSIGN Productor[1]: i++ => 5 | {"finished":false,"deadlock":false,"instant":89,"waiting":false} #f1e740539cedada7
-step 90 TERMINATED Productor[1]: termina | ASSIGN Productor[0]: buf[1] = 4 | {"finished":false,"deadlock":false,"instant":90,"waiting":false} #d333633240c9a6f0
-step 91 ASSIGN Productor[0]: libre = 2 | {"finished":false,"deadlock":false,"instant":91,"waiting":false} #1a9abdf5fc4e647d
-step 92 ASSIGN Productor[0]: cantidad++ => 2 | {"finished":false,"deadlock":false,"instant":92,"waiting":false} #9d0e0f20949bee2b
-step 93 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":93,"waiting":false} #721a83130a11d0e5
-step 94 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":94,"waiting":false} #514f146af0aff5c7
-step 95 ASSIGN Productor[0]: i++ => 5 | {"finished":false,"deadlock":false,"instant":95,"waiting":false} #42971b88a94c1278
-step 96 TERMINATED Productor[0]: termina | {"finished":false,"deadlock":false,"instant":96,"waiting":false} #c88a7c02c4469cdb
-step 97 ASSIGN Consumidor[0]: resultado = 14 | {"finished":false,"deadlock":false,"instant":97,"waiting":false} #044240e7bf70a9ab
-step 98 ASSIGN Consumidor[0]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":98,"waiting":false} #8509092b6bb19f16
-step 99 ASSIGN Consumidor[0]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":99,"waiting":false} #b5e84358f4f7dcde
-step 100 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":100,"waiting":false} #e0bcd0afa884d033
-step 101 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | {"finished":false,"deadlock":false,"instant":101,"waiting":false} #4e608769a6e6b3d1
-step 102 WRITE Consumidor[0]: write(Consumidor 0: retiré 14) | {"finished":false,"deadlock":false,"instant":102,"waiting":false} #8052559c2eb0c632
-step 103 ASSIGN Consumidor[0]: for#2++ => 4 | {"finished":false,"deadlock":false,"instant":103,"waiting":false} #89c247ce098cd42b
-step 104 ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":104,"waiting":false} #c15a6be729eb54d6
-step 105 ASSIGN Consumidor[0]: resultado = 4 | {"finished":false,"deadlock":false,"instant":105,"waiting":false} #95f0b150b4120614
-step 106 ASSIGN Consumidor[0]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":106,"waiting":false} #90df03a84af1b124
-step 107 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":107,"waiting":false} #f06b50bc57f4b8fc
-step 108 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":108,"waiting":false} #16245dccc2125b0c
-step 109 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | {"finished":false,"deadlock":false,"instant":109,"waiting":false} #3d6c07b86405ec33
-step 110 WRITE Consumidor[0]: write(Consumidor 0: retiré 4) | {"finished":false,"deadlock":false,"instant":110,"waiting":false} #a20ab58090bf19a1
-step 111 ASSIGN Consumidor[0]: for#2++ => 5 | {"finished":false,"deadlock":false,"instant":111,"waiting":false} #cbd8a03920635f17
-step 112 TERMINATED Consumidor[0]: termina | {"finished":true,"deadlock":false,"instant":112,"waiting":false} #534ad460a7904d16
-state #451c20c36d796424
+create {"finished":false,"deadlock":false} #3a282f3f18a46ba7
+step 1 ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #3a73781632432ef0
+step 2 DECL Consumidor[0]: int dato = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #9c20601987940800
+step 3 DECL Consumidor[1]: int dato = 0 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #46800f6e0552bb74
+step 4 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #8dc448393eeab93f
+step 5 ASSIGN Productor[1]: buf[0] = 11 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #2933197f822d94f7
+step 6 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #d7b4497f29d45750
+step 7 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #bd7f8dea531a3543
+step 8 ASSIGN Productor[1]: libre = 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #1d403aceb7c4c4f0
+step 9 ASSIGN Productor[1]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #00e0fa4aed31ca2d
+step 10 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #efdec188fca44961
+step 11 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #882f37fa81195153
+step 12 ASSIGN Productor[1]: i++ => 2 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #783093014f7bb2d6
+step 13 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #59ea140803358a5b
+step 14 ASSIGN Consumidor[1]: resultado = 11 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #6df93bfcb953640c
+step 15 ASSIGN Consumidor[1]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #b9e3252c64d78e98
+step 16 ASSIGN Consumidor[1]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #a624bb6118b8e237
+step 17 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #11dff7dee6222809
+step 18 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #20e9588ec0a9aadb
+step 19 WRITE Consumidor[1]: write(Consumidor 1: retiré 11) | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #c09268c3e2185689
+step 20 ASSIGN Consumidor[1]: for#2++ => 2 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #26ac4800160e0347
+step 21 ASSIGN Productor[1]: buf[1] = 12 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #3e68a7ec67d4315a
+step 22 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #6bc23d2886bc50e8
+step 23 ASSIGN Productor[1]: libre = 2 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #c7d6df3b9c339673
+step 24 ASSIGN Productor[1]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #4a1ac17efca91c8c
+step 25 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #d78ff6efe6ab9dfa
+step 26 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #99acdeb9da001060
+step 27 ASSIGN Productor[1]: i++ => 3 | ASSIGN Productor[0]: buf[2] = 1 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #b507a5b37edd4ac3
+step 28 ASSIGN Productor[0]: libre = 0 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #a2d44f7845add23d
+step 29 BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #7522007b0186be71
+step 30 ASSIGN Productor[0]: cantidad++ => 2 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #d3e17574ada0670a
+step 31 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #cb24634a1892c4d3
+step 32 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #88dc32b26583bc50
+step 33 ASSIGN Productor[0]: i++ => 2 | ASSIGN Consumidor[1]: resultado = 12 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #7d6584573f76c043
+step 34 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #2297f24d4d9438e6
+step 35 ASSIGN Consumidor[1]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #009af3f84af855c4
+step 36 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #30b0c56253f48ab7
+step 37 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #a10c4dc7ef661450
+step 38 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #a9d5e5a1b124d109
+step 39 WRITE Consumidor[1]: write(Consumidor 1: retiré 12) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #90dac76a945a852e
+step 40 ASSIGN Productor[0]: buf[0] = 2 | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #7a436ef8b80f37f5
+step 41 ASSIGN Productor[0]: libre = 1 | ASSIGN Consumidor[1]: for#2++ => 3 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #e617993b740a0abf
+step 42 ASSIGN Productor[0]: cantidad++ => 2 | BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #51f7cf92de77539a
+step 43 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #7eea2a88c10b2cb0
+step 44 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #272d301baea81ec3
+step 45 ASSIGN Productor[0]: i++ => 3 | ASSIGN Consumidor[0]: resultado = 1 | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #3230036a67b31f59
+step 46 ASSIGN Consumidor[0]: ocupado = 0 | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #98da0cc454add65c
+step 47 ASSIGN Consumidor[0]: cantidad-- => 1 | BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #459523910027e9cb
+step 48 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #e698f1ec1a1537e3
+step 49 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #f6a3ad31c49a8614
+step 50 WRITE Consumidor[0]: write(Consumidor 0: retiré 1) | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #65ef49245f47e9b0
+step 51 ASSIGN Productor[1]: buf[1] = 13 | ASSIGN Consumidor[0]: for#2++ => 2 | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #52b9de96f78aa1ff
+step 52 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #63c468f106b78bf9
+step 53 ASSIGN Productor[1]: libre = 2 | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #4de692ad0a0829fa
+step 54 ASSIGN Productor[1]: cantidad++ => 2 | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #58aa866acd304c4b
+step 55 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #3494a4e231450120
+step 56 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #1f3dde863d9e7baf
+step 57 ASSIGN Productor[1]: i++ => 4 | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #9da0d196da7e0fdf
+step 58 ASSIGN Consumidor[1]: resultado = 2 | BLOCKED Productor[1]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #88c8d464a41cae8c
+step 59 ASSIGN Consumidor[1]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #a555052fcb2fd540
+step 60 ASSIGN Consumidor[1]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #1257a7a91de4f10c
+step 61 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #5f36f3fa63c52b66
+step 62 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #38de2c01a9b38a8c
+step 63 WRITE Consumidor[1]: write(Consumidor 1: retiré 2) | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #df522e230ae2bdf5
+step 64 ASSIGN Consumidor[1]: for#2++ => 4 | ASSIGN Consumidor[0]: resultado = 13 | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #262003f80bde17b2
+step 65 BLOCKED Consumidor[1]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #803fbb2ba275ea2c
+step 66 ASSIGN Consumidor[0]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #e8715cb1a5d6156c
+step 67 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #2fcb92fb04b35e03
+step 68 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #610929fde15aa880
+step 69 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #8d030a6353a1f26d
+step 70 WRITE Consumidor[0]: write(Consumidor 0: retiré 13) | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #f33636808ad7c672
+step 71 ASSIGN Productor[0]: buf[2] = 3 | ASSIGN Consumidor[0]: for#2++ => 3 | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #0e0c9407bd023683
+step 72 ASSIGN Productor[0]: libre = 0 | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #6c26c2597cca6d16
+step 73 ASSIGN Productor[0]: cantidad++ => 1 | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #7489ea30837034eb
+step 74 BLOCKED Consumidor[0]: espera para entrar a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #283a936a838e8b59
+step 75 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #9e413b0136544155
+step 76 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[1]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #580280a00dbc87c1
+step 77 ASSIGN Consumidor[1]: resultado = 3 | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #4802ba9802553476
+step 78 ASSIGN Consumidor[1]: ocupado = 0 | ASSIGN Productor[0]: i++ => 4 | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #4b2297dcb74a99e6
+step 79 ASSIGN Consumidor[1]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #5b2328999ddf44d0
+step 80 BLOCKED Productor[0]: espera para entrar a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #b3cf18391b2d8984
+step 81 SIGNAL Consumidor[1]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #aa5383f06568a669
+step 82 RETURN Consumidor[1]: retorna de Buffer_Limitado.retirar, libera el monitor | ENTER Productor[1]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #586d4c3868b646b6
+step 83 WRITE Consumidor[1]: write(Consumidor 1: retiré 3) | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #f7315bd2cba511b5
+step 84 ASSIGN Productor[1]: buf[0] = 14 | ASSIGN Consumidor[1]: for#2++ => 5 | {"finished":false,"deadlock":false,"instant":84,"waiting":false} #954ad40818fc797b
+step 85 ASSIGN Productor[1]: libre = 1 | {"finished":false,"deadlock":false,"instant":85,"waiting":false} #f8c3e233c6537889
+step 86 ASSIGN Productor[1]: cantidad++ => 1 | TERMINATED Consumidor[1]: termina | {"finished":false,"deadlock":false,"instant":86,"waiting":false} #0a410cc7a9e5bfd2
+step 87 SIGNAL Productor[1]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":87,"waiting":false} #fb0d792fe6869b19
+step 88 RETURN Productor[1]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Productor[0]: entra a Buffer_Limitado.depositar | {"finished":false,"deadlock":false,"instant":88,"waiting":false} #bc761f0c054ae130
+step 89 ASSIGN Productor[1]: i++ => 5 | {"finished":false,"deadlock":false,"instant":89,"waiting":false} #0c04bc3e3426f0b6
+step 90 TERMINATED Productor[1]: termina | ASSIGN Productor[0]: buf[1] = 4 | {"finished":false,"deadlock":false,"instant":90,"waiting":false} #2eb9a4de9772fa7b
+step 91 ASSIGN Productor[0]: libre = 2 | {"finished":false,"deadlock":false,"instant":91,"waiting":false} #1c766076f034ce66
+step 92 ASSIGN Productor[0]: cantidad++ => 2 | {"finished":false,"deadlock":false,"instant":92,"waiting":false} #c69806cb7de1bbbe
+step 93 SIGNAL Productor[0]: signal(not_vacio) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":93,"waiting":false} #06d0f87e76e94687
+step 94 RETURN Productor[0]: retorna de Buffer_Limitado.depositar, libera el monitor | ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":94,"waiting":false} #55ee2484aa482d04
+step 95 ASSIGN Productor[0]: i++ => 5 | {"finished":false,"deadlock":false,"instant":95,"waiting":false} #7f723cb069184cde
+step 96 TERMINATED Productor[0]: termina | {"finished":false,"deadlock":false,"instant":96,"waiting":false} #715456b533b2e52e
+step 97 ASSIGN Consumidor[0]: resultado = 14 | {"finished":false,"deadlock":false,"instant":97,"waiting":false} #1f55d59951b47a9e
+step 98 ASSIGN Consumidor[0]: ocupado = 1 | {"finished":false,"deadlock":false,"instant":98,"waiting":false} #8bb57aacde8f009b
+step 99 ASSIGN Consumidor[0]: cantidad-- => 1 | {"finished":false,"deadlock":false,"instant":99,"waiting":false} #77a2fbd65f05a74d
+step 100 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":100,"waiting":false} #e540a38b293aed9a
+step 101 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | {"finished":false,"deadlock":false,"instant":101,"waiting":false} #2159861c50b31096
+step 102 WRITE Consumidor[0]: write(Consumidor 0: retiré 14) | {"finished":false,"deadlock":false,"instant":102,"waiting":false} #06dc95dacbec7d0d
+step 103 ASSIGN Consumidor[0]: for#2++ => 4 | {"finished":false,"deadlock":false,"instant":103,"waiting":false} #160b69ac213c3bdc
+step 104 ENTER Consumidor[0]: entra a Buffer_Limitado.retirar | {"finished":false,"deadlock":false,"instant":104,"waiting":false} #c1771a0246fcf8fb
+step 105 ASSIGN Consumidor[0]: resultado = 4 | {"finished":false,"deadlock":false,"instant":105,"waiting":false} #5b52c695712fafdf
+step 106 ASSIGN Consumidor[0]: ocupado = 2 | {"finished":false,"deadlock":false,"instant":106,"waiting":false} #b3a618b80252d6a4
+step 107 ASSIGN Consumidor[0]: cantidad-- => 0 | {"finished":false,"deadlock":false,"instant":107,"waiting":false} #a021eb43e2ad4360
+step 108 SIGNAL Consumidor[0]: signal(not_lleno) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":108,"waiting":false} #9525aa210612e6f6
+step 109 RETURN Consumidor[0]: retorna de Buffer_Limitado.retirar, libera el monitor | {"finished":false,"deadlock":false,"instant":109,"waiting":false} #1b404ecab3686027
+step 110 WRITE Consumidor[0]: write(Consumidor 0: retiré 4) | {"finished":false,"deadlock":false,"instant":110,"waiting":false} #b15dca3ff74ee666
+step 111 ASSIGN Consumidor[0]: for#2++ => 5 | {"finished":false,"deadlock":false,"instant":111,"waiting":false} #d4d7ad6d941d7770
+step 112 TERMINATED Consumidor[0]: termina | {"finished":true,"deadlock":false,"instant":112,"waiting":false} #c1c2500579680b82
+state #7a3af1a8b043197a

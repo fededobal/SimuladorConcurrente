@@ -329,6 +329,23 @@ const CANONICOS = [
         && resto.join() === '3,2,1,0,' && pasos[1].entries.length === 0 && pasos[1].waiting
         && pasos[4].snapshot.output[0]?.text === 'listo';
     }],
+  ['el proceso elegido de la cola de entrada es el que entra (ADR 0011)', `
+    monitor M { int x = 0; procedure f() { x = x + 1; } }
+    process A { M.f(); } process B { M.f(); } process C { M.f(); }`,
+    () => {
+      const entraElegido = (semilla) => {
+        motor.create(`monitor M { int x = 0; procedure f() { x = x + 1; } }
+          process A { M.f(); } process B { M.f(); } process C { M.f(); }`, semilla);
+        motor.step('ROUND_ROBIN', -1);   // A entra, B y C a la cola de entrada
+        const elegido = JSON.parse(motor.toggleChosenEntrant(2));
+        motor.step('ROUND_ROBIN', -1);
+        const r = JSON.parse(motor.step('ROUND_ROBIN', -1));
+        return elegido.instant === 1 && elegido.snapshot.processes[1].chosenToEnter
+          && r.snapshot.monitors[0].lockOwner?.id === 2 && !r.snapshot.processes[1].chosenToEnter;
+      };
+      const fueraDeLaCola = JSON.parse(motor.toggleChosenEntrant(99));
+      return [1, 2, 3, 4, 5].every(entraElegido) && typeof fueraDeLaCola.error === 'string';
+    }],
   ['indice mayor que un int no se trunca (VI-4)', `
     process P { int a[3]; int r; r = a[4294967296]; }`,
     (r) => r.finished && r.kinds.has('ERROR')],

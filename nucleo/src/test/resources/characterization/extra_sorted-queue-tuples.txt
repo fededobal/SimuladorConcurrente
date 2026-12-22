@@ -1,256 +1,256 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #016e65958226a0ed
-step 1 ENTER Cons[3]: entra a M.sacar | BLOCKED Prod: espera para entrar a M.poner | BLOCKED Cons[1]: espera para entrar a M.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #4cece04f535f8697
-step 2 DECL Cons[3]: int k = 0 | BLOCKED Cons[2]: espera para entrar a M.sacar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #e74a2caaff6a2395
-step 3 DECL Cons[3]: text s =  | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #cd82291df1ee161d
-step 4 DECL Cons[3]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #3349eb540134d6a9
-step 5 WAIT Cons[3]: wait(hay) - libera el monitor y se demora | ENTER Cons[1]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #400e86799a3f3805
-step 6 DECL Cons[1]: int k = 0 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #6547d2307071cefd
-step 7 DECL Cons[1]: text s =  | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #17f08e1bfef81207
-step 8 DECL Cons[1]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #ada4afcef569216a
-step 9 WAIT Cons[1]: wait(hay) - libera el monitor y se demora | ENTER Cons[2]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #e2d57e737f500118
-step 10 DECL Cons[2]: int k = 0 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #992d6b837a764855
-step 11 DECL Cons[2]: text s =  | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #4ac94c727505a31c
-step 12 DECL Cons[2]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #cc111513f86262f4
-step 13 WAIT Cons[2]: wait(hay) - libera el monitor y se demora | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #2e09b53e32f7a730
-step 14 PUSH Prod: push(c, (3, c, 1.5)) | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #1b60ad8c9d0af244
-step 15 SIGNAL_ALL Prod: signal_all(hay) - despierta a 3 proceso(s) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #1de59b67ddb9a425
-step 16 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #3a33a4b6ab643e63
-step 17 BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #0d7b02f257043818
-step 18 POP Cons[3]: pop(c) => (3, c, 1.5) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #2ad58066546ac87c
-step 19 WRITE Cons[3]: write(3c1.5) | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #a8bb6fe70ce9e273
-step 20 RETURN Cons[3]: retorna de M.sacar, libera el monitor | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #42892c7fe0c49b32
-step 21 PUSH Prod: push(c, (1, a, 0.5)) | TERMINATED Cons[3]: termina | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #7b52f7457247adcd
-step 22 SIGNAL_ALL Prod: signal_all(hay) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #4fe6d9245430ee27
-step 23 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[2]: reingresa a M | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #b0417656e684d99f
-step 24 BLOCKED Prod: espera para entrar a M.poner | POP Cons[2]: pop(c) => (1, a, 0.5) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #56302e3b2a337978
-step 25 WRITE Cons[2]: write(1a0.5) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #b3076b45b913661d
-step 26 RETURN Cons[2]: retorna de M.sacar, libera el monitor | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #377d8aa4fd2f6e41
-step 27 PUSH Prod: push(c, (2, b, 1.0)) | TERMINATED Cons[2]: termina | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #17f2fd4d2f110257
-step 28 SIGNAL_ALL Prod: signal_all(hay) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #9bccff291e98bdfd
-step 29 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[1]: reingresa a M | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #00c5ad3cbbbc8215
-step 30 POP Cons[1]: pop(c) => (2, b, 1.0) | TERMINATED Prod: termina | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #1fc15ddedcc71683
-step 31 WRITE Cons[1]: write(2b1.0) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #9c7e52018a0b6b49
-step 32 RETURN Cons[1]: retorna de M.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #89ec2da2837c3f3a
-step 33 TERMINATED Cons[1]: termina | {"finished":true,"deadlock":false,"instant":33,"waiting":false} #f5d5e0d086a8df28
-state #8ef54d87622322d5
+create {"finished":false,"deadlock":false} #76caf536071a8980
+step 1 ENTER Cons[3]: entra a M.sacar | BLOCKED Prod: espera para entrar a M.poner | BLOCKED Cons[1]: espera para entrar a M.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #795a081e06aea50a
+step 2 DECL Cons[3]: int k = 0 | BLOCKED Cons[2]: espera para entrar a M.sacar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #5235efebbc2eb1cb
+step 3 DECL Cons[3]: text s =  | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #d27319ed0851fa42
+step 4 DECL Cons[3]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #508ff00e73dba3b3
+step 5 WAIT Cons[3]: wait(hay) - libera el monitor y se demora | ENTER Cons[1]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #70532d4c6440f3dc
+step 6 DECL Cons[1]: int k = 0 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #a624baa6e29b58c0
+step 7 DECL Cons[1]: text s =  | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #b3dc43496c5c5741
+step 8 DECL Cons[1]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #a93bd3e0a0bfa16b
+step 9 WAIT Cons[1]: wait(hay) - libera el monitor y se demora | ENTER Cons[2]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #5c7dc494d57f64ca
+step 10 DECL Cons[2]: int k = 0 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #278f7a2a2891e356
+step 11 DECL Cons[2]: text s =  | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #8fac4d306b12530f
+step 12 DECL Cons[2]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #bf7754d9a28e5be6
+step 13 WAIT Cons[2]: wait(hay) - libera el monitor y se demora | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #d4c756a44ac30f94
+step 14 PUSH Prod: push(c, (3, c, 1.5)) | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #2a6ff0074d4f7bcf
+step 15 SIGNAL_ALL Prod: signal_all(hay) - despierta a 3 proceso(s) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #f3249fb98a55fada
+step 16 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #d19fa5cc0705471b
+step 17 BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #6cd13f598cf9ee0e
+step 18 POP Cons[3]: pop(c) => (3, c, 1.5) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #2738510b2b988094
+step 19 WRITE Cons[3]: write(3c1.5) | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #446cd155bc76d23b
+step 20 RETURN Cons[3]: retorna de M.sacar, libera el monitor | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #7f380387e5bb5502
+step 21 PUSH Prod: push(c, (1, a, 0.5)) | TERMINATED Cons[3]: termina | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #9785cf64cd108cd1
+step 22 SIGNAL_ALL Prod: signal_all(hay) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #a140e9c8baf4e49d
+step 23 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[2]: reingresa a M | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #c764623c6fba647e
+step 24 BLOCKED Prod: espera para entrar a M.poner | POP Cons[2]: pop(c) => (1, a, 0.5) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #36ada3a2308c5398
+step 25 WRITE Cons[2]: write(1a0.5) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #71c136fde002f4fb
+step 26 RETURN Cons[2]: retorna de M.sacar, libera el monitor | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #1421e5f7abe0af48
+step 27 PUSH Prod: push(c, (2, b, 1.0)) | TERMINATED Cons[2]: termina | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #4c62a747fccc99ee
+step 28 SIGNAL_ALL Prod: signal_all(hay) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #97a3b1d5c67ffe9d
+step 29 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[1]: reingresa a M | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #55b55cac8b790516
+step 30 POP Cons[1]: pop(c) => (2, b, 1.0) | TERMINATED Prod: termina | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #b89a3ed94a3625c4
+step 31 WRITE Cons[1]: write(2b1.0) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #8db43c22e68fb13f
+step 32 RETURN Cons[1]: retorna de M.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #55c786c0165c109f
+step 33 TERMINATED Cons[1]: termina | {"finished":true,"deadlock":false,"instant":33,"waiting":false} #8faac730f5970c75
+state #948d3236653dc51c
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #5e4a61b6e64bc6a6
-step 1 #5b18ebcb8f660232
-step 2 #e7558507250eba83
-step 3 #cd82291df1ee161d
-step 4 #3349eb540134d6a9
-step 5 #400e86799a3f3805
-step 6 #6547d2307071cefd
-step 7 #17f08e1bfef81207
-step 8 #ada4afcef569216a
-step 9 #e2d57e737f500118
-step 10 #992d6b837a764855
-step 11 #4ac94c727505a31c
-step 12 #cc111513f86262f4
-step 13 #2e09b53e32f7a730
-step 14 #1b60ad8c9d0af244
-step 15 #1de59b67ddb9a425
-step 16 #ea77b29a89473310
-step 17 #6b437bc0b89eb7bc
-step 18 #225c026efb8aa6cd
-step 19 #9d030e789a64a6f5
-step 20 #b4f33c26156768da
-step 21 #77dae8353525fc71
-step 22 #006b8918feb79751
-step 23 #452047d707881159
-step 24 #a60dd37fe6d0d393
-step 25 #6ba4b7e1bc7f3cc3
-step 26 #41568dd0d0918feb
-step 27 #4eec9dc9564a99ae
-step 28 #701cd1ce0368cc4f
-step 29 #e44fc76aa49bc3ce
-step 30 #6e33526ef757be40
-step 31 #5816fac529aec62d
-step 32 #9247f4502bc025e1
-step 33 #ae81391d3896aae5
-step 34 #66dac6c23f5a8a70
-step 35 #968a030de26e759d
-state #f9be6e5c27a3be89
+create {"finished":false,"deadlock":false} #a42e35e086543697
+step 1 #c465f52c8a1c965e
+step 2 #fe5968d90bdb8f16
+step 3 #d27319ed0851fa42
+step 4 #508ff00e73dba3b3
+step 5 #70532d4c6440f3dc
+step 6 #a624baa6e29b58c0
+step 7 #b3dc43496c5c5741
+step 8 #a93bd3e0a0bfa16b
+step 9 #5c7dc494d57f64ca
+step 10 #278f7a2a2891e356
+step 11 #8fac4d306b12530f
+step 12 #bf7754d9a28e5be6
+step 13 #d4c756a44ac30f94
+step 14 #2a6ff0074d4f7bcf
+step 15 #f3249fb98a55fada
+step 16 #e7683ae330530340
+step 17 #5dfb136997959647
+step 18 #50b809da5e044b59
+step 19 #a64c349a6b92f5d1
+step 20 #4a108f5992533233
+step 21 #979f7a0a996741cd
+step 22 #0368708d26512800
+step 23 #83b688e176e54afc
+step 24 #afada658599aa817
+step 25 #37a7452606aec394
+step 26 #26c9f20c1d5f7ea5
+step 27 #449d3a1de471ee04
+step 28 #b23671f043ff0e0a
+step 29 #d317a35d84d4f245
+step 30 #e95c7209dafd860a
+step 31 #4e988303fc5e939a
+step 32 #546bdb83f038902c
+step 33 #98905fd2b55dc456
+step 34 #11124d41418692f5
+step 35 #0c49ea54c1534eaf
+state #916e0a6912875670
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #2506c1f3bf56de6a
-step 1 #2dba033497734ce9
-step 2 #95d3664ae08c9a89
-step 3 #a4d1029242b38c36
-step 4 #69dd30d68e386a4e
-step 5 #e71ccbc7300148e0
-step 6 #0d57279dcd44ee71
-step 7 #caaffb0e2948595d
-step 8 #ef07262dbdbf851f
-step 9 #2b6632df0eaeabc4
-step 10 #b54e9582e2e4f91a
-step 11 #3eb77678a20fa29f
-step 12 #9165ffe0d9160d99
-step 13 #ae0bcf248295b52c
-step 14 #5ed0b7ac7d95019a
-step 15 #0dbf2d3eab912ffc
-step 16 #034283a724cc5cbe
-step 17 #1b19766d8f3b9456
-step 18 #b63a2788b5d50c8d
-step 19 #e8f29d31a31e460d
-step 20 #972a1e0eb7c4ada2
-step 21 #11b3c03f5d47b57e
-step 22 #3c0b7bb5c4fb132a
-step 23 #b3eb3ffb0e0329ed
-step 24 #c55af1d3696294f9
-step 25 #25a22b22828f1ccb
-step 26 #10932c8bdd4407ee
-step 27 #ee632f14397da85f
-step 28 #6d9d214ad74598ce
-step 29 #b9920cc0b7306e7d
-step 30 #380a5ac72c2f3c88
-step 31 #678e42ba4382a665
-step 32 #059d2743516face3
-step 33 #6e75a6088c424dc1
-step 34 #cac49bc6df2c408f
-step 35 #500f7a3c44368e55
-state #6a5109d1c989d8b1
+create {"finished":false,"deadlock":false} #e68b6065b61dc523
+step 1 #78c539e27a98775c
+step 2 #652d96b7663c6999
+step 3 #5aad5ad799b66fca
+step 4 #8f146ddb4e37bee5
+step 5 #e51b01ac7524a914
+step 6 #e315fd3cf66c674f
+step 7 #cf5e008682cc7b44
+step 8 #f9addddd0520f49e
+step 9 #b87822bd285ef0aa
+step 10 #73061501707a7be4
+step 11 #27135cf22e75145a
+step 12 #9d6b85bcbfd4014e
+step 13 #8f77cf47185ab558
+step 14 #f360c0633215a341
+step 15 #865aae3d101cd133
+step 16 #9436514c12b9517b
+step 17 #09b840b6f51f63c2
+step 18 #5378834faa5b653e
+step 19 #654669d24b107ddd
+step 20 #792fa1b988b92bf3
+step 21 #9d61899365a1b77d
+step 22 #bfb9ba93b775fcf3
+step 23 #b07837819ef3aa27
+step 24 #66fc6956d2141289
+step 25 #fe32f74bbfdf2d78
+step 26 #d517e46d1822e6ac
+step 27 #3039ea8dc264a54d
+step 28 #087b19247695f3a5
+step 29 #49a37e791933f368
+step 30 #501581527344bdaf
+step 31 #850f79cf8fc66d5b
+step 32 #76f8b8706bf6d9fa
+step 33 #ff883b741ed6f774
+step 34 #7aa09a3506aa5616
+step 35 #6134c4b89583a4d4
+state #c074dfc3da9054e0
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #016e65958226a0ed
-step 1 ENTER Prod: entra a M.poner | BLOCKED Cons[1]: espera para entrar a M.sacar | BLOCKED Cons[2]: espera para entrar a M.sacar | BLOCKED Cons[3]: espera para entrar a M.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #8f64f69e44337c34
-step 2 PUSH Prod: push(c, (3, c, 1.5)) | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #00b5fa1357556c82
-step 3 SIGNAL_ALL Prod: signal_all(hay) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #9748d8f8b62776ef
-step 4 RETURN Prod: retorna de M.poner, libera el monitor | ENTER Cons[1]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #74861a0a95bfbb93
-step 5 DECL Cons[1]: int k = 0 | BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #0dec54c15b65437c
-step 6 DECL Cons[1]: text s =  | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #9f7f958662425327
-step 7 DECL Cons[1]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #d32e783ee23b2622
-step 8 POP Cons[1]: pop(c) => (3, c, 1.5) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #4c971b26ca3bd618
-step 9 WRITE Cons[1]: write(3c1.5) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #a12b2868a8abdc09
-step 10 RETURN Cons[1]: retorna de M.sacar, libera el monitor | ENTER Cons[3]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #47b825167194f3f9
-step 11 DECL Cons[3]: int k = 0 | TERMINATED Cons[1]: termina | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #0df1a04e48a06daa
-step 12 DECL Cons[3]: text s =  | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #59cc7b38243e8ba6
-step 13 DECL Cons[3]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #d16ecba150cdc0e1
-step 14 WAIT Cons[3]: wait(hay) - libera el monitor y se demora | ENTER Cons[2]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #4c7b834d6f998ec2
-step 15 DECL Cons[2]: int k = 0 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #a6cc8cdd0de528b1
-step 16 DECL Cons[2]: text s =  | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #65dfa8cb8681c886
-step 17 DECL Cons[2]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #45ef0d86c2d16f6a
-step 18 WAIT Cons[2]: wait(hay) - libera el monitor y se demora | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #2a89e4c072c4b9c3
-step 19 PUSH Prod: push(c, (1, a, 0.5)) | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #0f2525d80ce1a3e2
-step 20 SIGNAL_ALL Prod: signal_all(hay) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #92833d4a2a6bac92
-step 21 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[2]: reingresa a M | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #0a7fb536df9aa246
-step 22 POP Cons[2]: pop(c) => (1, a, 0.5) | BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #0e26701d447063a1
-step 23 WRITE Cons[2]: write(1a0.5) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #688c720e11037f88
-step 24 RETURN Cons[2]: retorna de M.sacar, libera el monitor | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #c19b9114dfd27ae7
-step 25 PUSH Prod: push(c, (2, b, 1.0)) | TERMINATED Cons[2]: termina | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #e35a0d1c6ae4e049
-step 26 SIGNAL_ALL Prod: signal_all(hay) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #31f5d25ba79c4344
-step 27 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #62254677691c5707
-step 28 POP Cons[3]: pop(c) => (2, b, 1.0) | TERMINATED Prod: termina | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #2ff95449bb80aa45
-step 29 WRITE Cons[3]: write(2b1.0) | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #bb75b82eb8eb1df2
-step 30 RETURN Cons[3]: retorna de M.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #5d2176da8cf9f78c
-step 31 TERMINATED Cons[3]: termina | {"finished":true,"deadlock":false,"instant":31,"waiting":false} #7edbdf530a7e4d1f
-state #7aa45fe6808cd556
+create {"finished":false,"deadlock":false} #76caf536071a8980
+step 1 ENTER Prod: entra a M.poner | BLOCKED Cons[1]: espera para entrar a M.sacar | BLOCKED Cons[2]: espera para entrar a M.sacar | BLOCKED Cons[3]: espera para entrar a M.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #0ea84b753676452a
+step 2 PUSH Prod: push(c, (3, c, 1.5)) | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #76adc810d90523b1
+step 3 SIGNAL_ALL Prod: signal_all(hay) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #fdb47adbb938e6c3
+step 4 RETURN Prod: retorna de M.poner, libera el monitor | ENTER Cons[1]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #a394643393f4dfcc
+step 5 DECL Cons[1]: int k = 0 | BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #19080d153190cdb0
+step 6 DECL Cons[1]: text s =  | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #ab9e585d54e91372
+step 7 DECL Cons[1]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #d56bc81c7dd8f4ca
+step 8 POP Cons[1]: pop(c) => (3, c, 1.5) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #86da409f61d8a79a
+step 9 WRITE Cons[1]: write(3c1.5) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #2806205a8ac0a6f8
+step 10 RETURN Cons[1]: retorna de M.sacar, libera el monitor | ENTER Cons[3]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #255f94b05ef7be38
+step 11 DECL Cons[3]: int k = 0 | TERMINATED Cons[1]: termina | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #e6a00a6e904e0b84
+step 12 DECL Cons[3]: text s =  | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #c3a20d9040ea9a87
+step 13 DECL Cons[3]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #777e05639a891d62
+step 14 WAIT Cons[3]: wait(hay) - libera el monitor y se demora | ENTER Cons[2]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #9af24144e734e627
+step 15 DECL Cons[2]: int k = 0 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #30e3f46eef04dd52
+step 16 DECL Cons[2]: text s =  | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #b746893bdae80dd5
+step 17 DECL Cons[2]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #69ba21d6694a3c52
+step 18 WAIT Cons[2]: wait(hay) - libera el monitor y se demora | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #d4f79eb1bf7fe254
+step 19 PUSH Prod: push(c, (1, a, 0.5)) | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #a63ddaae2472e727
+step 20 SIGNAL_ALL Prod: signal_all(hay) - despierta a 2 proceso(s) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #7214acb226dbeb1d
+step 21 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[2]: reingresa a M | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #3ca33927d8068526
+step 22 POP Cons[2]: pop(c) => (1, a, 0.5) | BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #2f84b258672866be
+step 23 WRITE Cons[2]: write(1a0.5) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #02fc154d349df733
+step 24 RETURN Cons[2]: retorna de M.sacar, libera el monitor | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #816d6a9ec0184b6a
+step 25 PUSH Prod: push(c, (2, b, 1.0)) | TERMINATED Cons[2]: termina | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #1c63093823d6f734
+step 26 SIGNAL_ALL Prod: signal_all(hay) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #35a9e32ecbb38050
+step 27 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #5bd85cc22ded0acf
+step 28 POP Cons[3]: pop(c) => (2, b, 1.0) | TERMINATED Prod: termina | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #895fdc520a3cc2c2
+step 29 WRITE Cons[3]: write(2b1.0) | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #a6d042cda3dfc775
+step 30 RETURN Cons[3]: retorna de M.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #5f035c69826a6e29
+step 31 TERMINATED Cons[3]: termina | {"finished":true,"deadlock":false,"instant":31,"waiting":false} #83dfcfca67334a23
+state #b02f21cddc4d935b
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #5e4a61b6e64bc6a6
-step 1 #8f64f69e44337c34
-step 2 #00b5fa1357556c82
-step 3 #9748d8f8b62776ef
-step 4 #74861a0a95bfbb93
-step 5 #0dec54c15b65437c
-step 6 #9f7f958662425327
-step 7 #d32e783ee23b2622
-step 8 #4c971b26ca3bd618
-step 9 #a12b2868a8abdc09
-step 10 #47b825167194f3f9
-step 11 #0df1a04e48a06daa
-step 12 #59cc7b38243e8ba6
-step 13 #d16ecba150cdc0e1
-step 14 #4c7b834d6f998ec2
-step 15 #a6cc8cdd0de528b1
-step 16 #65dfa8cb8681c886
-step 17 #45ef0d86c2d16f6a
-step 18 #2a89e4c072c4b9c3
-step 19 #0f2525d80ce1a3e2
-step 20 #92833d4a2a6bac92
-step 21 #467554354f148987
-step 22 #c308f60c0ea1b5d5
-step 23 #86110820cc707156
-step 24 #11e194f593a9e920
-step 25 #70403373628a2fa9
-step 26 #1c0099c6c4abe98e
-step 27 #9393d7f92359647c
-step 28 #30828a070d252381
-step 29 #a29e46cf884e658c
-step 30 #deaa1421a3d5c1a8
-step 31 #e16fba59211097df
-step 32 #e3a76eba32daefb5
-state #b43a2573649062c4
+create {"finished":false,"deadlock":false} #a42e35e086543697
+step 1 #0ea84b753676452a
+step 2 #76adc810d90523b1
+step 3 #fdb47adbb938e6c3
+step 4 #a394643393f4dfcc
+step 5 #19080d153190cdb0
+step 6 #ab9e585d54e91372
+step 7 #d56bc81c7dd8f4ca
+step 8 #86da409f61d8a79a
+step 9 #2806205a8ac0a6f8
+step 10 #255f94b05ef7be38
+step 11 #e6a00a6e904e0b84
+step 12 #c3a20d9040ea9a87
+step 13 #777e05639a891d62
+step 14 #9af24144e734e627
+step 15 #30e3f46eef04dd52
+step 16 #b746893bdae80dd5
+step 17 #69ba21d6694a3c52
+step 18 #d4f79eb1bf7fe254
+step 19 #a63ddaae2472e727
+step 20 #7214acb226dbeb1d
+step 21 #1634a1970ecfa1d8
+step 22 #26c614a9b9f12246
+step 23 #ab5ff3f12ae6ce09
+step 24 #818221d7771e91de
+step 25 #f63046513651c18f
+step 26 #5263c719bf6b5c5b
+step 27 #e734c38c0404fd6c
+step 28 #d2424556877b59df
+step 29 #1dc254cd8b0009b1
+step 30 #1958ec6ca769a141
+step 31 #90434e9f85c51a93
+step 32 #5b4212b14caa8ae9
+state #f223ab34ead319e0
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #2506c1f3bf56de6a
-step 1 #8f64f69e44337c34
-step 2 #00b5fa1357556c82
-step 3 #9748d8f8b62776ef
-step 4 #490a2d5d0311a420
-step 5 #2def3fab53e9fe02
-step 6 #a9dd54c4d00eb8e8
-step 7 #8252b8a8f8254b4b
-step 8 #6d7835b0916cfbaf
-step 9 #384563d5a23adab7
-step 10 #379301c55d6539b2
-step 11 #10d43666215713ad
-step 12 #d2a73a2f1865f33e
-step 13 #62795eb52e83aade
-step 14 #48d6822dc5b6686e
-step 15 #c7ccf193ed13320a
-step 16 #c07e9801d4c2aa8c
-step 17 #f67ea595bb6590c8
-step 18 #c1a9dab08ebab5b0
-step 19 #35e49ce34d4a3a68
-step 20 #90aca9fb5429c033
-step 21 #1104d9e7269c4040
-step 22 #897a09c86941432c
-step 23 #8db20d858e0177f8
-step 24 #857b2152e21d21af
-step 25 #b5bbbe4acc7fe846
-step 26 #6244da0ac2069d6f
-step 27 #db7be21e50f45cd5
-step 28 #e7fdb6d073270f43
-step 29 #835ff2e64c6d5b9f
-step 30 #231bc242cc17af52
-step 31 #e4b72c68e42d5e40
-state #74e206fafd01aeba
+create {"finished":false,"deadlock":false} #e68b6065b61dc523
+step 1 #0ea84b753676452a
+step 2 #76adc810d90523b1
+step 3 #fdb47adbb938e6c3
+step 4 #b622344508270713
+step 5 #baf34c18d4c1bec7
+step 6 #a951dc1f08abb47c
+step 7 #9039c991ec2b165d
+step 8 #579ddad24c2a83bd
+step 9 #fb7e703ff80903ed
+step 10 #650635bc9276fe66
+step 11 #b00088d4acc13b4a
+step 12 #16a7f3a1da16e944
+step 13 #4eb1d0d65361ef89
+step 14 #f86ace5c44822819
+step 15 #4e4f25bf5ed97a34
+step 16 #d086b6ec553074df
+step 17 #8b3a27cd986b1253
+step 18 #819f24a1ba9281ee
+step 19 #6696f25ab670382c
+step 20 #c05f3a9a0b5861d1
+step 21 #3a545324c28faca7
+step 22 #5ce6992cecaabff4
+step 23 #a6587691e430ad15
+step 24 #c21023fa263e9221
+step 25 #5d6ce5777a85262f
+step 26 #1bcd067421aaab62
+step 27 #119d658e8b928ca9
+step 28 #947f84a650a15950
+step 29 #fb56c60bca1d8b14
+step 30 #84f00ec3b3ebf276
+step 31 #4b22874227756bb5
+state #87d3849acd5a5863
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #016e65958226a0ed
-step 1 ENTER Cons[1]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #3d4ff330f63f84a7
-step 2 BLOCKED Cons[2]: espera para entrar a M.sacar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #360c7842f5845d4c
-step 3 BLOCKED Cons[3]: espera para entrar a M.sacar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #2e4b3899ca55f32f
-step 4 BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #d86fbb3f7c38673f
-step 5 DECL Cons[1]: int k = 0 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #3d0454532b15999f
-step 6 DECL Cons[1]: text s =  | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #e1146a845a3140a8
-step 7 DECL Cons[1]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #5e6808515a3943c5
-step 8 WAIT Cons[1]: wait(hay) - libera el monitor y se demora | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #eccae52b74ed8467
-step 9 PUSH Prod: push(c, (3, c, 1.5)) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #cece1497dae0add6
-step 10 SIGNAL_ALL Prod: signal_all(hay) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #e853c625b38c977f
-step 11 RETURN Prod: retorna de M.poner, libera el monitor | ENTER Cons[2]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #9462f18bef6fb1e2
-step 12 BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #f1efa31c2773acb7
-step 13 DECL Cons[2]: int k = 0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #7133d1fc23b0d522
-step 14 DECL Cons[2]: text s =  | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #5f07ecd03dd9717c
-step 15 DECL Cons[2]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #ddfaebf1a70e9d47
-step 16 POP Cons[2]: pop(c) => (3, c, 1.5) | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #8d2126c25c61360a
-step 17 WRITE Cons[2]: write(3c1.5) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #d9fbee9a20a3a4fb
-step 18 RETURN Cons[2]: retorna de M.sacar, libera el monitor | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #2fa6a124b1ad3977
-step 19 TERMINATED Cons[2]: termina | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #f7ddcd7f1746293b
-step 20 PUSH Prod: push(c, (1, a, 0.5)) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #939a031a33758009
-step 21 SIGNAL_ALL Prod: signal_all(hay) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #289f296ff0f5c09b
-step 22 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[1]: reingresa a M | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #901bda411d85bf14
-step 23 POP Cons[1]: pop(c) => (1, a, 0.5) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #1b584dc9f0e91beb
-step 24 BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #0e545c02b3fed86f
-step 25 WRITE Cons[1]: write(1a0.5) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #2eb7e6bf483b37e2
-step 26 RETURN Cons[1]: retorna de M.sacar, libera el monitor | ENTER Cons[3]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #6ccf54ad01f05875
-step 27 DECL Cons[3]: int k = 0 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #3a3588755131f3ed
-step 28 DECL Cons[3]: text s =  | TERMINATED Cons[1]: termina | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #950d6794e5655ea0
-step 29 DECL Cons[3]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #43488cbb87a89060
-step 30 WAIT Cons[3]: wait(hay) - libera el monitor y se demora | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #4ac88bfde686e4b4
-step 31 PUSH Prod: push(c, (2, b, 1.0)) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #190c96b96f1ce7d8
-step 32 SIGNAL_ALL Prod: signal_all(hay) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #61ec1eed79b12f67
-step 33 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #4d45502579f0d78a
-step 34 TERMINATED Prod: termina | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #223bedf5d220bcb4
-step 35 POP Cons[3]: pop(c) => (2, b, 1.0) | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #103fc38abeaa7e26
-step 36 WRITE Cons[3]: write(2b1.0) | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #dc4b0022e7a1bc24
-step 37 RETURN Cons[3]: retorna de M.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #f7ec6713af919d1f
-step 38 TERMINATED Cons[3]: termina | {"finished":true,"deadlock":false,"instant":38,"waiting":false} #91c1f778107e8164
-state #b2977fb19d442dee
+create {"finished":false,"deadlock":false} #76caf536071a8980
+step 1 ENTER Cons[1]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #49aac0cf242b87c4
+step 2 BLOCKED Cons[2]: espera para entrar a M.sacar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #38c789b287bf9577
+step 3 BLOCKED Cons[3]: espera para entrar a M.sacar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #853ea26b17f12c83
+step 4 BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #9b0e86fcbdcd8da5
+step 5 DECL Cons[1]: int k = 0 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #a16aa18dc9168560
+step 6 DECL Cons[1]: text s =  | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #76448f6dfdd59fb6
+step 7 DECL Cons[1]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #65845345f5caaac2
+step 8 WAIT Cons[1]: wait(hay) - libera el monitor y se demora | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #bb5edf725946d0e5
+step 9 PUSH Prod: push(c, (3, c, 1.5)) | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #319c29fc67695bd5
+step 10 SIGNAL_ALL Prod: signal_all(hay) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #97452e06dd8b3ced
+step 11 RETURN Prod: retorna de M.poner, libera el monitor | ENTER Cons[2]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #dd301cc00824d100
+step 12 BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #eb99594501f083a5
+step 13 DECL Cons[2]: int k = 0 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #2ce7c5607825130d
+step 14 DECL Cons[2]: text s =  | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #7cd885c3ff86b69e
+step 15 DECL Cons[2]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #c298c24db08fb72c
+step 16 POP Cons[2]: pop(c) => (3, c, 1.5) | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #0032add33fdab7fa
+step 17 WRITE Cons[2]: write(3c1.5) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #f2f64b4ed3e007c9
+step 18 RETURN Cons[2]: retorna de M.sacar, libera el monitor | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #75ff924eb150b7ab
+step 19 TERMINATED Cons[2]: termina | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #42831d0df24123fc
+step 20 PUSH Prod: push(c, (1, a, 0.5)) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #7a777b53eeeb0f48
+step 21 SIGNAL_ALL Prod: signal_all(hay) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #85fb41626d483106
+step 22 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[1]: reingresa a M | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #174a6c04acc36d0b
+step 23 POP Cons[1]: pop(c) => (1, a, 0.5) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #7f99a7d73fbc245a
+step 24 BLOCKED Prod: espera para entrar a M.poner | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #63497ed9c85d1195
+step 25 WRITE Cons[1]: write(1a0.5) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #5450d36fb39ecb87
+step 26 RETURN Cons[1]: retorna de M.sacar, libera el monitor | ENTER Cons[3]: entra a M.sacar | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #b97e7c309289c062
+step 27 DECL Cons[3]: int k = 0 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #7a8cae720084e32d
+step 28 DECL Cons[3]: text s =  | TERMINATED Cons[1]: termina | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #55ac6064df1e66e5
+step 29 DECL Cons[3]: double d = 0.0 | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #94689c8d562a17f6
+step 30 WAIT Cons[3]: wait(hay) - libera el monitor y se demora | ENTER Prod: entra a M.poner | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #4bf7a19365528f13
+step 31 PUSH Prod: push(c, (2, b, 1.0)) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #dd804830091f00a7
+step 32 SIGNAL_ALL Prod: signal_all(hay) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #8b9507246bac2567
+step 33 RETURN Prod: retorna de M.poner, libera el monitor | REENTER Cons[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #60a4228527c1fb71
+step 34 TERMINATED Prod: termina | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #b2a7c0ffd62e7b2a
+step 35 POP Cons[3]: pop(c) => (2, b, 1.0) | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #09fcf71f31cb1dcc
+step 36 WRITE Cons[3]: write(2b1.0) | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #fbe93d405c12139f
+step 37 RETURN Cons[3]: retorna de M.sacar, libera el monitor | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #23896b5f4315c4da
+step 38 TERMINATED Cons[3]: termina | {"finished":true,"deadlock":false,"instant":38,"waiting":false} #7be7d70b015ff1dd
+state #3fd9364fe6433553

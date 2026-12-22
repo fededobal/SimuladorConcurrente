@@ -1,744 +1,744 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #5420d78636a0eb97
-step 1 DECL Cliente[3]: int idE = 0 | DECL Empleado[1]: text datos =  | DECL Cliente[2]: int idE = 0 | DECL Cliente[1]: int idE = 0 | DECL Cliente[0]: int idE = 0 | DECL Cliente[5]: int idE = 0 | DECL Empleado[2]: text datos =  | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #7f268a053f61c935
-step 2 DECL Cliente[5]: text papel =  | DECL Cliente[4]: int idE = 0 | DECL Cliente[3]: text papel =  | DECL Cliente[1]: text papel =  | DECL Cliente[0]: text papel =  | DECL Empleado[1]: text res =  | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #94cbb786e69f3000
-step 3 DECL Cliente[0]: text res =  | DECL Cliente[1]: text res =  | DECL Empleado[0]: text datos =  | DECL Empleado[2]: text res =  | DECL Cliente[3]: text res =  | DECL Cliente[2]: text papel =  | DECL Cliente[5]: text res =  | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #e0c200e10dfbbd62
-step 4 DECL Empleado[1]: bool hay = true | ASSIGN Cliente[0]: papel = papeles de 0 | ASSIGN Cliente[1]: papel = papeles de 1 | DECL Empleado[2]: bool hay = true | ASSIGN Cliente[5]: papel = papeles de 5 | DECL Cliente[4]: text papel =  | ASSIGN Cliente[3]: papel = papeles de 3 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #12eb5a17ce48abf9
-step 5 ENTER Cliente[1]: entra a Banco.Llegada | DECL Empleado[0]: text res =  | BLOCKED Cliente[5]: espera para entrar a Banco.Llegada | BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | DECL Cliente[4]: text res =  | BLOCKED Cliente[3]: espera para entrar a Banco.Llegada | DECL Cliente[2]: text res =  | BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #6f73e8267119a992
-step 6 DECL Empleado[0]: bool hay = true | ASSIGN Cliente[4]: papel = papeles de 4 | BLOCKED Cliente[0]: espera para entrar a Banco.Llegada | ASSIGN Cliente[2]: papel = papeles de 2 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #ff2aa6830b07c986
-step 7 ASSIGN Cliente[1]: esperando++ => 1 | BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | BLOCKED Cliente[2]: espera para entrar a Banco.Llegada | BLOCKED Cliente[4]: espera para entrar a Banco.Llegada | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #f3a83e65b435afb7
-step 8 WAIT Cliente[1]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[2]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #6177759b2feea9b7
-step 9 ASSIGN Cliente[2]: esperando++ => 2 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #cbe4a3ae03173a98
-step 10 WAIT Cliente[2]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #ed16a3763887bb9a
-step 11 ASSIGN Empleado[1]: hay = true | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #fb6761054910c5ce
-step 12 ASSIGN Empleado[1]: faltan-- => 5 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #18081a711304ee9b
-step 13 PUSH Empleado[1]: push(elibres, 1) | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #fc90f5f8ee0b654f
-step 14 ASSIGN Empleado[1]: esperando-- => 1 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #292eae48e48a3b65
-step 15 SIGNAL Empleado[1]: signal(esperaC) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #85b4574a473466ee
-step 16 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[1]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #a03e0a58c4be3421
-step 17 ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #b64dc79b88b8648f
-step 18 POP Cliente[1]: pop(elibres) => 1 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #8ed0e9d750128b98
-step 19 WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | RETURN Cliente[1]: retorna de Banco.Llegada, libera el monitor | ENTER Cliente[3]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #828d2f0292013ce7
-step 20 ASSIGN Cliente[3]: esperando++ => 2 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #f70b4bfaf3951323
-step 21 ENTER Cliente[1]: entra a Escritorio[1].Atencion | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #59e6a1741d3b4e24
-step 22 WAIT Cliente[3]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[4]: entra a Banco.Llegada | ASSIGN Cliente[1]: datos = papeles de 1 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #7b66955ef3dfd5b4
-step 23 ASSIGN Cliente[4]: esperando++ => 3 | ASSIGN Cliente[1]: listo = true | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #0cae9550cea85b18
-step 24 SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #535915b2c8eefc5e
-step 25 WAIT Cliente[1]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | WAIT Cliente[4]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[5]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #1af35e0688882772
-step 26 ASSIGN Cliente[5]: esperando++ => 4 | ASSIGN Empleado[1]: D = papeles de 1 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #f227ac499aeafce1
-step 27 RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | WAIT Cliente[5]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #98d2452ecd88e29a
-step 28 ASSIGN Empleado[1]: res = papeles de 1: resuelto | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #0085050ff9074749
-step 29 ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | ASSIGN Empleado[0]: hay = true | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #e7f827c1f8ce0f2c
-step 30 ASSIGN Empleado[0]: faltan-- => 4 | ASSIGN Empleado[1]: resultados = papeles de 1: resuelto | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #39df177ecd7d0fca
-step 31 SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[1] (compite por el monitor) | PUSH Empleado[0]: push(elibres, 0) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #fb560e1d2709c392
-step 32 ASSIGN Empleado[0]: esperando-- => 3 | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #58333cfcf70c8505
-step 33 SIGNAL Empleado[0]: signal(esperaC) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #dde7570b8b27e925
-step 34 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ENTER Cliente[0]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #819c728f133c4ee2
-step 35 ASSIGN Cliente[0]: esperando++ => 4 | ASSIGN Cliente[1]: R = papeles de 1: resuelto | ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #0e9002bc995231fc
-step 36 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #89d8d1ebf4b775fe
-step 37 SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #bf11d14110d9295c
-step 38 RETURN Cliente[1]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #f93d8286a54131bc
-step 39 WRITE Cliente[1]: write(Cliente 1: me atendió el empleado 1) | WAIT Cliente[0]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[2]: entra a Banco.Proximo | ASSIGN Empleado[1]: listo = false | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #ac67f61e60bd3a8a
-step 40 TERMINATED Cliente[1]: termina | RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #75cbe911ab1673d2
-step 41 ASSIGN Empleado[2]: hay = true | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #ac787515bec14562
-step 42 ASSIGN Empleado[2]: faltan-- => 3 | BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #8947ece2ab5a06ae
-step 43 PUSH Empleado[2]: push(elibres, 2) | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #ab3e18f57584386f
-step 44 ASSIGN Empleado[2]: esperando-- => 3 | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #d6a52aebaaef2e9a
-step 45 SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #3b2c310abf17217e
-step 46 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #8f3e0cfcacd03036
-step 47 ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #216586f45e3017e3
-step 48 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #93f74e7ad33fc65d
-step 49 ASSIGN Empleado[1]: hay = true | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #d76ac5ef9dc433a3
-step 50 ASSIGN Empleado[1]: faltan-- => 2 | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #f284373ebcb2d60c
-step 51 PUSH Empleado[1]: push(elibres, 1) | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #c60b4fda1405816e
-step 52 ASSIGN Empleado[1]: esperando-- => 2 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #38c279ca3604a5f4
-step 53 SIGNAL Empleado[1]: signal(esperaC) - despierta a Cliente[4] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #872907a96846abd8
-step 54 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[3]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #043e1dd577a2bd8c
-step 55 POP Cliente[3]: pop(elibres) => 0 | ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #7205ff20f6a72f3b
-step 56 WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | RETURN Cliente[3]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[4]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #2cff78237b8e77ab
-step 57 POP Cliente[4]: pop(elibres) => 2 | ENTER Cliente[3]: entra a Escritorio[0].Atencion | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #64c7b72ce3514d7c
-step 58 RETURN Cliente[4]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[2]: reingresa a Banco | ASSIGN Cliente[3]: datos = papeles de 3 | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #1597bf6e48e39fca
-step 59 ENTER Cliente[4]: entra a Escritorio[2].Atencion | ASSIGN Cliente[3]: listo = true | POP Cliente[2]: pop(elibres) => 1 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #72d80936929dee2f
-step 60 RETURN Cliente[2]: retorna de Banco.Llegada, libera el monitor | SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | ASSIGN Cliente[4]: datos = papeles de 4 | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #9cb8ca535f9411a2
-step 61 ASSIGN Cliente[4]: listo = true | ENTER Cliente[2]: entra a Escritorio[1].Atencion | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #fda4e168065517d8
-step 62 SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | WAIT Cliente[3]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #e4f3e27a4149892d
-step 63 ASSIGN Cliente[2]: datos = papeles de 2 | WAIT Cliente[4]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #092ad9bd33c85789
-step 64 ASSIGN Empleado[0]: D = papeles de 3 | ASSIGN Cliente[2]: listo = true | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #578b1c806ef51812
-step 65 SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #fc6b8b5beef9118c
-step 66 WAIT Cliente[2]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | ASSIGN Empleado[0]: res = papeles de 3: resuelto | ASSIGN Empleado[2]: D = papeles de 4 | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #43fd85e45d863aae
-step 67 ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | ASSIGN Empleado[1]: D = papeles de 2 | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #c96f274281aa057d
-step 68 RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | ASSIGN Empleado[2]: res = papeles de 4: resuelto | ASSIGN Empleado[0]: resultados = papeles de 3: resuelto | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #f710033417b4b6cd
-step 69 ASSIGN Empleado[1]: res = papeles de 2: resuelto | ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #cf372e433445132b
-step 70 ASSIGN Empleado[2]: resultados = papeles de 4: resuelto | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #656f63a84a00ace0
-step 71 ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[4] (compite por el monitor) | SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #52477a2d06147e44
-step 72 ASSIGN Empleado[1]: resultados = papeles de 2: resuelto | WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[4]: reingresa a Escritorio[2] | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[3]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #9d899871fc292176
-step 73 ASSIGN Cliente[4]: R = papeles de 4: resuelto | SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[2] (compite por el monitor) | ASSIGN Cliente[3]: R = papeles de 3: resuelto | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #3c362350d4dfdb6f
-step 74 WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[2]: reingresa a Escritorio[1] | SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #100901f20d934453
-step 75 RETURN Cliente[3]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | ASSIGN Cliente[2]: R = papeles de 2: resuelto | RETURN Cliente[4]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #ca594cecfd5d0f68
-step 76 ASSIGN Empleado[2]: listo = false | WRITE Cliente[4]: write(Cliente 4: me atendió el empleado 2) | WRITE Cliente[3]: write(Cliente 3: me atendió el empleado 0) | ASSIGN Empleado[0]: listo = false | SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #1d177c21e2280cf4
-step 77 TERMINATED Cliente[4]: termina | TERMINATED Cliente[3]: termina | RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | RETURN Cliente[2]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #7ca2ebec436a08e1
-step 78 ASSIGN Empleado[1]: listo = false | ENTER Empleado[2]: entra a Banco.Proximo | BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | WRITE Cliente[2]: write(Cliente 2: me atendió el empleado 1) | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #e3fe293bc4deae85
-step 79 RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | TERMINATED Cliente[2]: termina | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #91b2edcd1aa2d62f
-step 80 BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #3b9f1a48a1cc449c
-step 81 ASSIGN Empleado[2]: hay = true | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #04d32fc95c088a92
-step 82 ASSIGN Empleado[2]: faltan-- => 1 | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #b44f66c0869563f4
-step 83 PUSH Empleado[2]: push(elibres, 2) | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #93ce1170a6db2864
-step 84 ASSIGN Empleado[2]: esperando-- => 1 | {"finished":false,"deadlock":false,"instant":84,"waiting":false} #abd95bfeb8a36f15
-step 85 SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[5] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":85,"waiting":false} #79e446c61ea24dc3
-step 86 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":86,"waiting":false} #6e952cd495c1e314
-step 87 ASSIGN Empleado[0]: hay = true | ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | {"finished":false,"deadlock":false,"instant":87,"waiting":false} #02ed9cf377e6b74a
-step 88 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":88,"waiting":false} #42c0ca5fc3adad34
-step 89 ASSIGN Empleado[0]: faltan-- => 0 | {"finished":false,"deadlock":false,"instant":89,"waiting":false} #33fee16747107d47
-step 90 PUSH Empleado[0]: push(elibres, 0) | {"finished":false,"deadlock":false,"instant":90,"waiting":false} #88be320addda33e5
-step 91 ASSIGN Empleado[0]: esperando-- => 0 | {"finished":false,"deadlock":false,"instant":91,"waiting":false} #6665fcaf58586477
-step 92 SIGNAL Empleado[0]: signal(esperaC) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":92,"waiting":false} #98b3d00d5a0956c7
-step 93 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":93,"waiting":false} #9ab53ef26e88ea9c
-step 94 ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | {"finished":false,"deadlock":false,"instant":94,"waiting":false} #fc08823b0bb8d3cc
-step 95 ASSIGN Empleado[1]: hay = false | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":95,"waiting":false} #69a410702d6e7100
-step 96 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[5]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":96,"waiting":false} #3b58b0745dbb5116
-step 97 POP Cliente[5]: pop(elibres) => 2 | {"finished":false,"deadlock":false,"instant":97,"waiting":false} #84dbe7159604eefd
-step 98 TERMINATED Empleado[1]: termina | RETURN Cliente[5]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[0]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":98,"waiting":false} #eeeda8bb6d8675d7
-step 99 POP Cliente[0]: pop(elibres) => 0 | {"finished":false,"deadlock":false,"instant":99,"waiting":false} #b726382cddc9eca6
-step 100 RETURN Cliente[0]: retorna de Banco.Llegada, libera el monitor | {"finished":false,"deadlock":false,"instant":100,"waiting":false} #48a53f77171c10a6
-step 101 ENTER Cliente[5]: entra a Escritorio[2].Atencion | {"finished":false,"deadlock":false,"instant":101,"waiting":false} #7fc2dc7cb9cba89e
-step 102 ASSIGN Cliente[5]: datos = papeles de 5 | ENTER Cliente[0]: entra a Escritorio[0].Atencion | {"finished":false,"deadlock":false,"instant":102,"waiting":false} #ebc1df9f98f85f4c
-step 103 ASSIGN Cliente[0]: datos = papeles de 0 | ASSIGN Cliente[5]: listo = true | {"finished":false,"deadlock":false,"instant":103,"waiting":false} #66035d37555fe78e
-step 104 ASSIGN Cliente[0]: listo = true | {"finished":false,"deadlock":false,"instant":104,"waiting":false} #09c96ad4dd287489
-step 105 SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":105,"waiting":false} #be8213d5af871515
-step 106 WAIT Cliente[0]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | WAIT Cliente[5]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":106,"waiting":false} #4a40e462218927f6
-step 107 ASSIGN Empleado[0]: D = papeles de 0 | {"finished":false,"deadlock":false,"instant":107,"waiting":false} #dce8e85539b2968e
-step 108 RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | ASSIGN Empleado[2]: D = papeles de 5 | {"finished":false,"deadlock":false,"instant":108,"waiting":false} #402299116fedbc72
-step 109 RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | ASSIGN Empleado[0]: res = papeles de 0: resuelto | {"finished":false,"deadlock":false,"instant":109,"waiting":false} #4ede70efffd539ca
-step 110 ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | {"finished":false,"deadlock":false,"instant":110,"waiting":false} #adf8663b39f252f3
-step 111 ASSIGN Empleado[2]: res = papeles de 5: resuelto | ASSIGN Empleado[0]: resultados = papeles de 0: resuelto | {"finished":false,"deadlock":false,"instant":111,"waiting":false} #98b5ff555244aec4
-step 112 SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[0] (compite por el monitor) | ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | {"finished":false,"deadlock":false,"instant":112,"waiting":false} #ae292640e14cb973
-step 113 ASSIGN Empleado[2]: resultados = papeles de 5: resuelto | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":113,"waiting":false} #81a63216e5ec964b
-step 114 ASSIGN Cliente[0]: R = papeles de 0: resuelto | SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[5] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":114,"waiting":false} #db45085164e89dfa
-step 115 SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[5]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":115,"waiting":false} #c250fe512c255ebf
-step 116 RETURN Cliente[0]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | ASSIGN Cliente[5]: R = papeles de 5: resuelto | {"finished":false,"deadlock":false,"instant":116,"waiting":false} #a389a9b06d314dde
-step 117 SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | WRITE Cliente[0]: write(Cliente 0: me atendió el empleado 0) | ASSIGN Empleado[0]: listo = false | {"finished":false,"deadlock":false,"instant":117,"waiting":false} #b91b643b6b5b0666
-step 118 RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | TERMINATED Cliente[0]: termina | {"finished":false,"deadlock":false,"instant":118,"waiting":false} #d0907505674dc447
-step 119 RETURN Cliente[5]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":119,"waiting":false} #94bd9b694ebc9489
-step 120 ASSIGN Empleado[2]: listo = false | ASSIGN Empleado[0]: hay = false | {"finished":false,"deadlock":false,"instant":120,"waiting":false} #53835b11636f877e
-step 121 RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | WRITE Cliente[5]: write(Cliente 5: me atendió el empleado 2) | {"finished":false,"deadlock":false,"instant":121,"waiting":false} #34a4eb4598f57351
-step 122 BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[2]: entra a Banco.Proximo | TERMINATED Cliente[5]: termina | {"finished":false,"deadlock":false,"instant":122,"waiting":false} #cb929e53b3a88c84
-step 123 ASSIGN Empleado[2]: hay = false | {"finished":false,"deadlock":false,"instant":123,"waiting":false} #3ca438e79a0dbf72
-step 124 TERMINATED Empleado[0]: termina | RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | {"finished":false,"deadlock":false,"instant":124,"waiting":false} #e770849b3dad20a9
-step 125 TERMINATED Empleado[2]: termina | {"finished":true,"deadlock":false,"instant":125,"waiting":false} #876dddbb4d355633
-state #5a39b8f8eebdf30c
+create {"finished":false,"deadlock":false} #dc204c3851b5f004
+step 1 DECL Cliente[3]: int idE = 0 | DECL Empleado[1]: text datos =  | DECL Cliente[2]: int idE = 0 | DECL Cliente[1]: int idE = 0 | DECL Cliente[0]: int idE = 0 | DECL Cliente[5]: int idE = 0 | DECL Empleado[2]: text datos =  | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #b703243077c2a0d3
+step 2 DECL Cliente[5]: text papel =  | DECL Cliente[4]: int idE = 0 | DECL Cliente[3]: text papel =  | DECL Cliente[1]: text papel =  | DECL Cliente[0]: text papel =  | DECL Empleado[1]: text res =  | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #9203bb53bcb20836
+step 3 DECL Cliente[0]: text res =  | DECL Cliente[1]: text res =  | DECL Empleado[0]: text datos =  | DECL Empleado[2]: text res =  | DECL Cliente[3]: text res =  | DECL Cliente[2]: text papel =  | DECL Cliente[5]: text res =  | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #e8eb72818a84b14c
+step 4 DECL Empleado[1]: bool hay = true | ASSIGN Cliente[0]: papel = papeles de 0 | ASSIGN Cliente[1]: papel = papeles de 1 | DECL Empleado[2]: bool hay = true | ASSIGN Cliente[5]: papel = papeles de 5 | DECL Cliente[4]: text papel =  | ASSIGN Cliente[3]: papel = papeles de 3 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #de79a91d81baea33
+step 5 ENTER Cliente[1]: entra a Banco.Llegada | DECL Empleado[0]: text res =  | BLOCKED Cliente[5]: espera para entrar a Banco.Llegada | BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | DECL Cliente[4]: text res =  | BLOCKED Cliente[3]: espera para entrar a Banco.Llegada | DECL Cliente[2]: text res =  | BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #85341756d95d27ef
+step 6 DECL Empleado[0]: bool hay = true | ASSIGN Cliente[4]: papel = papeles de 4 | BLOCKED Cliente[0]: espera para entrar a Banco.Llegada | ASSIGN Cliente[2]: papel = papeles de 2 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #955eb573ce89fa43
+step 7 ASSIGN Cliente[1]: esperando++ => 1 | BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | BLOCKED Cliente[2]: espera para entrar a Banco.Llegada | BLOCKED Cliente[4]: espera para entrar a Banco.Llegada | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #1d1209ddd322611b
+step 8 WAIT Cliente[1]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[2]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #096e2604fd33f96f
+step 9 ASSIGN Cliente[2]: esperando++ => 2 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #b86af67676beec5a
+step 10 WAIT Cliente[2]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #8234c7a65ba9b277
+step 11 ASSIGN Empleado[1]: hay = true | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #2626090b916f94fa
+step 12 ASSIGN Empleado[1]: faltan-- => 5 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #1661198b8d09b7b9
+step 13 PUSH Empleado[1]: push(elibres, 1) | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #3232f1493abe5ec1
+step 14 ASSIGN Empleado[1]: esperando-- => 1 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #9738f75f92eac78b
+step 15 SIGNAL Empleado[1]: signal(esperaC) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #25b3740987e41e45
+step 16 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[1]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #4012c8ae879984b9
+step 17 ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #d2ad322a89448c0e
+step 18 POP Cliente[1]: pop(elibres) => 1 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #087473365500dddc
+step 19 WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | RETURN Cliente[1]: retorna de Banco.Llegada, libera el monitor | ENTER Cliente[3]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #6d08be435365318c
+step 20 ASSIGN Cliente[3]: esperando++ => 2 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #28bc4b5124915a6f
+step 21 ENTER Cliente[1]: entra a Escritorio[1].Atencion | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #abe96f2893a230bc
+step 22 WAIT Cliente[3]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[4]: entra a Banco.Llegada | ASSIGN Cliente[1]: datos = papeles de 1 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #66ea7140d507831d
+step 23 ASSIGN Cliente[4]: esperando++ => 3 | ASSIGN Cliente[1]: listo = true | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #e5cb8644ce973c12
+step 24 SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #b39a4ce361033ed1
+step 25 WAIT Cliente[1]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | WAIT Cliente[4]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[5]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #7c0ee51209d9c9dd
+step 26 ASSIGN Cliente[5]: esperando++ => 4 | ASSIGN Empleado[1]: D = papeles de 1 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #fbb700e82cbc3f11
+step 27 RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | WAIT Cliente[5]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #505ed9cdc60f1a99
+step 28 ASSIGN Empleado[1]: res = papeles de 1: resuelto | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #707362faec0c7217
+step 29 ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | ASSIGN Empleado[0]: hay = true | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #802c31863492f67f
+step 30 ASSIGN Empleado[0]: faltan-- => 4 | ASSIGN Empleado[1]: resultados = papeles de 1: resuelto | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #f8d1aff650e0eeb5
+step 31 SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[1] (compite por el monitor) | PUSH Empleado[0]: push(elibres, 0) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #dcce7487a18e89ec
+step 32 ASSIGN Empleado[0]: esperando-- => 3 | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #90ac2aaeeb2e7eae
+step 33 SIGNAL Empleado[0]: signal(esperaC) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #47f3c3ad642a3613
+step 34 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ENTER Cliente[0]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #aec2ff252a3862a1
+step 35 ASSIGN Cliente[0]: esperando++ => 4 | ASSIGN Cliente[1]: R = papeles de 1: resuelto | ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #9a7be306df39a2b8
+step 36 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #b31622dae52bb599
+step 37 SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #3589e1dec97e4a70
+step 38 RETURN Cliente[1]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #30d54b7c5151ae36
+step 39 WRITE Cliente[1]: write(Cliente 1: me atendió el empleado 1) | WAIT Cliente[0]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[2]: entra a Banco.Proximo | ASSIGN Empleado[1]: listo = false | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #70d0ef6694daef8a
+step 40 TERMINATED Cliente[1]: termina | RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #8947c5f81f90c0e1
+step 41 ASSIGN Empleado[2]: hay = true | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #bbb0c39f30545341
+step 42 ASSIGN Empleado[2]: faltan-- => 3 | BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #ddb855ec880b23f8
+step 43 PUSH Empleado[2]: push(elibres, 2) | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #7504d0e01582d7a5
+step 44 ASSIGN Empleado[2]: esperando-- => 3 | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #c12c722e40eb806a
+step 45 SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #58e823211545d8b1
+step 46 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #8d96d2f0c47ecae1
+step 47 ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #19ba2c0f5d81c5be
+step 48 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #f6a04ffa0e82494e
+step 49 ASSIGN Empleado[1]: hay = true | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #eeef29d88d5b63d5
+step 50 ASSIGN Empleado[1]: faltan-- => 2 | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #498f738ccd4aa8cc
+step 51 PUSH Empleado[1]: push(elibres, 1) | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #437ea22a04fb5d98
+step 52 ASSIGN Empleado[1]: esperando-- => 2 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #f342de839a846137
+step 53 SIGNAL Empleado[1]: signal(esperaC) - despierta a Cliente[4] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #8e213d0d642b532b
+step 54 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[3]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #4b7e7834124cf04b
+step 55 POP Cliente[3]: pop(elibres) => 0 | ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #dfc7b5b872497445
+step 56 WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | RETURN Cliente[3]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[4]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #9ce67ce43a724501
+step 57 POP Cliente[4]: pop(elibres) => 2 | ENTER Cliente[3]: entra a Escritorio[0].Atencion | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #b71d390d3fc23775
+step 58 RETURN Cliente[4]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[2]: reingresa a Banco | ASSIGN Cliente[3]: datos = papeles de 3 | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #126595ff61717308
+step 59 ENTER Cliente[4]: entra a Escritorio[2].Atencion | ASSIGN Cliente[3]: listo = true | POP Cliente[2]: pop(elibres) => 1 | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #91fe2fbea667e3f1
+step 60 RETURN Cliente[2]: retorna de Banco.Llegada, libera el monitor | SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | ASSIGN Cliente[4]: datos = papeles de 4 | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #e4f677ca8f0687a3
+step 61 ASSIGN Cliente[4]: listo = true | ENTER Cliente[2]: entra a Escritorio[1].Atencion | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #9616f18e67204c04
+step 62 SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | WAIT Cliente[3]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #7524182a67be8a71
+step 63 ASSIGN Cliente[2]: datos = papeles de 2 | WAIT Cliente[4]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #f903dee54f8bbedc
+step 64 ASSIGN Empleado[0]: D = papeles de 3 | ASSIGN Cliente[2]: listo = true | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #3da01bd3594a8a38
+step 65 SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #d0d6fe0f02f730b5
+step 66 WAIT Cliente[2]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | ASSIGN Empleado[0]: res = papeles de 3: resuelto | ASSIGN Empleado[2]: D = papeles de 4 | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #ce86e30a523cd94b
+step 67 ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | ASSIGN Empleado[1]: D = papeles de 2 | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #f76abadb7e4ea6a9
+step 68 RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | ASSIGN Empleado[2]: res = papeles de 4: resuelto | ASSIGN Empleado[0]: resultados = papeles de 3: resuelto | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #3afb98459eafd4a5
+step 69 ASSIGN Empleado[1]: res = papeles de 2: resuelto | ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #fe79528cda7eb098
+step 70 ASSIGN Empleado[2]: resultados = papeles de 4: resuelto | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #0de6178eabfed408
+step 71 ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[4] (compite por el monitor) | SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #7349c2b2d043c21d
+step 72 ASSIGN Empleado[1]: resultados = papeles de 2: resuelto | WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[4]: reingresa a Escritorio[2] | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[3]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #bc666d8769bd3c7c
+step 73 ASSIGN Cliente[4]: R = papeles de 4: resuelto | SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[2] (compite por el monitor) | ASSIGN Cliente[3]: R = papeles de 3: resuelto | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #c89cec1e08d82f62
+step 74 WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[2]: reingresa a Escritorio[1] | SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #497af4151cf511fd
+step 75 RETURN Cliente[3]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | ASSIGN Cliente[2]: R = papeles de 2: resuelto | RETURN Cliente[4]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #d3e476fafc37161a
+step 76 ASSIGN Empleado[2]: listo = false | WRITE Cliente[4]: write(Cliente 4: me atendió el empleado 2) | WRITE Cliente[3]: write(Cliente 3: me atendió el empleado 0) | ASSIGN Empleado[0]: listo = false | SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #17250c919ca40f89
+step 77 TERMINATED Cliente[4]: termina | TERMINATED Cliente[3]: termina | RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | RETURN Cliente[2]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #ff7af1609283793f
+step 78 ASSIGN Empleado[1]: listo = false | ENTER Empleado[2]: entra a Banco.Proximo | BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | WRITE Cliente[2]: write(Cliente 2: me atendió el empleado 1) | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #0d9133c6b11a1fc4
+step 79 RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | TERMINATED Cliente[2]: termina | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #f5737af515ecd439
+step 80 BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #8130a46aea564def
+step 81 ASSIGN Empleado[2]: hay = true | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #da425da3bbbb1db1
+step 82 ASSIGN Empleado[2]: faltan-- => 1 | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #5b388f45efa92c6b
+step 83 PUSH Empleado[2]: push(elibres, 2) | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #f6437f7f67ed6467
+step 84 ASSIGN Empleado[2]: esperando-- => 1 | {"finished":false,"deadlock":false,"instant":84,"waiting":false} #d6351e29fee198d7
+step 85 SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[5] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":85,"waiting":false} #dd6586cf4b1686c7
+step 86 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":86,"waiting":false} #33c6d1cabd7a3017
+step 87 ASSIGN Empleado[0]: hay = true | ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | {"finished":false,"deadlock":false,"instant":87,"waiting":false} #9560ef266e4c3394
+step 88 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":88,"waiting":false} #9cdef1855306f7fd
+step 89 ASSIGN Empleado[0]: faltan-- => 0 | {"finished":false,"deadlock":false,"instant":89,"waiting":false} #52ea4138bb1cde4d
+step 90 PUSH Empleado[0]: push(elibres, 0) | {"finished":false,"deadlock":false,"instant":90,"waiting":false} #379c5e7f7d649a13
+step 91 ASSIGN Empleado[0]: esperando-- => 0 | {"finished":false,"deadlock":false,"instant":91,"waiting":false} #2346ea4a77ff9e82
+step 92 SIGNAL Empleado[0]: signal(esperaC) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":92,"waiting":false} #f54fe3f51906a9ac
+step 93 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":93,"waiting":false} #baad9cf09d10c330
+step 94 ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | {"finished":false,"deadlock":false,"instant":94,"waiting":false} #df824656c8ad6996
+step 95 ASSIGN Empleado[1]: hay = false | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":95,"waiting":false} #c608932199a802f7
+step 96 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[5]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":96,"waiting":false} #8a4010714fde37f5
+step 97 POP Cliente[5]: pop(elibres) => 2 | {"finished":false,"deadlock":false,"instant":97,"waiting":false} #d92126990993bafc
+step 98 TERMINATED Empleado[1]: termina | RETURN Cliente[5]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[0]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":98,"waiting":false} #5fcb88eb8bf8b852
+step 99 POP Cliente[0]: pop(elibres) => 0 | {"finished":false,"deadlock":false,"instant":99,"waiting":false} #f3b48c74cec52838
+step 100 RETURN Cliente[0]: retorna de Banco.Llegada, libera el monitor | {"finished":false,"deadlock":false,"instant":100,"waiting":false} #940527918f352572
+step 101 ENTER Cliente[5]: entra a Escritorio[2].Atencion | {"finished":false,"deadlock":false,"instant":101,"waiting":false} #181ee1880893060e
+step 102 ASSIGN Cliente[5]: datos = papeles de 5 | ENTER Cliente[0]: entra a Escritorio[0].Atencion | {"finished":false,"deadlock":false,"instant":102,"waiting":false} #a340573b39d9afa1
+step 103 ASSIGN Cliente[0]: datos = papeles de 0 | ASSIGN Cliente[5]: listo = true | {"finished":false,"deadlock":false,"instant":103,"waiting":false} #216e9001a6df23cf
+step 104 ASSIGN Cliente[0]: listo = true | {"finished":false,"deadlock":false,"instant":104,"waiting":false} #408b6770af6c19d5
+step 105 SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":105,"waiting":false} #a7d74a454794f36b
+step 106 WAIT Cliente[0]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | WAIT Cliente[5]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":106,"waiting":false} #aa33778f53b83f89
+step 107 ASSIGN Empleado[0]: D = papeles de 0 | {"finished":false,"deadlock":false,"instant":107,"waiting":false} #7f8531279bb1d008
+step 108 RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | ASSIGN Empleado[2]: D = papeles de 5 | {"finished":false,"deadlock":false,"instant":108,"waiting":false} #e5efb1bc08e97bd4
+step 109 RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | ASSIGN Empleado[0]: res = papeles de 0: resuelto | {"finished":false,"deadlock":false,"instant":109,"waiting":false} #25563cd1a9b7ef87
+step 110 ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | {"finished":false,"deadlock":false,"instant":110,"waiting":false} #d762084315d77bf4
+step 111 ASSIGN Empleado[2]: res = papeles de 5: resuelto | ASSIGN Empleado[0]: resultados = papeles de 0: resuelto | {"finished":false,"deadlock":false,"instant":111,"waiting":false} #82227f2aa72b0041
+step 112 SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[0] (compite por el monitor) | ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | {"finished":false,"deadlock":false,"instant":112,"waiting":false} #354536504700e075
+step 113 ASSIGN Empleado[2]: resultados = papeles de 5: resuelto | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":113,"waiting":false} #ee9f96a8b563f7b1
+step 114 ASSIGN Cliente[0]: R = papeles de 0: resuelto | SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[5] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":114,"waiting":false} #73517b25a5af8bd2
+step 115 SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[5]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":115,"waiting":false} #ab45603b8e8e1096
+step 116 RETURN Cliente[0]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | ASSIGN Cliente[5]: R = papeles de 5: resuelto | {"finished":false,"deadlock":false,"instant":116,"waiting":false} #6278e961fbec172f
+step 117 SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | WRITE Cliente[0]: write(Cliente 0: me atendió el empleado 0) | ASSIGN Empleado[0]: listo = false | {"finished":false,"deadlock":false,"instant":117,"waiting":false} #f5915655e2b04f2d
+step 118 RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | TERMINATED Cliente[0]: termina | {"finished":false,"deadlock":false,"instant":118,"waiting":false} #ce6dcfc0993cb974
+step 119 RETURN Cliente[5]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":119,"waiting":false} #d340e7ed96a6244e
+step 120 ASSIGN Empleado[2]: listo = false | ASSIGN Empleado[0]: hay = false | {"finished":false,"deadlock":false,"instant":120,"waiting":false} #2eb7acdf1d306978
+step 121 RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | WRITE Cliente[5]: write(Cliente 5: me atendió el empleado 2) | {"finished":false,"deadlock":false,"instant":121,"waiting":false} #d13652506a1d98ae
+step 122 BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[2]: entra a Banco.Proximo | TERMINATED Cliente[5]: termina | {"finished":false,"deadlock":false,"instant":122,"waiting":false} #0dedfa6d4012f895
+step 123 ASSIGN Empleado[2]: hay = false | {"finished":false,"deadlock":false,"instant":123,"waiting":false} #7828516509631c25
+step 124 TERMINATED Empleado[0]: termina | RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | {"finished":false,"deadlock":false,"instant":124,"waiting":false} #78d635a5bbadf5a6
+step 125 TERMINATED Empleado[2]: termina | {"finished":true,"deadlock":false,"instant":125,"waiting":false} #8227bd34b1c4d121
+state #4e86212add5eb76e
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #c70949a4e7880ae7
-step 1 #f75eadc76e54c945
-step 2 #4ff2860834e2ce8a
-step 3 #1021ffdbabe122f1
-step 4 #a2ce18966e1d4303
-step 5 #b86a21f7a3306c84
-step 6 #996a2a2c93961026
-step 7 #c6180a648900d827
-step 8 #7b5d1c1392c02d73
-step 9 #373b3ac109baba2f
-step 10 #b8d9ff5af1537ce6
-step 11 #d02d67c5815322d7
-step 12 #8dc4ca05dc5c026b
-step 13 #51e14723a20bf956
-step 14 #268bc3a6688e2aed
-step 15 #e08975f119974eee
-step 16 #0390a091e9811da2
-step 17 #ab963eaa46f017fb
-step 18 #785e1fd7d0c33e62
-step 19 #b750e12e9a931a43
-step 20 #1a4408b2ba7edc4d
-step 21 #1e7db03258ae13dd
-step 22 #8fbb6559899ccbdb
-step 23 #b9d9caeb37f98833
-step 24 #037b506bdedcd2a1
-step 25 #f37095c6c6bfb56c
-step 26 #308e5a6e3e1407ee
-step 27 #e338c10fc16528a9
-step 28 #66c83a38c16322e1
-step 29 #3c84e066cb0d2783
-step 30 #ffc3668c062aa3d7
-step 31 #5b1c69a30e109fd6
-step 32 #aa1670270fa152d3
-step 33 #45723bfd1b081d7c
-step 34 #3150c7aceeaca242
-step 35 #482a9f9f8555e0e4
-step 36 #cbca25e05e298ea1
-step 37 #ff82678c4e7af4a2
-step 38 #c695a9d271142026
-step 39 #b69df05f57ac5c3f
-step 40 #92fc50ce11f1ef0a
-step 41 #1cd18f65d9821489
-step 42 #4f9e24446008ca5e
-step 43 #35623ff3f69c9b33
-step 44 #45a4512e8182d407
-step 45 #b10f1b19bd7f7634
-step 46 #880ebee48db814cd
-step 47 #b92cc3ca7e1c47b4
-step 48 #8f6af0b4090a7846
-step 49 #5d72eaa7a7182f1b
-step 50 #0a28154746e6609d
-step 51 #d3364ef0228b422c
-step 52 #6ebbfc3ed30a83be
-step 53 #04f901cef29a862b
-step 54 #b59160ee83435522
-step 55 #5582e6b843d24e49
-step 56 #d4ccf853b0085342
-step 57 #d6f60e8d112c3ac9
-step 58 #3a0a1ef409bb820f
-step 59 #552b74411c93474f
-step 60 #0cbc422876b52bad
-step 61 #a6aa83c02624ccbd
-step 62 #69ebe46a166df66e
-step 63 #1ae6dead42925911
-step 64 #a7d3f8f8da60555e
-step 65 #0b1501f7f7edc89b
-step 66 #c6b022b38820f504
-step 67 #09aa6715b89f1a8a
-step 68 #5e303db490651390
-step 69 #68ba82f348899f0b
-step 70 #1f3e2c8fa673bbfd
-step 71 #cbfd8084fbe8005d
-step 72 #84f2a7b3bcd14243
-step 73 #6fcf1f999c45dd39
-step 74 #7a2d6f0da098612d
-step 75 #ec49c6a74bd762fc
-step 76 #6bdd6086bb507ca8
-step 77 #a1e9819d06aa0fd9
-step 78 #2b9b8f245b5737d0
-step 79 #bbba5854215f8e3d
-step 80 #e53e81985c2fc538
-step 81 #03a988c6b3123692
-step 82 #fb314d99cecf7f30
-step 83 #8b969ce6012cd7fa
-step 84 #d6c575adfbcc4264
-step 85 #10436f42634fd384
-step 86 #e045b8019fc93705
-step 87 #fbb4ac3b6b0bba50
-step 88 #c60dd3794db3b47a
-step 89 #38b68bd4badb6d55
-step 90 #0afdcfc607d10d55
-step 91 #7b90e303f93c0f4a
-step 92 #0ff306060cad2dc9
-step 93 #f0bee6c738cd44a6
-step 94 #6f667723c52f831d
-step 95 #859de6aceb534bcd
-step 96 #02faa6c73ef42292
-step 97 #e966ff1a47bfe8f7
-step 98 #a85d5962f3a7e74a
-step 99 #d330c4c86f10614c
-step 100 #1a7512c52b5d2c3e
-step 101 #50617156a33fdbd1
-state #f7379d792cace2f7
+create {"finished":false,"deadlock":false} #db5559266b2f1a2e
+step 1 #bc1d18b28fb01403
+step 2 #3c9f58c2bf66cfd2
+step 3 #a25523c576df6f96
+step 4 #7ec92262e760d9d1
+step 5 #a32536dda2f37822
+step 6 #de49a9b60c7e61b3
+step 7 #d55c0385902636e2
+step 8 #b15e6e639cc862fa
+step 9 #ac41decfec053513
+step 10 #d1adc309ed029e1a
+step 11 #e35091962eb538af
+step 12 #825a5446faba2a0c
+step 13 #a63b285e8df7139c
+step 14 #b4819050f0db9d0f
+step 15 #502f168c508c0a4f
+step 16 #6412172913db0379
+step 17 #fe0ea61242427187
+step 18 #3b3dc2e15f2f8b6f
+step 19 #cc5456334d4789c1
+step 20 #d8035d6dfc9e5717
+step 21 #e50d9563560ac8ac
+step 22 #ea81e5f58759a09b
+step 23 #b5ac4e1c51e9202e
+step 24 #ffffb0a44e82049a
+step 25 #f201b6c5611803b4
+step 26 #06482058931fa917
+step 27 #a5c9edb5656bb25e
+step 28 #bcbc472661d3e7a8
+step 29 #9c741737e8804fcb
+step 30 #c6146992ac3a1749
+step 31 #815d0a39fe1a8773
+step 32 #b9aaa430fb4e80dd
+step 33 #14f71648f1fef188
+step 34 #da2205f65c4a5942
+step 35 #eed3a3783b9267e1
+step 36 #07cd52decc7c79ed
+step 37 #f4c6d12ceb1f65a3
+step 38 #a72f1bac0dfeda65
+step 39 #effc3af39358d48d
+step 40 #99b613c7a02c6b8c
+step 41 #f6eca4c9cecec371
+step 42 #ec64edf5f8adb793
+step 43 #fe4be62eee79c2e1
+step 44 #95ab0cd81ebe9207
+step 45 #66cefe8ec37d6b69
+step 46 #f405d8802f30357e
+step 47 #3f67416751258aa1
+step 48 #0fb13b57aa696cc9
+step 49 #70d28d4da2c261d4
+step 50 #358ea5adf863f1b1
+step 51 #b7cf991bf96fe286
+step 52 #3956ce4ab91357da
+step 53 #a44eb4904645adea
+step 54 #47fad0285c840bbb
+step 55 #64e388869e493a96
+step 56 #9965a354f1440c6c
+step 57 #9177bd804e41e3c1
+step 58 #67b272c88bf3d246
+step 59 #771783259e336c1f
+step 60 #123fdd79713a1446
+step 61 #7e0b189337cfd7bb
+step 62 #2d00d9258732cbea
+step 63 #2f294e5bdfbc5f9f
+step 64 #8ab401cd5b4ee38c
+step 65 #f594719fd3864d36
+step 66 #b6d1c7e4b02f0000
+step 67 #7c95a45dfd032e71
+step 68 #2571c95a5179746a
+step 69 #3631acb98b01586f
+step 70 #3c8f210d31933d12
+step 71 #75cfc620b222a314
+step 72 #2c402f4fb1c3820b
+step 73 #6c7cda5b3d471a37
+step 74 #6ee77695030b3381
+step 75 #390187337e1cc870
+step 76 #7aa43641529132fc
+step 77 #79be36abef3e99f3
+step 78 #6040c0eb7597019f
+step 79 #bb559d5562e734d3
+step 80 #01d1de8f03337eec
+step 81 #b4f80270d6e7bbf1
+step 82 #4658a7bfcc45fcae
+step 83 #66651ce2c3174983
+step 84 #e11aaab5a62eb74d
+step 85 #4b49cc519d826ccc
+step 86 #49988531008d5967
+step 87 #a9067a9fb5628bc7
+step 88 #96417f63074e1a4a
+step 89 #3de5ba027df586cc
+step 90 #26943c9cb830b207
+step 91 #c3de0a09fc12b828
+step 92 #6b54cc4e52eb0ea3
+step 93 #03ec393de0cf7eaa
+step 94 #36c14b7a9d2d2273
+step 95 #a1bc7ed00e6927d2
+step 96 #42f49c4ba22ccef1
+step 97 #2909a7f429e94eef
+step 98 #e8bcfa857b4ed14f
+step 99 #150dded4515382bb
+step 100 #adc38b595bd64f42
+step 101 #c91bc5c7ead4c6bd
+state #9e0cc5d254b2a7c5
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #3892b1559d466ba8
-step 1 #a5b2519102449808
-step 2 #fec70b6216e97de6
-step 3 #6f9e39ff22820638
-step 4 #9201e9acfbb418cc
-step 5 #6345217fdaf7870e
-step 6 #bd656e7da76b9475
-step 7 #8c1dceefbb56376c
-step 8 #3074f9c468b0affb
-step 9 #6a562dfd1f062fd9
-step 10 #17f77763e75fcd83
-step 11 #966ea8ef29e7e0a4
-step 12 #9711b1cee794d766
-step 13 #acd7473a46ac5b17
-step 14 #9eb2566a905c0bc2
-step 15 #1e42228f2b3154a1
-step 16 #c90918ff30abe47b
-step 17 #965381caa73f3b5f
-step 18 #afafcd2eb7df3c92
-step 19 #c20586df9e59ac5f
-step 20 #076d55dc45a9a7a2
-step 21 #492bf853e1317028
-step 22 #7108b7c380a43ec8
-step 23 #393f4f04c9d98dc5
-step 24 #9706e69772a59dc9
-step 25 #878a7df96aaf0080
-step 26 #c470dcbc0b4939a2
-step 27 #582a280425d569aa
-step 28 #b02025118b7071bc
-step 29 #0a2999251abab52a
-step 30 #f2839ab6d55d11c6
-step 31 #e92dde4656298aa3
-step 32 #e2b979091346e54a
-step 33 #35a77ccbe3440ee5
-step 34 #406c1216d2b7b9d2
-step 35 #978bb4a13e6cfc3a
-step 36 #9f4613857ccb8dda
-step 37 #98162171421ca204
-step 38 #4d767178ec11fbdb
-step 39 #457d77fef599c86d
-step 40 #99db66cb7c6a1c47
-step 41 #952e3fe14cfece42
-step 42 #f9a0618be19aeb9f
-step 43 #bec7db4da60fef47
-step 44 #12a0dfb4e90d25fd
-step 45 #4ddd967bd63096ae
-step 46 #4cfe78187ce96899
-step 47 #429b388181b22ed1
-step 48 #fdab681ddd967db1
-step 49 #31b58f2285fdfddd
-step 50 #0e59d7c78d4e191c
-step 51 #1deb8ddea1c35a14
-step 52 #19d806eccbfe4f6d
-step 53 #5227a14375102bd8
-step 54 #98b85c89919b307b
-step 55 #dbc156584c83429c
-step 56 #b64752baf175690d
-step 57 #21790d670c4b9693
-step 58 #62894411e2cbf18c
-step 59 #1507fdc28a7f6d85
-step 60 #696020610f4e0181
-step 61 #068a676b96155403
-step 62 #b8089bc546848f03
-step 63 #1f032e4276441aa0
-step 64 #d423bdd0a81c5dd1
-step 65 #279b50529457faa1
-step 66 #a3dc40b7a1348624
-step 67 #49eb725ae5362c19
-step 68 #345a6efb90611fc5
-step 69 #04e7186680002c98
-step 70 #7b505cdaca8b005c
-step 71 #e676b636f29ddf36
-step 72 #06e5a4c893bebe34
-step 73 #1993d6b68447b828
-step 74 #65c6a73719e0f733
-step 75 #77ff054e5d88d625
-step 76 #f5b5b145927a6d30
-step 77 #74889026224f7b01
-step 78 #4f82398c04512a64
-step 79 #0f9865795652dc5f
-step 80 #931fb3e71aac1895
-step 81 #9e8e43f66c77795a
-step 82 #c8d85304240d84d7
-step 83 #8aa35fbaa9ba8267
-step 84 #96dd052931dc6a90
-step 85 #de07e30a631929e6
-step 86 #f8e623cfeac5a76a
-step 87 #22e81e2c879fe892
-step 88 #2a65c0d8e8188af7
-step 89 #6c03d0bc8a8a4bea
-step 90 #849b37c9aef73ba4
-step 91 #0e2d0ec252172cd2
-step 92 #276491a723805705
-step 93 #0e1bfe3aeb21009f
-step 94 #df22642ccf74c986
-state #618aa71c3be4f280
+create {"finished":false,"deadlock":false} #7b75190634e8f79d
+step 1 #d6ddfc02d3d6f377
+step 2 #1429d07b13b4d064
+step 3 #9ddef73b6165a5e9
+step 4 #4aaf8bef8088acb6
+step 5 #96224793cb4cde43
+step 6 #af061010b7495202
+step 7 #aa1062c066612036
+step 8 #f7018ef58e55a06b
+step 9 #a9f86355ac4e84df
+step 10 #e2c1fb1283e5abeb
+step 11 #91b2109285089064
+step 12 #99284ac023775225
+step 13 #8eb372826e8b0249
+step 14 #cc43f05e2b8be5a1
+step 15 #18162d7c4be703dc
+step 16 #531b23c8d543ef2e
+step 17 #ac77828e88784c5e
+step 18 #ff98bfd442b29ac4
+step 19 #e6decb4e39a82369
+step 20 #813c00666e1b6f86
+step 21 #9890a99057871993
+step 22 #36f6732bad8f6da3
+step 23 #5749819f684fa192
+step 24 #30c22bec098f5351
+step 25 #6b30787d3daea77d
+step 26 #d8af36f0eb34addc
+step 27 #2b5621ac91e0a2df
+step 28 #fee8855e7102f955
+step 29 #ee7da9258c1bed39
+step 30 #89776449b67dca34
+step 31 #e228d5685b1177ac
+step 32 #342d4d25c2fd8799
+step 33 #0f8a12e81b24efac
+step 34 #fe51122f599a52eb
+step 35 #375b21e57ee871df
+step 36 #e66aa9c13c53592a
+step 37 #88af8c3acb02089c
+step 38 #b1421918d32caf2c
+step 39 #9a3e9f5bf314c438
+step 40 #101c0ec9419bebe3
+step 41 #c0c9fdbe0ae39eb3
+step 42 #ec701f05fe50c871
+step 43 #fae58ac9cce9ce22
+step 44 #1c2e14dc0914cdd0
+step 45 #d0ecc60fdc7e904e
+step 46 #f571606e72045b09
+step 47 #58fed22f966cd4c2
+step 48 #c738bfd09592a0b1
+step 49 #434e39c5dd741f16
+step 50 #c0337435b9b76761
+step 51 #8f724c4482782e52
+step 52 #db73c521c56b5312
+step 53 #f06a7e2daffd9085
+step 54 #7314c8278935ee31
+step 55 #f4bc6781d75fa6eb
+step 56 #38e138f8e89747be
+step 57 #e4c7c5448af5c98c
+step 58 #8ea4c5adbcc1536b
+step 59 #a75d81819918760d
+step 60 #70969b3048f576a0
+step 61 #105970d4b2abfd38
+step 62 #d6523ed39bd9f352
+step 63 #0f9b013b28c5985f
+step 64 #9934f00f0207e8d0
+step 65 #3a5c0a17b93ccdc0
+step 66 #59df9473767cee69
+step 67 #27fe6b202a88bbb1
+step 68 #fc4f6e77d0f1d346
+step 69 #587cb6766e076be7
+step 70 #52ca30f98a203709
+step 71 #0245a9f73a5a3b7a
+step 72 #98f295c2e9afb5d0
+step 73 #c4fd803a77fbe848
+step 74 #5a33e8da21795758
+step 75 #f6002380f41ab60e
+step 76 #64c4628649985e82
+step 77 #dccfd52ac5f23459
+step 78 #cae8c9659889eead
+step 79 #9546a16bc566c5c4
+step 80 #a170e530bb0fea5a
+step 81 #a3cd4c380d00d900
+step 82 #765a8d937e609902
+step 83 #b4723bbe714025e9
+step 84 #a65940bcc5686e99
+step 85 #e8bedbccc483c0d4
+step 86 #39e4d2ce60a0878f
+step 87 #f8a7fd2386534afa
+step 88 #4cb337d264c16bd3
+step 89 #0ba5d7634836fdda
+step 90 #468cf3389004684d
+step 91 #cd398a472ebc6578
+step 92 #b15ba7f5854ceaf4
+step 93 #0d68e1daab0f4926
+step 94 #1d0099b7987928c1
+state #a8d7fc5c0292c777
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #5420d78636a0eb97
-step 1 DECL Cliente[0]: int idE = 0 | DECL Cliente[1]: int idE = 0 | DECL Cliente[2]: int idE = 0 | DECL Cliente[3]: int idE = 0 | DECL Cliente[4]: int idE = 0 | DECL Cliente[5]: int idE = 0 | DECL Empleado[0]: text datos =  | DECL Empleado[1]: text datos =  | DECL Empleado[2]: text datos =  | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #db8c9f06fdd0bf5d
-step 2 DECL Cliente[1]: text papel =  | DECL Cliente[2]: text papel =  | DECL Cliente[3]: text papel =  | DECL Cliente[4]: text papel =  | DECL Cliente[5]: text papel =  | DECL Empleado[0]: text res =  | DECL Empleado[1]: text res =  | DECL Empleado[2]: text res =  | DECL Cliente[0]: text papel =  | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #30291c9631271e48
-step 3 DECL Cliente[2]: text res =  | DECL Cliente[3]: text res =  | DECL Cliente[4]: text res =  | DECL Cliente[5]: text res =  | DECL Empleado[0]: bool hay = true | DECL Empleado[1]: bool hay = true | DECL Empleado[2]: bool hay = true | DECL Cliente[0]: text res =  | DECL Cliente[1]: text res =  | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #e618855b80bc1bcf
-step 4 ASSIGN Cliente[3]: papel = papeles de 3 | ASSIGN Cliente[4]: papel = papeles de 4 | ASSIGN Cliente[5]: papel = papeles de 5 | ENTER Empleado[0]: entra a Banco.Proximo | BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | ASSIGN Cliente[0]: papel = papeles de 0 | ASSIGN Cliente[1]: papel = papeles de 1 | ASSIGN Cliente[2]: papel = papeles de 2 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #ad86148b7879af4d
-step 5 BLOCKED Cliente[4]: espera para entrar a Banco.Llegada | BLOCKED Cliente[5]: espera para entrar a Banco.Llegada | ASSIGN Empleado[0]: hay = true | BLOCKED Cliente[0]: espera para entrar a Banco.Llegada | BLOCKED Cliente[1]: espera para entrar a Banco.Llegada | BLOCKED Cliente[2]: espera para entrar a Banco.Llegada | BLOCKED Cliente[3]: espera para entrar a Banco.Llegada | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #55872cd75bee25ed
-step 6 ASSIGN Empleado[0]: faltan-- => 5 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #28b0352cffa1a531
-step 7 PUSH Empleado[0]: push(elibres, 0) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #09f587ff91e90424
-step 8 ASSIGN Empleado[0]: cantLibres++ => 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #538f1ed4e51efcbe
-step 9 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ENTER Cliente[1]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #1368d6ee2f1e13ef
-step 10 ASSIGN Cliente[1]: cantLibres-- => 0 | ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #77d2613a4829b3cc
-step 11 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | POP Cliente[1]: pop(elibres) => 0 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #fe2aae1c56724ddf
-step 12 RETURN Cliente[1]: retorna de Banco.Llegada, libera el monitor | ENTER Cliente[4]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #f763e8e3e93106b5
-step 13 ASSIGN Cliente[4]: esperando++ => 1 | ENTER Cliente[1]: entra a Escritorio[0].Atencion | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #3a3c13d4c91422a1
-step 14 ASSIGN Cliente[1]: datos = papeles de 1 | WAIT Cliente[4]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[2]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #6fc669216a06c01e
-step 15 ASSIGN Empleado[2]: hay = true | ASSIGN Cliente[1]: listo = true | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #b45797c1f4173ab9
-step 16 SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | ASSIGN Empleado[2]: faltan-- => 4 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #45610628dae6c99b
-step 17 PUSH Empleado[2]: push(elibres, 2) | WAIT Cliente[1]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #697facc89465203f
-step 18 ASSIGN Empleado[0]: D = papeles de 1 | ASSIGN Empleado[2]: esperando-- => 0 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #f4c772be9946c980
-step 19 SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[4] (compite por el monitor) | RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #1d09767c67cccac7
-step 20 ASSIGN Empleado[0]: res = papeles de 1: resuelto | RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[4]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #c39ad31cf8235787
-step 21 ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | POP Cliente[4]: pop(elibres) => 2 | ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #30177c367a366cbe
-step 22 RETURN Cliente[4]: retorna de Banco.Llegada, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | ASSIGN Empleado[0]: resultados = papeles de 1: resuelto | WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #faf50f6461bdaafc
-step 23 SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[1] (compite por el monitor) | ASSIGN Empleado[1]: hay = true | ENTER Cliente[4]: entra a Escritorio[2].Atencion | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #bff9a0bb2462aefc
-step 24 ASSIGN Empleado[1]: faltan-- => 3 | ASSIGN Cliente[4]: datos = papeles de 4 | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[1]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #d228324408ac240c
-step 25 ASSIGN Cliente[1]: R = papeles de 1: resuelto | ASSIGN Cliente[4]: listo = true | PUSH Empleado[1]: push(elibres, 1) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #82d45e545ab2ae62
-step 26 SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | ASSIGN Empleado[1]: cantLibres++ => 1 | SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #244eb4a9b7872970
-step 27 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | ENTER Cliente[0]: entra a Banco.Llegada | RETURN Cliente[1]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | WAIT Cliente[4]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #718f9cf72ec9defc
-step 28 ASSIGN Empleado[2]: D = papeles de 4 | ASSIGN Cliente[0]: cantLibres-- => 0 | WRITE Cliente[1]: write(Cliente 1: me atendió el empleado 0) | ASSIGN Empleado[0]: listo = false | ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #afe2f269c707bbcd
-step 29 POP Cliente[0]: pop(elibres) => 1 | TERMINATED Cliente[1]: termina | RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #6a120be223d5cde3
-step 30 BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | ASSIGN Empleado[2]: res = papeles de 4: resuelto | RETURN Cliente[0]: retorna de Banco.Llegada, libera el monitor | ENTER Cliente[3]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #1a48200c1a409f7a
-step 31 ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | ENTER Cliente[0]: entra a Escritorio[1].Atencion | ASSIGN Cliente[3]: esperando++ => 1 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #b7739594b847e33b
-step 32 ASSIGN Cliente[0]: datos = papeles de 0 | WAIT Cliente[3]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[5]: entra a Banco.Llegada | ASSIGN Empleado[2]: resultados = papeles de 4: resuelto | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #ef266d7ec77b8262
-step 33 ASSIGN Cliente[5]: esperando++ => 2 | SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[4] (compite por el monitor) | ASSIGN Cliente[0]: listo = true | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #23e4ded66619bb95
-step 34 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[4]: reingresa a Escritorio[2] | SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | WAIT Cliente[5]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #d455285b351ee91f
-step 35 WAIT Cliente[0]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | ASSIGN Cliente[4]: R = papeles de 4: resuelto | ASSIGN Empleado[0]: hay = true | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #9595c733660a5968
-step 36 SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | ASSIGN Empleado[0]: faltan-- => 2 | ASSIGN Empleado[1]: D = papeles de 0 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #6f1f7455bc6a4e85
-step 37 PUSH Empleado[0]: push(elibres, 0) | RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | RETURN Cliente[4]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #0c019b8e3f90fe6f
-step 38 ASSIGN Empleado[1]: res = papeles de 0: resuelto | ASSIGN Empleado[2]: listo = false | WRITE Cliente[4]: write(Cliente 4: me atendió el empleado 2) | ASSIGN Empleado[0]: esperando-- => 1 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #5223b433aa82bf9e
-step 39 RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | TERMINATED Cliente[4]: termina | SIGNAL Empleado[0]: signal(esperaC) - despierta a Cliente[3] (compite por el monitor) | ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #0d7e100ff9a6deec
-step 40 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[3]: reingresa a Banco | ASSIGN Empleado[1]: resultados = papeles de 0: resuelto | BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #a4e6a9dfffa955b8
-step 41 SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[0] (compite por el monitor) | POP Cliente[3]: pop(elibres) => 0 | ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #dd022a8ea8b0eb53
-step 42 RETURN Cliente[3]: retorna de Banco.Llegada, libera el monitor | ENTER Cliente[2]: entra a Banco.Llegada | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[0]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #040786682b625061
-step 43 ASSIGN Cliente[0]: R = papeles de 0: resuelto | ASSIGN Cliente[2]: esperando++ => 2 | ENTER Cliente[3]: entra a Escritorio[0].Atencion | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #de34830d66f2ca0f
-step 44 WAIT Cliente[2]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[2]: entra a Banco.Proximo | ASSIGN Cliente[3]: datos = papeles de 3 | SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #7300a0eaaf5234f0
-step 45 ASSIGN Cliente[3]: listo = true | ASSIGN Empleado[2]: hay = true | RETURN Cliente[0]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #33f2b26e3d7756f5
-step 46 ASSIGN Empleado[1]: listo = false | ASSIGN Empleado[2]: faltan-- => 1 | WRITE Cliente[0]: write(Cliente 0: me atendió el empleado 1) | SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #796336e7801cae46
-step 47 PUSH Empleado[2]: push(elibres, 2) | TERMINATED Cliente[0]: termina | WAIT Cliente[3]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #18a4ae65803905b0
-step 48 ASSIGN Empleado[0]: D = papeles de 3 | BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | ASSIGN Empleado[2]: esperando-- => 1 | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #d4855c0fcf65ba52
-step 49 SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[5] (compite por el monitor) | RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #480e5e20a3e6a9da
-step 50 ASSIGN Empleado[0]: res = papeles de 3: resuelto | RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #7efc7378e29c5f92
-step 51 ASSIGN Empleado[1]: hay = true | ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #577d5f4a1c8dd172
-step 52 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | ASSIGN Empleado[0]: resultados = papeles de 3: resuelto | ASSIGN Empleado[1]: faltan-- => 0 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #1a56ae1907b364d5
-step 53 SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[3] (compite por el monitor) | PUSH Empleado[1]: push(elibres, 1) | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #983f557e083150a1
-step 54 ASSIGN Empleado[1]: esperando-- => 0 | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[3]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #985a447de51c6766
-step 55 ASSIGN Cliente[3]: R = papeles de 3: resuelto | SIGNAL Empleado[1]: signal(esperaC) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #a1882eb2c7511a86
-step 56 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[5]: reingresa a Banco | SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #000fa822cd5ae2f3
-step 57 RETURN Cliente[3]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | POP Cliente[5]: pop(elibres) => 2 | ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #d64c4170ba1b52a4
-step 58 RETURN Cliente[5]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[2]: reingresa a Banco | ASSIGN Empleado[0]: listo = false | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | WRITE Cliente[3]: write(Cliente 3: me atendió el empleado 0) | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #48ee81a5e84bad86
-step 59 RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | POP Cliente[2]: pop(elibres) => 1 | TERMINATED Cliente[3]: termina | ENTER Cliente[5]: entra a Escritorio[2].Atencion | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #d447764f1c485d28
-step 60 RETURN Cliente[2]: retorna de Banco.Llegada, libera el monitor | ASSIGN Cliente[5]: datos = papeles de 5 | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #338ce73fa20d8dfb
-step 61 ASSIGN Cliente[5]: listo = true | ASSIGN Empleado[0]: hay = false | ENTER Cliente[2]: entra a Escritorio[1].Atencion | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #8b855f96960c7a36
-step 62 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ASSIGN Cliente[2]: datos = papeles de 2 | SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #8de5036888e6ef8b
-step 63 ASSIGN Cliente[2]: listo = true | WAIT Cliente[5]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | TERMINATED Empleado[0]: termina | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #67aea8db5f1ac749
-step 64 ASSIGN Empleado[2]: D = papeles de 5 | SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #3d790dd928d98889
-step 65 WAIT Cliente[2]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #3d3c26e92bec8499
-step 66 ASSIGN Empleado[1]: D = papeles de 2 | ASSIGN Empleado[2]: res = papeles de 5: resuelto | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #8cc2a096dba0ba79
-step 67 ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #6218592dedf07fda
-step 68 ASSIGN Empleado[1]: res = papeles de 2: resuelto | ASSIGN Empleado[2]: resultados = papeles de 5: resuelto | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #b3ede03e264c3c4c
-step 69 SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[5] (compite por el monitor) | ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #d2924c4a28eef74f
-step 70 ASSIGN Empleado[1]: resultados = papeles de 2: resuelto | WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[5]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #206db787ea871c8c
-step 71 ASSIGN Cliente[5]: R = papeles de 5: resuelto | SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #a67727a5c250f666
-step 72 WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[2]: reingresa a Escritorio[1] | SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #9ef39f0f55fea721
-step 73 ASSIGN Cliente[2]: R = papeles de 2: resuelto | RETURN Cliente[5]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #4b3dbef95a736797
-step 74 WRITE Cliente[5]: write(Cliente 5: me atendió el empleado 2) | ASSIGN Empleado[2]: listo = false | SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #a71e7b13901d575d
-step 75 RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | RETURN Cliente[2]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | TERMINATED Cliente[5]: termina | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #1f2957bb6dbe8065
-step 76 WRITE Cliente[2]: write(Cliente 2: me atendió el empleado 1) | ASSIGN Empleado[1]: listo = false | ENTER Empleado[2]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #8c09d604d8e9fa7d
-step 77 RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | ASSIGN Empleado[2]: hay = false | TERMINATED Cliente[2]: termina | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #2cb9457e9945203d
-step 78 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #92f25ad5e46beb55
-step 79 ASSIGN Empleado[1]: hay = false | TERMINATED Empleado[2]: termina | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #ddef8dff1eae3149
-step 80 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #3604960299a0f09f
-step 81 TERMINATED Empleado[1]: termina | {"finished":true,"deadlock":false,"instant":81,"waiting":false} #6f53c30de577e89a
-state #f27ec9f1068d4ce9
+create {"finished":false,"deadlock":false} #dc204c3851b5f004
+step 1 DECL Cliente[0]: int idE = 0 | DECL Cliente[1]: int idE = 0 | DECL Cliente[2]: int idE = 0 | DECL Cliente[3]: int idE = 0 | DECL Cliente[4]: int idE = 0 | DECL Cliente[5]: int idE = 0 | DECL Empleado[0]: text datos =  | DECL Empleado[1]: text datos =  | DECL Empleado[2]: text datos =  | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #6438154a77112049
+step 2 DECL Cliente[1]: text papel =  | DECL Cliente[2]: text papel =  | DECL Cliente[3]: text papel =  | DECL Cliente[4]: text papel =  | DECL Cliente[5]: text papel =  | DECL Empleado[0]: text res =  | DECL Empleado[1]: text res =  | DECL Empleado[2]: text res =  | DECL Cliente[0]: text papel =  | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #77ffb5f9cbf0418b
+step 3 DECL Cliente[2]: text res =  | DECL Cliente[3]: text res =  | DECL Cliente[4]: text res =  | DECL Cliente[5]: text res =  | DECL Empleado[0]: bool hay = true | DECL Empleado[1]: bool hay = true | DECL Empleado[2]: bool hay = true | DECL Cliente[0]: text res =  | DECL Cliente[1]: text res =  | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #14e8785a54fcc7f6
+step 4 ASSIGN Cliente[3]: papel = papeles de 3 | ASSIGN Cliente[4]: papel = papeles de 4 | ASSIGN Cliente[5]: papel = papeles de 5 | ENTER Empleado[0]: entra a Banco.Proximo | BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | ASSIGN Cliente[0]: papel = papeles de 0 | ASSIGN Cliente[1]: papel = papeles de 1 | ASSIGN Cliente[2]: papel = papeles de 2 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #b741f228fc70c32b
+step 5 BLOCKED Cliente[4]: espera para entrar a Banco.Llegada | BLOCKED Cliente[5]: espera para entrar a Banco.Llegada | ASSIGN Empleado[0]: hay = true | BLOCKED Cliente[0]: espera para entrar a Banco.Llegada | BLOCKED Cliente[1]: espera para entrar a Banco.Llegada | BLOCKED Cliente[2]: espera para entrar a Banco.Llegada | BLOCKED Cliente[3]: espera para entrar a Banco.Llegada | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #d5982bd70f4fb9cf
+step 6 ASSIGN Empleado[0]: faltan-- => 5 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #c358aa2c5b03b406
+step 7 PUSH Empleado[0]: push(elibres, 0) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #4c1c196816763475
+step 8 ASSIGN Empleado[0]: cantLibres++ => 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #db938aca33ae91d3
+step 9 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ENTER Cliente[1]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #d1aee3f8d2d979a0
+step 10 ASSIGN Cliente[1]: cantLibres-- => 0 | ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #7102be599770629f
+step 11 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | POP Cliente[1]: pop(elibres) => 0 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #c22b11d618bbf4ce
+step 12 RETURN Cliente[1]: retorna de Banco.Llegada, libera el monitor | ENTER Cliente[4]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #76ed9633c7ba4ab8
+step 13 ASSIGN Cliente[4]: esperando++ => 1 | ENTER Cliente[1]: entra a Escritorio[0].Atencion | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #2185e8a0503146dc
+step 14 ASSIGN Cliente[1]: datos = papeles de 1 | WAIT Cliente[4]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[2]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #6f2bb7fd7f5bacae
+step 15 ASSIGN Empleado[2]: hay = true | ASSIGN Cliente[1]: listo = true | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #d143cc19aaa91828
+step 16 SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | ASSIGN Empleado[2]: faltan-- => 4 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #efd42f4dd7cae52e
+step 17 PUSH Empleado[2]: push(elibres, 2) | WAIT Cliente[1]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #4f54e514a3b9f2c9
+step 18 ASSIGN Empleado[0]: D = papeles de 1 | ASSIGN Empleado[2]: esperando-- => 0 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #702aba4dab183f53
+step 19 SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[4] (compite por el monitor) | RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #3cef756486087484
+step 20 ASSIGN Empleado[0]: res = papeles de 1: resuelto | RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[4]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #d44a7f3fdec1a995
+step 21 ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | POP Cliente[4]: pop(elibres) => 2 | ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #31796bf9d0911bc5
+step 22 RETURN Cliente[4]: retorna de Banco.Llegada, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | ASSIGN Empleado[0]: resultados = papeles de 1: resuelto | WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #c5d32391dcf7865a
+step 23 SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[1] (compite por el monitor) | ASSIGN Empleado[1]: hay = true | ENTER Cliente[4]: entra a Escritorio[2].Atencion | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #dd0e942709fe99ff
+step 24 ASSIGN Empleado[1]: faltan-- => 3 | ASSIGN Cliente[4]: datos = papeles de 4 | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[1]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #9926be096dc7e0b2
+step 25 ASSIGN Cliente[1]: R = papeles de 1: resuelto | ASSIGN Cliente[4]: listo = true | PUSH Empleado[1]: push(elibres, 1) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #c07aa4b3739986e1
+step 26 SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | ASSIGN Empleado[1]: cantLibres++ => 1 | SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #c68d5d55ab4913cc
+step 27 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | ENTER Cliente[0]: entra a Banco.Llegada | RETURN Cliente[1]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | WAIT Cliente[4]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #3221e64a9c0392a3
+step 28 ASSIGN Empleado[2]: D = papeles de 4 | ASSIGN Cliente[0]: cantLibres-- => 0 | WRITE Cliente[1]: write(Cliente 1: me atendió el empleado 0) | ASSIGN Empleado[0]: listo = false | ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #a52528804c7f90b2
+step 29 POP Cliente[0]: pop(elibres) => 1 | TERMINATED Cliente[1]: termina | RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #4c48ce36c17b29d3
+step 30 BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | ASSIGN Empleado[2]: res = papeles de 4: resuelto | RETURN Cliente[0]: retorna de Banco.Llegada, libera el monitor | ENTER Cliente[3]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #41d59ac322460f21
+step 31 ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | ENTER Cliente[0]: entra a Escritorio[1].Atencion | ASSIGN Cliente[3]: esperando++ => 1 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #55e8db9f3897b6a8
+step 32 ASSIGN Cliente[0]: datos = papeles de 0 | WAIT Cliente[3]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[5]: entra a Banco.Llegada | ASSIGN Empleado[2]: resultados = papeles de 4: resuelto | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #d2854853f96a4fb0
+step 33 ASSIGN Cliente[5]: esperando++ => 2 | SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[4] (compite por el monitor) | ASSIGN Cliente[0]: listo = true | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #08ab05c6435308d7
+step 34 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[4]: reingresa a Escritorio[2] | SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | WAIT Cliente[5]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #dee25808c8692890
+step 35 WAIT Cliente[0]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | ASSIGN Cliente[4]: R = papeles de 4: resuelto | ASSIGN Empleado[0]: hay = true | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #1ca3cc54414ce7ce
+step 36 SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | ASSIGN Empleado[0]: faltan-- => 2 | ASSIGN Empleado[1]: D = papeles de 0 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #94feaab46b5e65c0
+step 37 PUSH Empleado[0]: push(elibres, 0) | RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | RETURN Cliente[4]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #f96607e635ca8db0
+step 38 ASSIGN Empleado[1]: res = papeles de 0: resuelto | ASSIGN Empleado[2]: listo = false | WRITE Cliente[4]: write(Cliente 4: me atendió el empleado 2) | ASSIGN Empleado[0]: esperando-- => 1 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #64ddf9bdb32af2c4
+step 39 RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | TERMINATED Cliente[4]: termina | SIGNAL Empleado[0]: signal(esperaC) - despierta a Cliente[3] (compite por el monitor) | ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #4ae871a8b231ecd5
+step 40 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[3]: reingresa a Banco | ASSIGN Empleado[1]: resultados = papeles de 0: resuelto | BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #c0da899f04040a0b
+step 41 SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[0] (compite por el monitor) | POP Cliente[3]: pop(elibres) => 0 | ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #364ebc0abec8fe50
+step 42 RETURN Cliente[3]: retorna de Banco.Llegada, libera el monitor | ENTER Cliente[2]: entra a Banco.Llegada | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[0]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #a47d67c4b54e94b5
+step 43 ASSIGN Cliente[0]: R = papeles de 0: resuelto | ASSIGN Cliente[2]: esperando++ => 2 | ENTER Cliente[3]: entra a Escritorio[0].Atencion | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #4f82dd2d1b817c67
+step 44 WAIT Cliente[2]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[2]: entra a Banco.Proximo | ASSIGN Cliente[3]: datos = papeles de 3 | SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #ffd9cab1f980760b
+step 45 ASSIGN Cliente[3]: listo = true | ASSIGN Empleado[2]: hay = true | RETURN Cliente[0]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #1a9640ed84e4ebd8
+step 46 ASSIGN Empleado[1]: listo = false | ASSIGN Empleado[2]: faltan-- => 1 | WRITE Cliente[0]: write(Cliente 0: me atendió el empleado 1) | SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #ec257490d53e9ff4
+step 47 PUSH Empleado[2]: push(elibres, 2) | TERMINATED Cliente[0]: termina | WAIT Cliente[3]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #370a3b36f7e36f69
+step 48 ASSIGN Empleado[0]: D = papeles de 3 | BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | ASSIGN Empleado[2]: esperando-- => 1 | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #7724f57e1c72437b
+step 49 SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[5] (compite por el monitor) | RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #66335044843de8fc
+step 50 ASSIGN Empleado[0]: res = papeles de 3: resuelto | RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #56d85242fc39dd23
+step 51 ASSIGN Empleado[1]: hay = true | ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #f9b4cbf5192afcf1
+step 52 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | ASSIGN Empleado[0]: resultados = papeles de 3: resuelto | ASSIGN Empleado[1]: faltan-- => 0 | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #223df8eeedbd5db5
+step 53 SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[3] (compite por el monitor) | PUSH Empleado[1]: push(elibres, 1) | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #d4197740e8bf25d9
+step 54 ASSIGN Empleado[1]: esperando-- => 0 | WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[3]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #67eacbfe98520e1e
+step 55 ASSIGN Cliente[3]: R = papeles de 3: resuelto | SIGNAL Empleado[1]: signal(esperaC) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #afb5bd21b6867932
+step 56 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[5]: reingresa a Banco | SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #e70c33ebd550206d
+step 57 RETURN Cliente[3]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | POP Cliente[5]: pop(elibres) => 2 | ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #a1ce9f93778f08d6
+step 58 RETURN Cliente[5]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[2]: reingresa a Banco | ASSIGN Empleado[0]: listo = false | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | WRITE Cliente[3]: write(Cliente 3: me atendió el empleado 0) | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #5a92f946d5d69494
+step 59 RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | POP Cliente[2]: pop(elibres) => 1 | TERMINATED Cliente[3]: termina | ENTER Cliente[5]: entra a Escritorio[2].Atencion | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #1e342a6d41145989
+step 60 RETURN Cliente[2]: retorna de Banco.Llegada, libera el monitor | ASSIGN Cliente[5]: datos = papeles de 5 | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #7a1362d1aa66f2f5
+step 61 ASSIGN Cliente[5]: listo = true | ASSIGN Empleado[0]: hay = false | ENTER Cliente[2]: entra a Escritorio[1].Atencion | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #fe33f2b48fce5eab
+step 62 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ASSIGN Cliente[2]: datos = papeles de 2 | SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #d6a5951acac89dff
+step 63 ASSIGN Cliente[2]: listo = true | WAIT Cliente[5]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | TERMINATED Empleado[0]: termina | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #1083f1e4909b025e
+step 64 ASSIGN Empleado[2]: D = papeles de 5 | SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #4f686e761c7058c0
+step 65 WAIT Cliente[2]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #b8adf5586f027e60
+step 66 ASSIGN Empleado[1]: D = papeles de 2 | ASSIGN Empleado[2]: res = papeles de 5: resuelto | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #1b87cef746e0341d
+step 67 ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #93c6027b94b15077
+step 68 ASSIGN Empleado[1]: res = papeles de 2: resuelto | ASSIGN Empleado[2]: resultados = papeles de 5: resuelto | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #1095d4dea2707e5d
+step 69 SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[5] (compite por el monitor) | ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #268383c1a03af95d
+step 70 ASSIGN Empleado[1]: resultados = papeles de 2: resuelto | WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[5]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #f9280967fadd3bce
+step 71 ASSIGN Cliente[5]: R = papeles de 5: resuelto | SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #e41136e72c90b460
+step 72 WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[2]: reingresa a Escritorio[1] | SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #9834dc104ea98d18
+step 73 ASSIGN Cliente[2]: R = papeles de 2: resuelto | RETURN Cliente[5]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #ef0ccc58cfb0685c
+step 74 WRITE Cliente[5]: write(Cliente 5: me atendió el empleado 2) | ASSIGN Empleado[2]: listo = false | SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #af31204bfba243c0
+step 75 RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | RETURN Cliente[2]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | TERMINATED Cliente[5]: termina | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #7e562236e8acf42e
+step 76 WRITE Cliente[2]: write(Cliente 2: me atendió el empleado 1) | ASSIGN Empleado[1]: listo = false | ENTER Empleado[2]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #dbd82492781ce515
+step 77 RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | ASSIGN Empleado[2]: hay = false | TERMINATED Cliente[2]: termina | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #29f7caf21f36da0e
+step 78 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #6baa4c8ab46d0ab7
+step 79 ASSIGN Empleado[1]: hay = false | TERMINATED Empleado[2]: termina | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #c8bf81fac1d51756
+step 80 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #c5a325704d19646c
+step 81 TERMINATED Empleado[1]: termina | {"finished":true,"deadlock":false,"instant":81,"waiting":false} #f74904ecf9fff2b1
+state #dfc1e4f87cb82c72
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #c70949a4e7880ae7
-step 1 #db8c9f06fdd0bf5d
-step 2 #30291c9631271e48
-step 3 #e618855b80bc1bcf
-step 4 #ad86148b7879af4d
-step 5 #55872cd75bee25ed
-step 6 #28b0352cffa1a531
-step 7 #09f587ff91e90424
-step 8 #538f1ed4e51efcbe
-step 9 #1368d6ee2f1e13ef
-step 10 #77d2613a4829b3cc
-step 11 #fe2aae1c56724ddf
-step 12 #e15454e22454891a
-step 13 #6ce711e3ad83a98d
-step 14 #ad6d5bed1a2bc29b
-step 15 #deccef79c2996802
-step 16 #29191e18ac0bdbf6
-step 17 #d9b32beaa48ba260
-step 18 #3244c6b8ef07bb47
-step 19 #c4f10b476776eab9
-step 20 #b7a80cc75d5cdef0
-step 21 #28d1ab27d7d316b8
-step 22 #dec0f5c5d379f4f8
-step 23 #556d4f179d88c158
-step 24 #bf937717672f7a36
-step 25 #14555df88fca2175
-step 26 #0d8dd5d388c387df
-step 27 #985ca759fd160549
-step 28 #578c74d9b7f6cc60
-step 29 #ec3fcb0473186869
-step 30 #d43d9edc24e39a3b
-step 31 #1fc6dc03e18b8fc3
-step 32 #29e46e9e0d2cb66e
-step 33 #770784fb07421eda
-step 34 #706526a9dc725991
-step 35 #ca3155826ca523fc
-step 36 #4ffef995ad8f2757
-step 37 #d11cd0fa2403f03a
-step 38 #4681b4a39ee11929
-step 39 #0a394c3af2d3adac
-step 40 #9a79c12f2dec7f9b
-step 41 #9b46464d3fcf362e
-step 42 #462224bad3997185
-step 43 #e0f42d2243318a19
-step 44 #72bb1fadb57d9aa0
-step 45 #4a6a88b5ac6076dd
-step 46 #cbc1c635ddd3d456
-step 47 #02f1fcf957342a51
-step 48 #53c9f19bd33b3630
-step 49 #cf5751baa28f5d53
-step 50 #4bcc371765c9a193
-step 51 #428a96271d6971c0
-step 52 #c2ef71fc761d6871
-step 53 #d0b7dc488e862095
-step 54 #043af1a155203d41
-step 55 #769112567297aba9
-step 56 #0d4c12b315e44e67
-step 57 #21c48f2d2019b0aa
-step 58 #6a48936508bfe863
-step 59 #ec23e66ee7da5de4
-step 60 #86b1ddd501607edd
-step 61 #0f76d09c833d8c4a
-step 62 #2557377b7d7015c7
-step 63 #d14eed63ac427e56
-step 64 #4aa7ecd30f5c43bc
-step 65 #5e252f438d8256ca
-step 66 #03810e0e865bc173
-step 67 #ae93c08569e122f4
-step 68 #adec4dffb780b84d
-step 69 #14a0d0141f50fc3f
-step 70 #f62e6ed83ead6703
-step 71 #5c51d6c784c61ad6
-step 72 #7c2c0559c8e336ad
-step 73 #3c07e4b95ee42932
-step 74 #a9f79c86a8c4b203
-step 75 #53efcadf33ff0632
-step 76 #f89c358bf1917030
-step 77 #c8a6d0f1125299f2
-step 78 #341e199ca44052d2
-step 79 #77890efe1e4dddbc
-step 80 #8067bc493cd0fb9a
-step 81 #35815884ffa5b83d
-step 82 #4f5476a90c0323ea
-step 83 #38b220cb7ce7ea6c
-state #f97324bc0103ffb7
+create {"finished":false,"deadlock":false} #db5559266b2f1a2e
+step 1 #6438154a77112049
+step 2 #77ffb5f9cbf0418b
+step 3 #14e8785a54fcc7f6
+step 4 #b741f228fc70c32b
+step 5 #d5982bd70f4fb9cf
+step 6 #c358aa2c5b03b406
+step 7 #4c1c196816763475
+step 8 #db938aca33ae91d3
+step 9 #d1aee3f8d2d979a0
+step 10 #7102be599770629f
+step 11 #c22b11d618bbf4ce
+step 12 #54b410e9abb6ef94
+step 13 #fc2348e3eed3fbc6
+step 14 #2c6b7a2d9efc761a
+step 15 #fcbe6f15c68a842c
+step 16 #b8aef93d2b7fe759
+step 17 #51fe537d456de04b
+step 18 #315feaf5a4743caf
+step 19 #0750449a81fac7dd
+step 20 #a542386644fcdd26
+step 21 #0b018f811f118d77
+step 22 #16e551aade5dccbd
+step 23 #d22fccc6b7bf6f90
+step 24 #ceebc5b69e63c506
+step 25 #54f0de6318d3f977
+step 26 #364df123fb6a223c
+step 27 #a01b898d8659f8dd
+step 28 #51a686243a7e6280
+step 29 #2b814b700bc8d418
+step 30 #c25b10fb60b90ae8
+step 31 #af8f032acedeb42a
+step 32 #69338563d43c42f0
+step 33 #c058985302e51622
+step 34 #29797bc851f3d7f8
+step 35 #c78ddebfdb0d2ea8
+step 36 #34071501a619cf3f
+step 37 #401bf02bb9627ee1
+step 38 #60b8fe5dc8d0eee2
+step 39 #f56846ae6dc86068
+step 40 #2dccb6aee46e2d8c
+step 41 #b3dd4728fd20876e
+step 42 #3820c03ec003217f
+step 43 #93488ba98639d86b
+step 44 #a28f19d0c2fd2ea5
+step 45 #e003ffa5db454156
+step 46 #927ceddd24972511
+step 47 #90b18c5617d1ac30
+step 48 #3f2e0614ae924ad5
+step 49 #62740f1bc6dd4cf9
+step 50 #c506272ed7292b98
+step 51 #8ed0284c267b5be2
+step 52 #67d96916a187aef1
+step 53 #a21b59ff0e46927b
+step 54 #a4ae9d2134c87173
+step 55 #0cf77f204386de53
+step 56 #8f63d01ce8ef53b8
+step 57 #96cd280e00c81752
+step 58 #e57a60efd155e4bd
+step 59 #4492c8317107e8fb
+step 60 #27ab7c9c38b280d4
+step 61 #4c0c3905b6e5009d
+step 62 #ef2ff2f7972dd166
+step 63 #c1edfa07832f57b5
+step 64 #6fce5cf2b53a1a94
+step 65 #9d2ee0db7fe229cd
+step 66 #bffee1343b1f9225
+step 67 #a1b9eb255b13578a
+step 68 #0f4304f9423fc0c4
+step 69 #af222ae141044368
+step 70 #685ae01915dfd703
+step 71 #f4ad961d62f6c75b
+step 72 #4213f8d37f1111b1
+step 73 #e66b8baea53a055a
+step 74 #ced1094e4cfba382
+step 75 #d1fb5f90de45c86d
+step 76 #4ef79faf402ec225
+step 77 #1fa2f5e64bcaae5d
+step 78 #5dc421f6a6304927
+step 79 #05fe26e6ab4b3303
+step 80 #beb742cdd17bc00f
+step 81 #8b50204f139f9747
+step 82 #a5cd441f70b45b15
+step 83 #21cb999eb811ab09
+state #d9fdd09ec295c4f9
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #3892b1559d466ba8
-step 1 #db8c9f06fdd0bf5d
-step 2 #30291c9631271e48
-step 3 #e618855b80bc1bcf
-step 4 #ad86148b7879af4d
-step 5 #55872cd75bee25ed
-step 6 #28b0352cffa1a531
-step 7 #09f587ff91e90424
-step 8 #538f1ed4e51efcbe
-step 9 #1368d6ee2f1e13ef
-step 10 #77d2613a4829b3cc
-step 11 #fe2aae1c56724ddf
-step 12 #0c632450571d3997
-step 13 #9f6d93f49eeb7a55
-step 14 #d5f5632d1333905b
-step 15 #b9b51f1f3f9a69f0
-step 16 #616404db7cf5772d
-step 17 #4acddc0efa6bddaa
-step 18 #23d770a2b67d5e63
-step 19 #c0e5579ddd2be9f4
-step 20 #bdc3711aba7a9302
-step 21 #d502d238e7326275
-step 22 #8ef72d7c469cab1c
-step 23 #10f458d28defbe08
-step 24 #70097403de2af951
-step 25 #b7bbde2f09799fd4
-step 26 #33096e6d275af272
-step 27 #862119a7d21ebf05
-step 28 #baf6d486c7b3f853
-step 29 #c8c3c6554b0163f7
-step 30 #04b7a307be0dc615
-step 31 #2b2f425354db15be
-step 32 #0667b28ca0ddf318
-step 33 #f7ec5979df1ed166
-step 34 #ec966af1b3707106
-step 35 #9ea667b2598527f8
-step 36 #2b60ba5be4da15e5
-step 37 #edaaad54fe637ebd
-step 38 #e9865acbb7845a43
-step 39 #6b25f90040e52d49
-step 40 #cb6bda744504db5c
-step 41 #059daf51f35f5412
-step 42 #198b7abe356cd740
-step 43 #194b12a462474b5a
-step 44 #20ec5a4968d4c4b0
-step 45 #4cbd055605450a61
-step 46 #31cb2ab0b8fd708e
-step 47 #421f4ff97b08196b
-step 48 #fe16f90b5efde705
-step 49 #e1638688c2b85cbe
-step 50 #78aa1eb87564bd39
-step 51 #4796f96c475d939e
-step 52 #5a307c340e070bf8
-step 53 #4b0901ebaf73c90b
-step 54 #2842a7eb3797ad62
-step 55 #b15c8321e7d4dde1
-step 56 #967541b344739d4b
-step 57 #81b6f00678d8cc44
-step 58 #57419f2f0042d613
-step 59 #549b20ca73ff0ed2
-step 60 #f3b5203c9fca5dde
-step 61 #038862efa024d91c
-step 62 #e2368622b65250cc
-step 63 #cedab179fca23161
-step 64 #c29c7495ef18a9e8
-step 65 #5001bc818d85c95b
-step 66 #53d4f9f94838d673
-step 67 #3e529e2f3338ac31
-step 68 #0b50e4cbed52df2e
-step 69 #01c83d3b361baeef
-step 70 #c4bf8db6563221e0
-step 71 #273e3f60f4b434fc
-step 72 #4947133fddce62a4
-step 73 #f7c54b0d91f09ddf
-step 74 #eea376a95935c109
-step 75 #b2a1875390989d06
-step 76 #e8e65c0f02c53929
-step 77 #0818ae109e1eddf6
-step 78 #d9052e04a7f389a3
-step 79 #200cba8f63e1d027
-step 80 #33a953ee02a4a6f2
-step 81 #de3728b4fa6f1c7c
-step 82 #4aa32106a5da22ee
-step 83 #64db49b7cc383ee0
-step 84 #1228a7955d38d037
-step 85 #43a2fa26455cfad4
-step 86 #a73f54f9b47d23a0
-step 87 #938812d5e0f2d93b
-state #b8d8a94b9ca2fc4d
+create {"finished":false,"deadlock":false} #7b75190634e8f79d
+step 1 #6438154a77112049
+step 2 #77ffb5f9cbf0418b
+step 3 #14e8785a54fcc7f6
+step 4 #b741f228fc70c32b
+step 5 #d5982bd70f4fb9cf
+step 6 #c358aa2c5b03b406
+step 7 #4c1c196816763475
+step 8 #db938aca33ae91d3
+step 9 #d1aee3f8d2d979a0
+step 10 #7102be599770629f
+step 11 #c22b11d618bbf4ce
+step 12 #9a18d5223640d07a
+step 13 #512899e47054bab8
+step 14 #9a2af5d45da6d34f
+step 15 #4e432252c4cc374a
+step 16 #c8ff0a229dd2460d
+step 17 #891efe737045da96
+step 18 #813dd3bdabd9f0b8
+step 19 #bccbec861efae8da
+step 20 #d9b95f5b3d748aed
+step 21 #f921cd72d1377447
+step 22 #d8f3db63dd269611
+step 23 #2f26f8264d4d69b6
+step 24 #728b52f45d0163b7
+step 25 #e7e5c094eef72068
+step 26 #2d84f1312e86b1ac
+step 27 #87bc41e5b9e8f804
+step 28 #cad4492c92c37381
+step 29 #92312191daad26f8
+step 30 #65f8ad42194cc0f5
+step 31 #53693c006f75d88d
+step 32 #fdb1962ef961980a
+step 33 #dbeaf775e432753a
+step 34 #27880ae0ccfa9b28
+step 35 #c62391a327e5db67
+step 36 #af06e58b8b147867
+step 37 #09034911f805e71e
+step 38 #69ec44af92147e4f
+step 39 #e3c65eb2d2840c52
+step 40 #9f6b039453b0c863
+step 41 #160c48dd722abb81
+step 42 #534a59dfc03267f9
+step 43 #c2a400cd26499b8a
+step 44 #9ce604f265912d1c
+step 45 #15ea57646acaaeb6
+step 46 #aca7eaf4da7d05bb
+step 47 #89a0bcf880aed846
+step 48 #dfecad0cec8a40d9
+step 49 #905f289e02e5dc53
+step 50 #e89018bf97435224
+step 51 #70f6eb3a736fb17b
+step 52 #982ad4ac908d32b5
+step 53 #9ecb79864d34f47d
+step 54 #c3ff2bce99c3e63f
+step 55 #1a06e256900355a1
+step 56 #c461fa5ba94a637c
+step 57 #f8ccade2eac2e91d
+step 58 #493b54a367b69fc1
+step 59 #f37954e1eeb6bf1f
+step 60 #71cdf49cfed59ace
+step 61 #3502734c08a1283b
+step 62 #26f56a374bc529f7
+step 63 #dec7c71fdbab94c6
+step 64 #a67e4c49549cc406
+step 65 #f99d22390719ffbe
+step 66 #65ce69c0ef223743
+step 67 #070a785a9c6cc1cb
+step 68 #083aea8dcdb67964
+step 69 #f281542af84976fa
+step 70 #9d9ebdd7fd069ba1
+step 71 #6df59f9bd9049af0
+step 72 #30853782be19d94d
+step 73 #7381ba3559c42309
+step 74 #d499ca1bccae1cb9
+step 75 #6ed0b1f8157a7d4e
+step 76 #ee6f788affd69944
+step 77 #1d0ed8191f4732d5
+step 78 #56c45a40588facc3
+step 79 #612ab812d60d6173
+step 80 #0aa99002e8fcde2a
+step 81 #60ebf6a9cdce2a74
+step 82 #68f27b02e92025bc
+step 83 #7c910d78a070f78f
+step 84 #ad3f77bae12768bb
+step 85 #eaeb83095ad8a33b
+step 86 #75e43f90c128f1be
+step 87 #5f42bda3e6cd6fc1
+state #fd799f743d5d71e5
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #5420d78636a0eb97
-step 1 DECL Cliente[1]: int idE = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #764fe8be009fd10f
-step 2 DECL Cliente[2]: int idE = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #a89c572dbcd3f4fe
-step 3 DECL Cliente[3]: int idE = 0 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #300a5f0503764e15
-step 4 DECL Cliente[0]: int idE = 0 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #f0f943e9359a11ca
-step 5 DECL Cliente[1]: text papel =  | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #b79fe94e34ccf483
-step 6 DECL Cliente[2]: text papel =  | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #b6b7e324aae0483d
-step 7 DECL Cliente[3]: text papel =  | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #e31a91e2d70d87e1
-step 8 DECL Cliente[0]: text papel =  | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #f88b252b5a19c6f2
-step 9 DECL Cliente[1]: text res =  | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #efc05b0eb7049b27
-step 10 DECL Cliente[2]: text res =  | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #00817c78765fa891
-step 11 DECL Cliente[3]: text res =  | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #9f0b3dbd21aad144
-step 12 DECL Cliente[0]: text res =  | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #37f9ad8c94659864
-step 13 ASSIGN Cliente[1]: papel = papeles de 1 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #d5ebbeccd2403ea6
-step 14 ASSIGN Cliente[2]: papel = papeles de 2 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #30c89f25cd3ca1e6
-step 15 ASSIGN Cliente[3]: papel = papeles de 3 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #b61a260d08906283
-step 16 ASSIGN Cliente[0]: papel = papeles de 0 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #972b5ae5fc986ee9
-step 17 ENTER Cliente[1]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #fa0f3334cf48ff7f
-step 18 BLOCKED Cliente[2]: espera para entrar a Banco.Llegada | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #623e5d798961b060
-step 19 BLOCKED Cliente[3]: espera para entrar a Banco.Llegada | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #19ded4efa2cd4d94
-step 20 BLOCKED Cliente[0]: espera para entrar a Banco.Llegada | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #a017d5cad671f28f
-step 21 ASSIGN Cliente[1]: esperando++ => 1 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #27ba72ef991c03d6
-step 22 DECL Empleado[1]: text datos =  | DECL Cliente[5]: int idE = 0 | DECL Empleado[2]: text datos =  | DECL Empleado[0]: text datos =  | WAIT Cliente[1]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[0]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #634974007a2c8fc1
-step 23 ASSIGN Cliente[0]: esperando++ => 2 | DECL Cliente[4]: int idE = 0 | DECL Empleado[1]: text res =  | DECL Empleado[0]: text res =  | DECL Empleado[2]: text res =  | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #dde7b71331c60e4e
-step 24 WAIT Cliente[0]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[2]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #127aecbb525a6d4c
-step 25 DECL Empleado[0]: bool hay = true | DECL Empleado[2]: bool hay = true | DECL Cliente[4]: text papel =  | DECL Empleado[1]: bool hay = true | DECL Cliente[5]: text papel =  | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #5b7f901f7c4eec8a
-step 26 ASSIGN Cliente[2]: esperando++ => 3 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #af3cecfee6d7e1fd
-step 27 BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | DECL Cliente[4]: text res =  | BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #9d684c56c8832c9e
-step 28 WAIT Cliente[2]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[0]: entra a Banco.Proximo | DECL Cliente[5]: text res =  | ASSIGN Cliente[4]: papel = papeles de 4 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #2039b1a6cbca64ec
-step 29 BLOCKED Cliente[4]: espera para entrar a Banco.Llegada | ASSIGN Cliente[5]: papel = papeles de 5 | ASSIGN Empleado[0]: hay = true | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #dfbe7f015633c065
-step 30 BLOCKED Cliente[5]: espera para entrar a Banco.Llegada | ASSIGN Empleado[0]: faltan-- => 5 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #c2a1ede08266b74e
-step 31 PUSH Empleado[0]: push(elibres, 0) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #46c52585e214e976
-step 32 ASSIGN Empleado[0]: esperando-- => 2 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #4875efa6c948afb5
-step 33 SIGNAL Empleado[0]: signal(esperaC) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #1460cf12cf753c84
-step 34 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ENTER Cliente[3]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #18af4ac219036ec8
-step 35 ASSIGN Cliente[3]: esperando++ => 3 | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #aef38d03ffc7e055
-step 36 ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | WAIT Cliente[3]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[5]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #3a8c7c1340be39b0
-step 37 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | ASSIGN Cliente[5]: esperando++ => 4 | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #0f7187c89c592660
-step 38 WAIT Cliente[5]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[4]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #eec250494127ce79
-step 39 ASSIGN Cliente[4]: esperando++ => 5 | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #f5a05716480edafd
-step 40 WAIT Cliente[4]: wait(esperaC) - libera el monitor y se demora | REENTER Cliente[1]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #d6615f53446b9428
-step 41 POP Cliente[1]: pop(elibres) => 0 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #79b34b5dfa7ed387
-step 42 RETURN Cliente[1]: retorna de Banco.Llegada, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #1041508c8ee3858d
-step 43 ENTER Cliente[1]: entra a Escritorio[0].Atencion | ASSIGN Empleado[1]: hay = true | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #75bfc95a0bcf950a
-step 44 ASSIGN Cliente[1]: datos = papeles de 1 | ASSIGN Empleado[1]: faltan-- => 4 | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #080a0a24153cb967
-step 45 ASSIGN Cliente[1]: listo = true | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #5658296e85c63647
-step 46 SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #5958cde4152388c3
-step 47 PUSH Empleado[1]: push(elibres, 1) | WAIT Cliente[1]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #03c99a21503ac6e9
-step 48 ASSIGN Empleado[1]: esperando-- => 4 | ASSIGN Empleado[0]: D = papeles de 1 | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #be7fe8b834481f4f
-step 49 RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | SIGNAL Empleado[1]: signal(esperaC) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #c50541c8536fdb69
-step 50 ASSIGN Empleado[0]: res = papeles de 1: resuelto | RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[2]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #fc84192f906eb8aa
-step 51 ASSIGN Empleado[2]: hay = true | ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #564d924eb91022c9
-step 52 WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | ASSIGN Empleado[0]: resultados = papeles de 1: resuelto | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #9fbdc711d1eae434
-step 53 SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #c5a0f334f776c9f7
-step 54 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[1]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #554d5e6e15a16bcd
-step 55 ASSIGN Cliente[1]: R = papeles de 1: resuelto | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #4fed66d14408a391
-step 56 SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | ASSIGN Empleado[2]: faltan-- => 3 | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #84d8c410a0fb4316
-step 57 RETURN Cliente[1]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #4d52aca699626b7c
-step 58 WRITE Cliente[1]: write(Cliente 1: me atendió el empleado 0) | ASSIGN Empleado[0]: listo = false | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #de67e591f90b711f
-step 59 PUSH Empleado[2]: push(elibres, 2) | TERMINATED Cliente[1]: termina | RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #a65993867c51c1a0
-step 60 ASSIGN Empleado[2]: esperando-- => 3 | BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #7a8305fd0a294529
-step 61 SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #1d61228097c71de1
-step 62 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #4233a702f0c0d09a
-step 63 ASSIGN Empleado[0]: hay = true | ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #42d1c8fe9807e793
-step 64 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | ASSIGN Empleado[0]: faltan-- => 2 | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #44cb7a027218e0d0
-step 65 PUSH Empleado[0]: push(elibres, 0) | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #12eacb44473bed67
-step 66 ASSIGN Empleado[0]: esperando-- => 2 | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #9c17d067f4de5df0
-step 67 SIGNAL Empleado[0]: signal(esperaC) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #5ed02117d5160873
-step 68 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[3]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #6a572abe5712c40e
-step 69 ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #573f9d2d1293c824
-step 70 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | POP Cliente[3]: pop(elibres) => 1 | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #93eb0e2200add6ad
-step 71 RETURN Cliente[3]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[2]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #529d5bae4026d358
-step 72 POP Cliente[2]: pop(elibres) => 2 | ENTER Cliente[3]: entra a Escritorio[1].Atencion | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #60ea019d73188caf
-step 73 ASSIGN Cliente[3]: datos = papeles de 3 | RETURN Cliente[2]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[0]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #db6333461d079c76
-step 74 ENTER Cliente[2]: entra a Escritorio[2].Atencion | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #e9c09c2db10dc247
-step 75 ASSIGN Cliente[3]: listo = true | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #fcaab87359af0d4f
-step 76 POP Cliente[0]: pop(elibres) => 0 | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #9ba8d152f90fc043
-step 77 ASSIGN Cliente[2]: datos = papeles de 2 | RETURN Cliente[0]: retorna de Banco.Llegada, libera el monitor | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #9d9b358fac7492e0
-step 78 ASSIGN Cliente[2]: listo = true | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #7df3b2d93c162935
-step 79 SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #0daf8b996e5a7f2f
-step 80 ENTER Cliente[0]: entra a Escritorio[0].Atencion | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #d2d84ec48fe3f0a8
-step 81 SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | WAIT Cliente[3]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #a535b7cd511ddffe
-step 82 WAIT Cliente[2]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #170d17db8de4e4ef
-step 83 ASSIGN Empleado[1]: D = papeles de 3 | ASSIGN Empleado[2]: D = papeles de 2 | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #53b2d4b9e2490db5
-step 84 ASSIGN Cliente[0]: datos = papeles de 0 | {"finished":false,"deadlock":false,"instant":84,"waiting":false} #65b0aa3a42bf9bb6
-step 85 RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | ASSIGN Cliente[0]: listo = true | {"finished":false,"deadlock":false,"instant":85,"waiting":false} #ebb0b7e4fcd889ca
-step 86 SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":86,"waiting":false} #f9c57ec12b47fe91
-step 87 ASSIGN Empleado[1]: res = papeles de 3: resuelto | WAIT Cliente[0]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | ASSIGN Empleado[2]: res = papeles de 2: resuelto | {"finished":false,"deadlock":false,"instant":87,"waiting":false} #42e2668beadc4e5a
-step 88 ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | {"finished":false,"deadlock":false,"instant":88,"waiting":false} #bfbda7012cb5120b
-step 89 ASSIGN Empleado[1]: resultados = papeles de 3: resuelto | ASSIGN Empleado[0]: D = papeles de 0 | {"finished":false,"deadlock":false,"instant":89,"waiting":false} #ac1b9cfe138ce143
-step 90 SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[3] (compite por el monitor) | ASSIGN Empleado[2]: resultados = papeles de 2: resuelto | {"finished":false,"deadlock":false,"instant":90,"waiting":false} #abebbdcd0cd2abf2
-step 91 RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":91,"waiting":false} #8b8c055e832466ec
-step 92 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[2]: reingresa a Escritorio[2] | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[3]: reingresa a Escritorio[1] | ASSIGN Empleado[0]: res = papeles de 0: resuelto | {"finished":false,"deadlock":false,"instant":92,"waiting":false} #bca9b8e5d41cdf39
-step 93 ASSIGN Cliente[2]: R = papeles de 2: resuelto | ASSIGN Cliente[3]: R = papeles de 3: resuelto | {"finished":false,"deadlock":false,"instant":93,"waiting":false} #dd78d4502c46eb34
-step 94 SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":94,"waiting":false} #1e5d17a31f073c0a
-step 95 SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":95,"waiting":false} #1beab264a4bd5401
-step 96 ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | RETURN Cliente[2]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | RETURN Cliente[3]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":96,"waiting":false} #ce6797c0aa3ffad9
-step 97 WRITE Cliente[3]: write(Cliente 3: me atendió el empleado 1) | WRITE Cliente[2]: write(Cliente 2: me atendió el empleado 2) | ASSIGN Empleado[0]: resultados = papeles de 0: resuelto | ASSIGN Empleado[1]: listo = false | {"finished":false,"deadlock":false,"instant":97,"waiting":false} #42ad57265fc291b0
-step 98 TERMINATED Cliente[2]: termina | {"finished":false,"deadlock":false,"instant":98,"waiting":false} #58d7996bd3058304
-step 99 TERMINATED Cliente[3]: termina | {"finished":false,"deadlock":false,"instant":99,"waiting":false} #0fc602fe3766d281
-step 100 RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | ASSIGN Empleado[2]: listo = false | SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":100,"waiting":false} #cae2516254183414
-step 101 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[0]: reingresa a Escritorio[0] | ENTER Empleado[1]: entra a Banco.Proximo | RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | {"finished":false,"deadlock":false,"instant":101,"waiting":false} #7c2c61b76c7e5da2
-step 102 ASSIGN Cliente[0]: R = papeles de 0: resuelto | BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":102,"waiting":false} #c9576495e2fa3546
-step 103 SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | ASSIGN Empleado[1]: hay = true | {"finished":false,"deadlock":false,"instant":103,"waiting":false} #eb6ca2ad4850f536
-step 104 RETURN Cliente[0]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":104,"waiting":false} #bc5e810e94ad9d69
-step 105 WRITE Cliente[0]: write(Cliente 0: me atendió el empleado 0) | ASSIGN Empleado[1]: faltan-- => 1 | {"finished":false,"deadlock":false,"instant":105,"waiting":false} #9db307350ef955a5
-step 106 PUSH Empleado[1]: push(elibres, 1) | TERMINATED Cliente[0]: termina | {"finished":false,"deadlock":false,"instant":106,"waiting":false} #6b9370df01a2ab9f
-step 107 ASSIGN Empleado[0]: listo = false | {"finished":false,"deadlock":false,"instant":107,"waiting":false} #3017dc2d6cc97f1f
-step 108 RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | ASSIGN Empleado[1]: esperando-- => 1 | {"finished":false,"deadlock":false,"instant":108,"waiting":false} #b833a973dba84647
-step 109 SIGNAL Empleado[1]: signal(esperaC) - despierta a Cliente[5] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":109,"waiting":false} #264e5acc8c6e6f19
-step 110 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[5]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":110,"waiting":false} #5ed661ba10c0c391
-step 111 BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | POP Cliente[5]: pop(elibres) => 1 | {"finished":false,"deadlock":false,"instant":111,"waiting":false} #1dfc37508dddcdc6
-step 112 RETURN Cliente[5]: retorna de Banco.Llegada, libera el monitor | ENTER Empleado[2]: entra a Banco.Proximo | ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | {"finished":false,"deadlock":false,"instant":112,"waiting":false} #225ec6905340a097
-step 113 ASSIGN Empleado[2]: hay = true | BLOCKED Cliente[5]: espera para entrar a Escritorio[1].Atencion | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | ENTER Cliente[5]: entra a Escritorio[1].Atencion | {"finished":false,"deadlock":false,"instant":113,"waiting":false} #e659b192a0296f34
-step 114 ASSIGN Empleado[2]: faltan-- => 0 | {"finished":false,"deadlock":false,"instant":114,"waiting":false} #8cf00c6cd6800e53
-step 115 PUSH Empleado[2]: push(elibres, 2) | ASSIGN Cliente[5]: datos = papeles de 5 | {"finished":false,"deadlock":false,"instant":115,"waiting":false} #e117abf1d416e7b8
-step 116 ASSIGN Cliente[5]: listo = true | ASSIGN Empleado[2]: esperando-- => 0 | {"finished":false,"deadlock":false,"instant":116,"waiting":false} #8b25911e9e5d3932
-step 117 SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[4] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":117,"waiting":false} #f4c328e80952c55d
-step 118 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[0]: entra a Banco.Proximo | WAIT Cliente[5]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":118,"waiting":false} #25127d744d2de28c
-step 119 ASSIGN Empleado[1]: D = papeles de 5 | {"finished":false,"deadlock":false,"instant":119,"waiting":false} #d640bcc4936a2ef1
-step 120 RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | ASSIGN Empleado[0]: hay = false | {"finished":false,"deadlock":false,"instant":120,"waiting":false} #4d640d56502cb436
-step 121 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | ASSIGN Empleado[1]: res = papeles de 5: resuelto | {"finished":false,"deadlock":false,"instant":121,"waiting":false} #a121ba548befb6b2
-step 122 ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | {"finished":false,"deadlock":false,"instant":122,"waiting":false} #3be2af6babd4d3e4
-step 123 ASSIGN Empleado[1]: resultados = papeles de 5: resuelto | RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[4]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":123,"waiting":false} #fd7b64e664dc10d2
-step 124 SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[5] (compite por el monitor) | POP Cliente[4]: pop(elibres) => 2 | TERMINATED Empleado[0]: termina | {"finished":false,"deadlock":false,"instant":124,"waiting":false} #70eba9fa6a0c1383
-step 125 RETURN Cliente[4]: retorna de Banco.Llegada, libera el monitor | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[5]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":125,"waiting":false} #796709670feb29d4
-step 126 ENTER Cliente[4]: entra a Escritorio[2].Atencion | {"finished":false,"deadlock":false,"instant":126,"waiting":false} #dc14e3abb89df390
-step 127 ASSIGN Cliente[4]: datos = papeles de 4 | ASSIGN Cliente[5]: R = papeles de 5: resuelto | {"finished":false,"deadlock":false,"instant":127,"waiting":false} #ab5f2e85905e0fce
-step 128 ASSIGN Cliente[4]: listo = true | SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":128,"waiting":false} #f010145fce7a44ab
-step 129 RETURN Cliente[5]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":129,"waiting":false} #2f7839112a6b9f80
-step 130 WRITE Cliente[5]: write(Cliente 5: me atendió el empleado 1) | ASSIGN Empleado[1]: listo = false | {"finished":false,"deadlock":false,"instant":130,"waiting":false} #6a33d44e1cda7572
-step 131 RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | TERMINATED Cliente[5]: termina | SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":131,"waiting":false} #588ea24df6f8c464
-step 132 ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":132,"waiting":false} #4ce7bfb77762fe9c
-step 133 ASSIGN Empleado[1]: hay = false | WAIT Cliente[4]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":133,"waiting":false} #a4eb727f4bcd028d
-step 134 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | {"finished":false,"deadlock":false,"instant":134,"waiting":false} #c2d97f16a8c14c68
-step 135 TERMINATED Empleado[1]: termina | {"finished":false,"deadlock":false,"instant":135,"waiting":false} #e068048c36380e3d
-step 136 ASSIGN Empleado[2]: D = papeles de 4 | {"finished":false,"deadlock":false,"instant":136,"waiting":false} #ecacc05d6f336129
-step 137 RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":137,"waiting":false} #c3aeeaa2b5a55caa
-step 138 ASSIGN Empleado[2]: res = papeles de 4: resuelto | {"finished":false,"deadlock":false,"instant":138,"waiting":false} #7d0490b8f07c733b
-step 139 ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | {"finished":false,"deadlock":false,"instant":139,"waiting":false} #eb3ddb87d679225a
-step 140 ASSIGN Empleado[2]: resultados = papeles de 4: resuelto | {"finished":false,"deadlock":false,"instant":140,"waiting":false} #60db8b185d2e1038
-step 141 SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[4] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":141,"waiting":false} #7962a8ab8128e434
-step 142 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[4]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":142,"waiting":false} #1f865548f14435e6
-step 143 ASSIGN Cliente[4]: R = papeles de 4: resuelto | {"finished":false,"deadlock":false,"instant":143,"waiting":false} #af8591330988bc6d
-step 144 SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":144,"waiting":false} #d46b09a892690bc9
-step 145 RETURN Cliente[4]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":145,"waiting":false} #5d4381c65669be6a
-step 146 WRITE Cliente[4]: write(Cliente 4: me atendió el empleado 2) | {"finished":false,"deadlock":false,"instant":146,"waiting":false} #57beb41d49059171
-step 147 ASSIGN Empleado[2]: listo = false | TERMINATED Cliente[4]: termina | {"finished":false,"deadlock":false,"instant":147,"waiting":false} #af3969a85658ba77
-step 148 RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | {"finished":false,"deadlock":false,"instant":148,"waiting":false} #9c410db35314c46a
-step 149 ENTER Empleado[2]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":149,"waiting":false} #6b295c82ef6ae810
-step 150 ASSIGN Empleado[2]: hay = false | {"finished":false,"deadlock":false,"instant":150,"waiting":false} #5ca81f70fa1d37bf
-step 151 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | {"finished":false,"deadlock":false,"instant":151,"waiting":false} #de3b047d8ab902b7
-step 152 TERMINATED Empleado[2]: termina | {"finished":true,"deadlock":false,"instant":152,"waiting":false} #5a61981e91adb81f
-state #04471cb6cfc154be
+create {"finished":false,"deadlock":false} #dc204c3851b5f004
+step 1 DECL Cliente[1]: int idE = 0 | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #6c4478e7c8c5e9b1
+step 2 DECL Cliente[2]: int idE = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #87ace9db5f05837c
+step 3 DECL Cliente[3]: int idE = 0 | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #d2007dfc54549640
+step 4 DECL Cliente[0]: int idE = 0 | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #86fc9fe9033263a1
+step 5 DECL Cliente[1]: text papel =  | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #299401afbad2d8b4
+step 6 DECL Cliente[2]: text papel =  | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #43f8be2648840385
+step 7 DECL Cliente[3]: text papel =  | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #8ea786bb46ed2d79
+step 8 DECL Cliente[0]: text papel =  | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #91c9b91c7ed95c13
+step 9 DECL Cliente[1]: text res =  | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #d7612632f3188ccf
+step 10 DECL Cliente[2]: text res =  | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #4e8efa2888a1dd3f
+step 11 DECL Cliente[3]: text res =  | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #824bea7c4dc8d9d6
+step 12 DECL Cliente[0]: text res =  | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #25083ad044fbae15
+step 13 ASSIGN Cliente[1]: papel = papeles de 1 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #2d5e144b3c0723d6
+step 14 ASSIGN Cliente[2]: papel = papeles de 2 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #27ba462e532b9a28
+step 15 ASSIGN Cliente[3]: papel = papeles de 3 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #1c1654f328843423
+step 16 ASSIGN Cliente[0]: papel = papeles de 0 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #6658e9a134cbde55
+step 17 ENTER Cliente[1]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #0ea20659c19a800f
+step 18 BLOCKED Cliente[2]: espera para entrar a Banco.Llegada | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #9f3b3a7055b7e535
+step 19 BLOCKED Cliente[3]: espera para entrar a Banco.Llegada | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #e3e733b5eefed89b
+step 20 BLOCKED Cliente[0]: espera para entrar a Banco.Llegada | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #7d8e85072cc9fee9
+step 21 ASSIGN Cliente[1]: esperando++ => 1 | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #876b6fc287e01e34
+step 22 DECL Empleado[1]: text datos =  | DECL Cliente[5]: int idE = 0 | DECL Empleado[2]: text datos =  | DECL Empleado[0]: text datos =  | WAIT Cliente[1]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[0]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #ce02c37f1089efb1
+step 23 ASSIGN Cliente[0]: esperando++ => 2 | DECL Cliente[4]: int idE = 0 | DECL Empleado[1]: text res =  | DECL Empleado[0]: text res =  | DECL Empleado[2]: text res =  | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #20cd44e6acaafb79
+step 24 WAIT Cliente[0]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[2]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #214c355c31aff5b0
+step 25 DECL Empleado[0]: bool hay = true | DECL Empleado[2]: bool hay = true | DECL Cliente[4]: text papel =  | DECL Empleado[1]: bool hay = true | DECL Cliente[5]: text papel =  | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #1a061880f1bbe956
+step 26 ASSIGN Cliente[2]: esperando++ => 3 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #7d8dd15eee9525f6
+step 27 BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | DECL Cliente[4]: text res =  | BLOCKED Empleado[1]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #71d18bb8a9c0c4a3
+step 28 WAIT Cliente[2]: wait(esperaC) - libera el monitor y se demora | ENTER Empleado[0]: entra a Banco.Proximo | DECL Cliente[5]: text res =  | ASSIGN Cliente[4]: papel = papeles de 4 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #5d57698cd0025097
+step 29 BLOCKED Cliente[4]: espera para entrar a Banco.Llegada | ASSIGN Cliente[5]: papel = papeles de 5 | ASSIGN Empleado[0]: hay = true | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #b2b9ece38137c44c
+step 30 BLOCKED Cliente[5]: espera para entrar a Banco.Llegada | ASSIGN Empleado[0]: faltan-- => 5 | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #5adb9fc59a4542fd
+step 31 PUSH Empleado[0]: push(elibres, 0) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #be94fde68afd9d68
+step 32 ASSIGN Empleado[0]: esperando-- => 2 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #69dbbb6e7780629f
+step 33 SIGNAL Empleado[0]: signal(esperaC) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #04b9e3d8e87fac61
+step 34 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | ENTER Cliente[3]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #cfdb1d9a2306f4d7
+step 35 ASSIGN Cliente[3]: esperando++ => 3 | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #ca145a942bbcae54
+step 36 ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | WAIT Cliente[3]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[5]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #2c33f11718b272ae
+step 37 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | ASSIGN Cliente[5]: esperando++ => 4 | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #c2e4e5be7dc7c554
+step 38 WAIT Cliente[5]: wait(esperaC) - libera el monitor y se demora | ENTER Cliente[4]: entra a Banco.Llegada | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #895a7e30376a7507
+step 39 ASSIGN Cliente[4]: esperando++ => 5 | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #072d3ea8b2370b77
+step 40 WAIT Cliente[4]: wait(esperaC) - libera el monitor y se demora | REENTER Cliente[1]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #1ea7fca5516e4ba5
+step 41 POP Cliente[1]: pop(elibres) => 0 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #9ef7c8ff13a125ae
+step 42 RETURN Cliente[1]: retorna de Banco.Llegada, libera el monitor | ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #3d837947202c6136
+step 43 ENTER Cliente[1]: entra a Escritorio[0].Atencion | ASSIGN Empleado[1]: hay = true | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #70c21a7a8224cd4a
+step 44 ASSIGN Cliente[1]: datos = papeles de 1 | ASSIGN Empleado[1]: faltan-- => 4 | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #4d46b7abcc84f0d2
+step 45 ASSIGN Cliente[1]: listo = true | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #f2048afd5b09a69e
+step 46 SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #50e4e603f4aabfc5
+step 47 PUSH Empleado[1]: push(elibres, 1) | WAIT Cliente[1]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #92ebde2e9d749809
+step 48 ASSIGN Empleado[1]: esperando-- => 4 | ASSIGN Empleado[0]: D = papeles de 1 | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #d795cca796233f93
+step 49 RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | SIGNAL Empleado[1]: signal(esperaC) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #cb5a62dbb9f34f44
+step 50 ASSIGN Empleado[0]: res = papeles de 1: resuelto | RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[2]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #1541e290668a702f
+step 51 ASSIGN Empleado[2]: hay = true | ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #c48b399a67cf6b5b
+step 52 WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | ASSIGN Empleado[0]: resultados = papeles de 1: resuelto | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #4538fd571c23988a
+step 53 SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #ca3f1f076f93377e
+step 54 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[1]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":54,"waiting":false} #c1f3893a1134dac2
+step 55 ASSIGN Cliente[1]: R = papeles de 1: resuelto | {"finished":false,"deadlock":false,"instant":55,"waiting":false} #f3df75a5a02a2f55
+step 56 SIGNAL Cliente[1]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | ASSIGN Empleado[2]: faltan-- => 3 | {"finished":false,"deadlock":false,"instant":56,"waiting":false} #aba830b4eb52a939
+step 57 RETURN Cliente[1]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":57,"waiting":false} #b834348c9718b80f
+step 58 WRITE Cliente[1]: write(Cliente 1: me atendió el empleado 0) | ASSIGN Empleado[0]: listo = false | {"finished":false,"deadlock":false,"instant":58,"waiting":false} #4372837ab173a9d1
+step 59 PUSH Empleado[2]: push(elibres, 2) | TERMINATED Cliente[1]: termina | RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | {"finished":false,"deadlock":false,"instant":59,"waiting":false} #baffa3d1257abbc6
+step 60 ASSIGN Empleado[2]: esperando-- => 3 | BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":60,"waiting":false} #02f74b2993d3df33
+step 61 SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":61,"waiting":false} #e3357c1b5c8a1711
+step 62 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[0]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":62,"waiting":false} #588e22a6b7b8e045
+step 63 ASSIGN Empleado[0]: hay = true | ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | {"finished":false,"deadlock":false,"instant":63,"waiting":false} #750d6fb0c439c049
+step 64 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | ASSIGN Empleado[0]: faltan-- => 2 | {"finished":false,"deadlock":false,"instant":64,"waiting":false} #5d8bfebc119cc285
+step 65 PUSH Empleado[0]: push(elibres, 0) | {"finished":false,"deadlock":false,"instant":65,"waiting":false} #b0da3dfd9068e5d4
+step 66 ASSIGN Empleado[0]: esperando-- => 2 | {"finished":false,"deadlock":false,"instant":66,"waiting":false} #65dfa70da66236ce
+step 67 SIGNAL Empleado[0]: signal(esperaC) - despierta a Cliente[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":67,"waiting":false} #eec91e046bd78ec7
+step 68 RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[3]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":68,"waiting":false} #76dcf147c725dad5
+step 69 ENTER Empleado[0]: entra a Escritorio[0].EsperarDatos | {"finished":false,"deadlock":false,"instant":69,"waiting":false} #358d8814a323917f
+step 70 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | POP Cliente[3]: pop(elibres) => 1 | {"finished":false,"deadlock":false,"instant":70,"waiting":false} #d015b1029eeb997a
+step 71 RETURN Cliente[3]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[2]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":71,"waiting":false} #9a2b835e66ed944d
+step 72 POP Cliente[2]: pop(elibres) => 2 | ENTER Cliente[3]: entra a Escritorio[1].Atencion | {"finished":false,"deadlock":false,"instant":72,"waiting":false} #ff8cfea54a9151d1
+step 73 ASSIGN Cliente[3]: datos = papeles de 3 | RETURN Cliente[2]: retorna de Banco.Llegada, libera el monitor | REENTER Cliente[0]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":73,"waiting":false} #9ff213b636c1fc21
+step 74 ENTER Cliente[2]: entra a Escritorio[2].Atencion | {"finished":false,"deadlock":false,"instant":74,"waiting":false} #159173bf2b447a10
+step 75 ASSIGN Cliente[3]: listo = true | {"finished":false,"deadlock":false,"instant":75,"waiting":false} #cabb1f9429238c2c
+step 76 POP Cliente[0]: pop(elibres) => 0 | {"finished":false,"deadlock":false,"instant":76,"waiting":false} #ff9b906bb78b050d
+step 77 ASSIGN Cliente[2]: datos = papeles de 2 | RETURN Cliente[0]: retorna de Banco.Llegada, libera el monitor | {"finished":false,"deadlock":false,"instant":77,"waiting":false} #a2429cdadc189a24
+step 78 ASSIGN Cliente[2]: listo = true | {"finished":false,"deadlock":false,"instant":78,"waiting":false} #a61afc251f34a431
+step 79 SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":79,"waiting":false} #441006152a526896
+step 80 ENTER Cliente[0]: entra a Escritorio[0].Atencion | {"finished":false,"deadlock":false,"instant":80,"waiting":false} #b64718c134315e49
+step 81 SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | WAIT Cliente[3]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":81,"waiting":false} #e4fd44ae0ca33a2f
+step 82 WAIT Cliente[2]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":82,"waiting":false} #7720bcd45bd0586c
+step 83 ASSIGN Empleado[1]: D = papeles de 3 | ASSIGN Empleado[2]: D = papeles de 2 | {"finished":false,"deadlock":false,"instant":83,"waiting":false} #28cdd37de0f38618
+step 84 ASSIGN Cliente[0]: datos = papeles de 0 | {"finished":false,"deadlock":false,"instant":84,"waiting":false} #314d4176e3652a88
+step 85 RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | ASSIGN Cliente[0]: listo = true | {"finished":false,"deadlock":false,"instant":85,"waiting":false} #6f72cfca384937c0
+step 86 SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":86,"waiting":false} #f3d526582b5822fc
+step 87 ASSIGN Empleado[1]: res = papeles de 3: resuelto | WAIT Cliente[0]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[0]: reingresa a Escritorio[0] | ASSIGN Empleado[2]: res = papeles de 2: resuelto | {"finished":false,"deadlock":false,"instant":87,"waiting":false} #7ba99910c307eb80
+step 88 ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | {"finished":false,"deadlock":false,"instant":88,"waiting":false} #0a07a5cac83aff9f
+step 89 ASSIGN Empleado[1]: resultados = papeles de 3: resuelto | ASSIGN Empleado[0]: D = papeles de 0 | {"finished":false,"deadlock":false,"instant":89,"waiting":false} #22ca6489004df749
+step 90 SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[3] (compite por el monitor) | ASSIGN Empleado[2]: resultados = papeles de 2: resuelto | {"finished":false,"deadlock":false,"instant":90,"waiting":false} #2d18971dd833b5dc
+step 91 RETURN Empleado[0]: retorna de Escritorio[0].EsperarDatos, libera el monitor | SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":91,"waiting":false} #8544d8c2aa4071ae
+step 92 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[2]: reingresa a Escritorio[2] | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[3]: reingresa a Escritorio[1] | ASSIGN Empleado[0]: res = papeles de 0: resuelto | {"finished":false,"deadlock":false,"instant":92,"waiting":false} #c5de40cfc2a781a8
+step 93 ASSIGN Cliente[2]: R = papeles de 2: resuelto | ASSIGN Cliente[3]: R = papeles de 3: resuelto | {"finished":false,"deadlock":false,"instant":93,"waiting":false} #1c5f4b62a9d92513
+step 94 SIGNAL Cliente[2]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":94,"waiting":false} #f011aa4e839e6720
+step 95 SIGNAL Cliente[3]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":95,"waiting":false} #d547c708383bef76
+step 96 ENTER Empleado[0]: entra a Escritorio[0].EnviarResultados | RETURN Cliente[2]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | RETURN Cliente[3]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":96,"waiting":false} #f4c283bed6f2c9ea
+step 97 WRITE Cliente[3]: write(Cliente 3: me atendió el empleado 1) | WRITE Cliente[2]: write(Cliente 2: me atendió el empleado 2) | ASSIGN Empleado[0]: resultados = papeles de 0: resuelto | ASSIGN Empleado[1]: listo = false | {"finished":false,"deadlock":false,"instant":97,"waiting":false} #85b707dae7c1b74d
+step 98 TERMINATED Cliente[2]: termina | {"finished":false,"deadlock":false,"instant":98,"waiting":false} #5f6e32236aa17ec6
+step 99 TERMINATED Cliente[3]: termina | {"finished":false,"deadlock":false,"instant":99,"waiting":false} #b6e7a6334ff122f1
+step 100 RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | ASSIGN Empleado[2]: listo = false | SIGNAL Empleado[0]: signal(vcCliente) - despierta a Cliente[0] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":100,"waiting":false} #d4ec853694e6381a
+step 101 WAIT Empleado[0]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[0]: reingresa a Escritorio[0] | ENTER Empleado[1]: entra a Banco.Proximo | RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | {"finished":false,"deadlock":false,"instant":101,"waiting":false} #6a04c57c12b0c852
+step 102 ASSIGN Cliente[0]: R = papeles de 0: resuelto | BLOCKED Empleado[2]: espera para entrar a Banco.Proximo | {"finished":false,"deadlock":false,"instant":102,"waiting":false} #f439a33d1190e140
+step 103 SIGNAL Cliente[0]: signal(vcEmpleado) - despierta a Empleado[0] (compite por el monitor) | ASSIGN Empleado[1]: hay = true | {"finished":false,"deadlock":false,"instant":103,"waiting":false} #07618496cda66623
+step 104 RETURN Cliente[0]: retorna de Escritorio[0].Atencion, libera el monitor | REENTER Empleado[0]: reingresa a Escritorio[0] | {"finished":false,"deadlock":false,"instant":104,"waiting":false} #27ce4dd757f3ee0f
+step 105 WRITE Cliente[0]: write(Cliente 0: me atendió el empleado 0) | ASSIGN Empleado[1]: faltan-- => 1 | {"finished":false,"deadlock":false,"instant":105,"waiting":false} #863549d1e0173226
+step 106 PUSH Empleado[1]: push(elibres, 1) | TERMINATED Cliente[0]: termina | {"finished":false,"deadlock":false,"instant":106,"waiting":false} #37a8eea55325c171
+step 107 ASSIGN Empleado[0]: listo = false | {"finished":false,"deadlock":false,"instant":107,"waiting":false} #d48b5a503f4b7581
+step 108 RETURN Empleado[0]: retorna de Escritorio[0].EnviarResultados, libera el monitor | ASSIGN Empleado[1]: esperando-- => 1 | {"finished":false,"deadlock":false,"instant":108,"waiting":false} #f0dcfd559ed5472c
+step 109 SIGNAL Empleado[1]: signal(esperaC) - despierta a Cliente[5] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":109,"waiting":false} #a371af7dc58a7182
+step 110 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[5]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":110,"waiting":false} #278cb62ce2bca55c
+step 111 BLOCKED Empleado[0]: espera para entrar a Banco.Proximo | POP Cliente[5]: pop(elibres) => 1 | {"finished":false,"deadlock":false,"instant":111,"waiting":false} #b1d033084ba37670
+step 112 RETURN Cliente[5]: retorna de Banco.Llegada, libera el monitor | ENTER Empleado[2]: entra a Banco.Proximo | ENTER Empleado[1]: entra a Escritorio[1].EsperarDatos | {"finished":false,"deadlock":false,"instant":112,"waiting":false} #86c7bd3cffd10a7a
+step 113 ASSIGN Empleado[2]: hay = true | BLOCKED Cliente[5]: espera para entrar a Escritorio[1].Atencion | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | ENTER Cliente[5]: entra a Escritorio[1].Atencion | {"finished":false,"deadlock":false,"instant":113,"waiting":false} #744524edd681ee3f
+step 114 ASSIGN Empleado[2]: faltan-- => 0 | {"finished":false,"deadlock":false,"instant":114,"waiting":false} #5623ab126416f320
+step 115 PUSH Empleado[2]: push(elibres, 2) | ASSIGN Cliente[5]: datos = papeles de 5 | {"finished":false,"deadlock":false,"instant":115,"waiting":false} #1c4f40f4f192da34
+step 116 ASSIGN Cliente[5]: listo = true | ASSIGN Empleado[2]: esperando-- => 0 | {"finished":false,"deadlock":false,"instant":116,"waiting":false} #da47a5005d1e4209
+step 117 SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | SIGNAL Empleado[2]: signal(esperaC) - despierta a Cliente[4] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":117,"waiting":false} #3c6d7c7141995dab
+step 118 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | ENTER Empleado[0]: entra a Banco.Proximo | WAIT Cliente[5]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":118,"waiting":false} #fe61a63f702ba182
+step 119 ASSIGN Empleado[1]: D = papeles de 5 | {"finished":false,"deadlock":false,"instant":119,"waiting":false} #85dc0186f51b55c1
+step 120 RETURN Empleado[1]: retorna de Escritorio[1].EsperarDatos, libera el monitor | ENTER Empleado[2]: entra a Escritorio[2].EsperarDatos | ASSIGN Empleado[0]: hay = false | {"finished":false,"deadlock":false,"instant":120,"waiting":false} #f394451af535b932
+step 121 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | ASSIGN Empleado[1]: res = papeles de 5: resuelto | {"finished":false,"deadlock":false,"instant":121,"waiting":false} #7ac553dff707f02a
+step 122 ENTER Empleado[1]: entra a Escritorio[1].EnviarResultados | {"finished":false,"deadlock":false,"instant":122,"waiting":false} #fe3a23fa930c9bbd
+step 123 ASSIGN Empleado[1]: resultados = papeles de 5: resuelto | RETURN Empleado[0]: retorna de Banco.Proximo, libera el monitor | REENTER Cliente[4]: reingresa a Banco | {"finished":false,"deadlock":false,"instant":123,"waiting":false} #8ed0939d031f58a9
+step 124 SIGNAL Empleado[1]: signal(vcCliente) - despierta a Cliente[5] (compite por el monitor) | POP Cliente[4]: pop(elibres) => 2 | TERMINATED Empleado[0]: termina | {"finished":false,"deadlock":false,"instant":124,"waiting":false} #c80bbd92c3298a38
+step 125 RETURN Cliente[4]: retorna de Banco.Llegada, libera el monitor | WAIT Empleado[1]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[5]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":125,"waiting":false} #dd0a42c44942b311
+step 126 ENTER Cliente[4]: entra a Escritorio[2].Atencion | {"finished":false,"deadlock":false,"instant":126,"waiting":false} #933e8e6f01183152
+step 127 ASSIGN Cliente[4]: datos = papeles de 4 | ASSIGN Cliente[5]: R = papeles de 5: resuelto | {"finished":false,"deadlock":false,"instant":127,"waiting":false} #793eaf8b896f65bb
+step 128 ASSIGN Cliente[4]: listo = true | SIGNAL Cliente[5]: signal(vcEmpleado) - despierta a Empleado[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":128,"waiting":false} #169975947f6e4aa7
+step 129 RETURN Cliente[5]: retorna de Escritorio[1].Atencion, libera el monitor | REENTER Empleado[1]: reingresa a Escritorio[1] | {"finished":false,"deadlock":false,"instant":129,"waiting":false} #ad3fd87233c635a6
+step 130 WRITE Cliente[5]: write(Cliente 5: me atendió el empleado 1) | ASSIGN Empleado[1]: listo = false | {"finished":false,"deadlock":false,"instant":130,"waiting":false} #0c780ae62045e97b
+step 131 RETURN Empleado[1]: retorna de Escritorio[1].EnviarResultados, libera el monitor | TERMINATED Cliente[5]: termina | SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":131,"waiting":false} #6182b22345ce5d65
+step 132 ENTER Empleado[1]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":132,"waiting":false} #9389025dd64b8074
+step 133 ASSIGN Empleado[1]: hay = false | WAIT Cliente[4]: wait(vcCliente) - libera el monitor y se demora | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":133,"waiting":false} #7609d9ce96bfc5f9
+step 134 RETURN Empleado[1]: retorna de Banco.Proximo, libera el monitor | {"finished":false,"deadlock":false,"instant":134,"waiting":false} #71ae163b0a193fa3
+step 135 TERMINATED Empleado[1]: termina | {"finished":false,"deadlock":false,"instant":135,"waiting":false} #ac6173f29575d2ee
+step 136 ASSIGN Empleado[2]: D = papeles de 4 | {"finished":false,"deadlock":false,"instant":136,"waiting":false} #8e9418f44d0982e8
+step 137 RETURN Empleado[2]: retorna de Escritorio[2].EsperarDatos, libera el monitor | {"finished":false,"deadlock":false,"instant":137,"waiting":false} #f7d16234752de04d
+step 138 ASSIGN Empleado[2]: res = papeles de 4: resuelto | {"finished":false,"deadlock":false,"instant":138,"waiting":false} #77450143b2b24b74
+step 139 ENTER Empleado[2]: entra a Escritorio[2].EnviarResultados | {"finished":false,"deadlock":false,"instant":139,"waiting":false} #3402a809d5dec7cb
+step 140 ASSIGN Empleado[2]: resultados = papeles de 4: resuelto | {"finished":false,"deadlock":false,"instant":140,"waiting":false} #84cf74f887291cfd
+step 141 SIGNAL Empleado[2]: signal(vcCliente) - despierta a Cliente[4] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":141,"waiting":false} #55c7908b36fbea19
+step 142 WAIT Empleado[2]: wait(vcEmpleado) - libera el monitor y se demora | REENTER Cliente[4]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":142,"waiting":false} #14412f0196dac9b4
+step 143 ASSIGN Cliente[4]: R = papeles de 4: resuelto | {"finished":false,"deadlock":false,"instant":143,"waiting":false} #45732d6668c2842c
+step 144 SIGNAL Cliente[4]: signal(vcEmpleado) - despierta a Empleado[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":144,"waiting":false} #a283855b1684d5a6
+step 145 RETURN Cliente[4]: retorna de Escritorio[2].Atencion, libera el monitor | REENTER Empleado[2]: reingresa a Escritorio[2] | {"finished":false,"deadlock":false,"instant":145,"waiting":false} #6c2a38a470f7896e
+step 146 WRITE Cliente[4]: write(Cliente 4: me atendió el empleado 2) | {"finished":false,"deadlock":false,"instant":146,"waiting":false} #1199cd383a2bf3a9
+step 147 ASSIGN Empleado[2]: listo = false | TERMINATED Cliente[4]: termina | {"finished":false,"deadlock":false,"instant":147,"waiting":false} #120bb80388a66a36
+step 148 RETURN Empleado[2]: retorna de Escritorio[2].EnviarResultados, libera el monitor | {"finished":false,"deadlock":false,"instant":148,"waiting":false} #5bc8eb58290cc3e0
+step 149 ENTER Empleado[2]: entra a Banco.Proximo | {"finished":false,"deadlock":false,"instant":149,"waiting":false} #0f0f4e0f09d4d995
+step 150 ASSIGN Empleado[2]: hay = false | {"finished":false,"deadlock":false,"instant":150,"waiting":false} #ad92912a3f1058ae
+step 151 RETURN Empleado[2]: retorna de Banco.Proximo, libera el monitor | {"finished":false,"deadlock":false,"instant":151,"waiting":false} #ac2cf1f9f8200da3
+step 152 TERMINATED Empleado[2]: termina | {"finished":true,"deadlock":false,"instant":152,"waiting":false} #70e1ea2adfe23772
+state #61500079b9c85e9b

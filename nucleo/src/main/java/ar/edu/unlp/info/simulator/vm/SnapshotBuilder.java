@@ -37,8 +37,10 @@ final class SnapshotBuilder {
                                                     Map<Integer, Integer> turnOrder,
                                                     Collection<Monitor> monitors) {
         List<String> holding = new ArrayList<>();
+        boolean chosenToEnter = false;
         for (Monitor m : monitors) {
             if (m.lockOwner() == p) holding.add(m.name());
+            if (m.chosenEntrant() == p) chosenToEnter = true;
         }
         Activation act = p.current();
         List<Snapshot.VarView> locals = new ArrayList<>();
@@ -61,7 +63,8 @@ final class SnapshotBuilder {
                 turnOrder.containsKey(p.id()),
                 turnOrder.getOrDefault(p.id(), -1),
                 holding,
-                p.isDelayed() ? Math.max(0, p.delayEndsAt() - instant) : null);
+                p.isDelayed() ? Math.max(0, p.delayEndsAt() - instant) : null,
+                chosenToEnter);
     }
 
     private static Snapshot.MonitorView monitorView(Monitor m) {

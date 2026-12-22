@@ -1,45 +1,45 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #81c9a5887ad677c3
-step 1 ENTER P: entra a A.f | SKIP Q: skip | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #faf3d63368f1face
-step 2 ENTER P: entra a B.esperar | SKIP Q: skip | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #08b33c361b902ca7
-step 3 WAIT P: wait(c) - libera el monitor y se demora | BLOCKED Q: espera para entrar a A.g | DEADLOCK Deadlock: ningún proceso puede avanzar. P espera en B.c y retiene A | {"finished":false,"deadlock":true,"instant":3,"waiting":false} #44cd17ddefa5a88f
-state #5ff8a642f6935776
+create {"finished":false,"deadlock":false} #1a9f9801c0c3602a
+step 1 ENTER P: entra a A.f | SKIP Q: skip | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #a97836f7a19a6c99
+step 2 ENTER P: entra a B.esperar | SKIP Q: skip | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #37b38921cc248b71
+step 3 WAIT P: wait(c) - libera el monitor y se demora | BLOCKED Q: espera para entrar a A.g | DEADLOCK Deadlock: ningún proceso puede avanzar. P espera en B.c y retiene A | {"finished":false,"deadlock":true,"instant":3,"waiting":false} #22378c8bbd384525
+state #089b8a3908b61ad1
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #cd74b4c6c703a91f
-step 1 #e176181466c85b93
-step 2 #e94d6a28db16e40d
-step 3 #bfe9b9a793816fc5
-step 4 #59ad706cb31c0637
-state #b87a03562e413def
+create {"finished":false,"deadlock":false} #6fd9d3adf37f6ac1
+step 1 #c5df8500663f8c63
+step 2 #9ebf9303df17f137
+step 3 #a036dcac75ac6a98
+step 4 #140eca1ffa8b56c5
+state #7a4a78735b5e32a0
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #07185bbf8abc8d96
-step 1 #faf3d63368f1face
-step 2 #acf06c6d5416a5eb
-step 3 #c4c265722995554d
-step 4 #0541430c15f5f617
-state #0923549825722b43
+create {"finished":false,"deadlock":false} #afd7bfc631da6362
+step 1 #a97836f7a19a6c99
+step 2 #7b89105561eea414
+step 3 #0f7580a3878a21e3
+step 4 #8802fd1de25af486
+state #c9807f91679fa097
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #81c9a5887ad677c3
-step 1 ENTER P: entra a A.f | SKIP Q: skip | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #faf3d63368f1face
-step 2 SKIP Q: skip | ENTER P: entra a B.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #13c6f647ffe6bf9d
-step 3 WAIT P: wait(c) - libera el monitor y se demora | BLOCKED Q: espera para entrar a A.g | DEADLOCK Deadlock: ningún proceso puede avanzar. P espera en B.c y retiene A | {"finished":false,"deadlock":true,"instant":3,"waiting":false} #44cd17ddefa5a88f
-state #8b0b7d55b3353071
+create {"finished":false,"deadlock":false} #1a9f9801c0c3602a
+step 1 ENTER P: entra a A.f | SKIP Q: skip | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #a97836f7a19a6c99
+step 2 SKIP Q: skip | ENTER P: entra a B.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #22f2fc3aadd95f5d
+step 3 WAIT P: wait(c) - libera el monitor y se demora | BLOCKED Q: espera para entrar a A.g | DEADLOCK Deadlock: ningún proceso puede avanzar. P espera en B.c y retiene A | {"finished":false,"deadlock":true,"instant":3,"waiting":false} #22378c8bbd384525
+state #3a7feb7cb564ebf7
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #cd74b4c6c703a91f
-step 1 #faf3d63368f1face
-step 2 #13c6f647ffe6bf9d
-step 3 #44cd17ddefa5a88f
-state #8b0b7d55b3353071
+create {"finished":false,"deadlock":false} #6fd9d3adf37f6ac1
+step 1 #a97836f7a19a6c99
+step 2 #22f2fc3aadd95f5d
+step 3 #22378c8bbd384525
+state #3a7feb7cb564ebf7
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #07185bbf8abc8d96
-step 1 #faf3d63368f1face
-step 2 #13c6f647ffe6bf9d
-step 3 #44cd17ddefa5a88f
-state #8b0b7d55b3353071
+create {"finished":false,"deadlock":false} #afd7bfc631da6362
+step 1 #a97836f7a19a6c99
+step 2 #22f2fc3aadd95f5d
+step 3 #22378c8bbd384525
+state #3a7feb7cb564ebf7
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #81c9a5887ad677c3
-step 1 SKIP Q: skip | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #e176181466c85b93
-step 2 ENTER P: entra a A.f | SKIP Q: skip | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #87dc9c5c39681ddf
-step 3 ENTER P: entra a B.esperar | BLOCKED Q: espera para entrar a A.g | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #14893703468bc33f
-step 4 WAIT P: wait(c) - libera el monitor y se demora | DEADLOCK Deadlock: ningún proceso puede avanzar. P espera en B.c y retiene A | {"finished":false,"deadlock":true,"instant":4,"waiting":false} #59ad706cb31c0637
-state #486955b33e7c2b15
+create {"finished":false,"deadlock":false} #1a9f9801c0c3602a
+step 1 SKIP Q: skip | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #c5df8500663f8c63
+step 2 ENTER P: entra a A.f | SKIP Q: skip | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #81fbae3324b0c438
+step 3 ENTER P: entra a B.esperar | BLOCKED Q: espera para entrar a A.g | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #700894ea81f4bb32
+step 4 WAIT P: wait(c) - libera el monitor y se demora | DEADLOCK Deadlock: ningún proceso puede avanzar. P espera en B.c y retiene A | {"finished":false,"deadlock":true,"instant":4,"waiting":false} #140eca1ffa8b56c5
+state #8e3ccf09bc22c1b2

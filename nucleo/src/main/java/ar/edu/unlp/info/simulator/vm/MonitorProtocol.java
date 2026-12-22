@@ -108,7 +108,7 @@ final class MonitorProtocol {
      * Suelta el monitor y se lo pasa a uno de los que compiten por el, que entra en ese
      * momento: esa entrada es su accion del instante (ADR 0005). Cual entra se elige al azar
      * entre todos los de la cola de entrada, sin importar el orden de llegada, porque asi lo
-     * explica la catedra (ADR 0006). Si hay uno solo no se sortea, para no consumir azar.
+     * explica la catedra (ADR 0006), salvo que el usuario haya elegido uno (ADR 0011).
      *
      * <p>El que llama ya registro su evento de salida (RETURN, WAIT o RELEASE): el ENTER del
      * que entra tiene que quedar despues en el log.
@@ -116,8 +116,7 @@ final class MonitorProtocol {
     void release(Monitor m) {
         m.setLockOwner(null);
         while (m.isFree() && m.entrantCount() > 0) {
-            int n = m.entrantCount();
-            Process w = m.removeEntrant(n == 1 ? 0 : random.nextInt(n));
+            Process w = m.removeEntrant(nextEntrantIndex(m));
             w.unblock();
             advancedLastStep.add(w.id());
             try {
@@ -128,6 +127,36 @@ final class MonitorProtocol {
                 fail(w, re.getMessage());
             }
         }
+    }
+
+    /**
+     * Posicion en la cola de entrada del que entra: el elegido por el usuario si sigue en la
+     * cola, o uno al azar. La eleccion vale para una sola entrada. Si no hay eleccion y la
+     * cola tiene un solo proceso no se sortea, para no consumir azar: sin elecciones, el
+     * azar se consume igual que antes del ADR 0011 y las trazas no cambian.
+     */
+    private int nextEntrantIndex(Monitor m) {
+        int chosen = m.entrantIndex(m.chosenEntrant());
+        m.setChosenEntrant(null);
+        if (chosen >= 0) return chosen;
+        int n = m.entrantCount();
+        return n == 1 ? 0 : random.nextInt(n);
+    }
+
+    /**
+     * Marca al proceso para que entre primero cuando se libere el monitor por el que compite,
+     * o lo desmarca si ya lo estaba. Hay una eleccion por monitor: marcar a otro reemplaza la
+     * anterior. No cambia nada mas del estado ni ocupa un instante.
+     *
+     * @return false si el proceso no esta en ninguna cola de entrada
+     */
+    boolean toggleChosenEntrant(Process p) {
+        for (Monitor m : monitors.values()) {
+            if (!m.hasEntrant(p)) continue;
+            m.setChosenEntrant(m.chosenEntrant() == p ? null : p);
+            return true;
+        }
+        return false;
     }
 
     /** El proceso se demora en la cond y suelta el monitor; al despertar tendra que retomarlo. */

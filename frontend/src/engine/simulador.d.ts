@@ -12,6 +12,12 @@ export function restart(): string;
 /** Avanza un instante. chosenProcessId negativo = decide la politica. */
 export function step(policy: string, chosenProcessId: number): string;
 
+/**
+ * Marca al proceso para que sea el proximo en entrar al monitor por el que compite, o lo
+ * desmarca. No avanza el instante.
+ */
+export function toggleChosenEntrant(processId: number): string;
+
 /** Estado actual y los ultimos eventos del log. */
 export function state(): string;
 

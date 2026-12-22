@@ -101,3 +101,11 @@ export function delayLeft(remaining: number): string {
   if (remaining <= 0) return 'sigue en el próximo';
   return remaining === 1 ? 'falta 1 instante' : `faltan ${remaining} instantes`;
 }
+
+/**
+ * true si el proceso esta en la cola de entrada de un monitor (compitiendo por entrar): es el
+ * unico caso en que se lo puede elegir para que entre primero cuando se libere (ADR 0011).
+ */
+export function isCompetingForEntry(p: ProcessView): boolean {
+  return p.state === 'BLOCKED' && p.blockReason === 'MONITOR_ENTRY';
+}

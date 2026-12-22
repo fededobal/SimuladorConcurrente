@@ -1,269 +1,269 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #8554ce5ec5a5d82b
-step 1 DECL A: bool ok = false | DECL B: bool ok = false | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #83c7b88def3e6e16
-step 2 DECL A: int aux = 0 | DECL B: int aux = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #bb07c9012f94fcb4
-step 3 ASSIGN A: ok = false | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #469c374d88f213ff
-step 4 ENTER A: entra a Buffer.Enviar | BLOCKED B: espera para entrar a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #a32aaf1db8b61203
-step 5 ASSIGN A: Ok = true | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #b387ca1bd406451d
-step 6 ASSIGN A: dato = 1 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #acff113ef82d3075
-step 7 ASSIGN A: hayDato = true | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #7eea675ae275a253
-step 8 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #821d5023811702ee
-step 9 ASSIGN A: aux++ => 2 | ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #e3b89b0b29b0ff81
-step 10 ASSIGN B: R = 1 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #566eac361fa2de89
-step 11 ASSIGN B: hayDato = false | ASSIGN A: ok = false | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #3e43ab7535d42308
-step 12 BLOCKED A: espera para entrar a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #16b7d7eec6c21498
-step 13 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #fbe532a4a1571ce9
-step 14 WRITE B: write(recibí 1) | ASSIGN A: Ok = true | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #7becdbf914722d25
-step 15 ASSIGN A: dato = 2 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #16d54f00221e1657
-step 16 ASSIGN B: for#2++ => 2 | ASSIGN A: hayDato = true | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #e5f328debe5da66d
-step 17 RETURN A: retorna de Buffer.Enviar, libera el monitor | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #b3e65cff41b3a643
-step 18 ASSIGN A: aux++ => 3 | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #23398862894c00e4
-step 19 ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #83e09af4c827b7b7
-step 20 ASSIGN A: ok = false | ASSIGN B: R = 2 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #a6df94765ac9426d
-step 21 BLOCKED A: espera para entrar a Buffer.Enviar | ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #3c04781d4e0730b5
-step 22 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #e9f0983067f61d77
-step 23 ASSIGN A: Ok = true | WRITE B: write(recibí 2) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #16b28349a3c0d264
-step 24 ASSIGN A: dato = 3 | ASSIGN B: for#2++ => 3 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #64753fa4cea6748d
-step 25 ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #3540f15bc2284ec7
-step 26 ASSIGN A: hayDato = true | BLOCKED B: espera para entrar a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #9df16da1098d284a
-step 27 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #821dd71fc84cf47a
-step 28 ASSIGN B: Ok = true | ASSIGN A: aux++ => 4 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #556669f4598c8800
-step 29 ASSIGN B: R = 3 | TERMINATED A: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #6cd34d61931aa5ab
-step 30 ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #e437dd56d417e183
-step 31 RETURN B: retorna de Buffer.Recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #e2d542b652d043c6
-step 32 WRITE B: write(recibí 3) | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #aa87bee87ac8d3ef
-step 33 ASSIGN B: for#2++ => 4 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #a8e64ec48159995d
-step 34 TERMINATED B: termina | {"finished":true,"deadlock":false,"instant":34,"waiting":false} #7b60bb2186ef2625
-state #485032a6cbb4d6a2
+create {"finished":false,"deadlock":false} #5503f249b70f4486
+step 1 DECL A: bool ok = false | DECL B: bool ok = false | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #95b392aca74b6cfd
+step 2 DECL A: int aux = 0 | DECL B: int aux = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #8f85aab2368143a6
+step 3 ASSIGN A: ok = false | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #ab63238be6a5cf57
+step 4 ENTER A: entra a Buffer.Enviar | BLOCKED B: espera para entrar a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #de1773f4805221a5
+step 5 ASSIGN A: Ok = true | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #5c09483868a1220d
+step 6 ASSIGN A: dato = 1 | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #b99dba98bdf61d96
+step 7 ASSIGN A: hayDato = true | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #23455ec1e9b8937f
+step 8 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #0d256ef220eec1d7
+step 9 ASSIGN A: aux++ => 2 | ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #525e60a18ed42224
+step 10 ASSIGN B: R = 1 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #047b2a648d6d987d
+step 11 ASSIGN B: hayDato = false | ASSIGN A: ok = false | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #d05feec4dbf868f3
+step 12 BLOCKED A: espera para entrar a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #432c35561350651a
+step 13 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #9ae9073d04717c3e
+step 14 WRITE B: write(recibí 1) | ASSIGN A: Ok = true | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #3dedb9d1d20f13d3
+step 15 ASSIGN A: dato = 2 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #54fde3976a9c5407
+step 16 ASSIGN B: for#2++ => 2 | ASSIGN A: hayDato = true | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #9508940f599acb35
+step 17 RETURN A: retorna de Buffer.Enviar, libera el monitor | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #daecca5c50c9958a
+step 18 ASSIGN A: aux++ => 3 | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #cd1444c3dccbb0fc
+step 19 ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #18c7d882e5a9f0b9
+step 20 ASSIGN A: ok = false | ASSIGN B: R = 2 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #a710c0dbb041e581
+step 21 BLOCKED A: espera para entrar a Buffer.Enviar | ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #03d5994b412758cf
+step 22 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #9b33553a25b15358
+step 23 ASSIGN A: Ok = true | WRITE B: write(recibí 2) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #264ea160915bfa6e
+step 24 ASSIGN A: dato = 3 | ASSIGN B: for#2++ => 3 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #a0efd82a32b2d91d
+step 25 ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #010c3ccdc645967e
+step 26 ASSIGN A: hayDato = true | BLOCKED B: espera para entrar a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #a2410c79d9d66658
+step 27 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #4b435347179d2712
+step 28 ASSIGN B: Ok = true | ASSIGN A: aux++ => 4 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #5e4bffbfa0d326ae
+step 29 ASSIGN B: R = 3 | TERMINATED A: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #e650247db92d21f6
+step 30 ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #9bb3bfc6400aa5b6
+step 31 RETURN B: retorna de Buffer.Recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #467fbf8f90e8eabe
+step 32 WRITE B: write(recibí 3) | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #d845d7b13f945e67
+step 33 ASSIGN B: for#2++ => 4 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #80b766d2430e25f1
+step 34 TERMINATED B: termina | {"finished":true,"deadlock":false,"instant":34,"waiting":false} #774a47c864aa0424
+state #5dc00bf65c557574
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #1ee0604a38da8821
-step 1 #6ecea4fc0ae72a1f
-step 2 #e607a4b41675584a
-step 3 #b36547b5ef0bfa46
-step 4 #d3c2f4934af8dd20
-step 5 #a95fa028687c2ed4
-step 6 #b97a7395a20be752
-step 7 #50ffc7c43259f373
-step 8 #13f76d895d0a76c7
-step 9 #b846184a2944058c
-step 10 #005a3087d0e2ddab
-step 11 #7162b2296789cfb8
-step 12 #5fa3c29dacb65b2f
-step 13 #2b42af50790d3b91
-step 14 #3465d1942d51334b
-step 15 #8b09c3c18c060e9b
-step 16 #8922cd86c60fb26a
-step 17 #25f3ba59baadcae9
-step 18 #633f07651cf1b7a6
-step 19 #d419ab53b3ba603b
-step 20 #5f6537194035ce0f
-step 21 #069f3a47061b4228
-step 22 #07f40792832efe2c
-step 23 #19a1dd5eb739c29e
-step 24 #941ecbb5d3f8809e
-step 25 #df5e3008f286d4fb
-step 26 #560ca4ec8d3a0021
-step 27 #3297582d15e60800
-step 28 #ba7e7afe3f039684
-step 29 #7a5edcc8cd7d41cd
-step 30 #ed3b67dc35bda67f
-step 31 #cc82642309cebb85
-step 32 #73f0afe38c1c6e88
-step 33 #7e0ec507ba838f94
-step 34 #312e24da5050c3f4
-step 35 #4529bf882c9f0fcc
-step 36 #1cc9adb191cab706
-state #d5c4e156b9517fa6
+create {"finished":false,"deadlock":false} #367fca89eb834048
+step 1 #bb69ee100001915f
+step 2 #5e50664a9e762e1c
+step 3 #ece0cbb4cc30750d
+step 4 #e65e9c2db9d4836a
+step 5 #ae7b9852ffd94c44
+step 6 #218a0ac754c02b38
+step 7 #354ec5af7ef6d027
+step 8 #36551775693044fe
+step 9 #37398e9ab3f5892f
+step 10 #685af9894f1e70ea
+step 11 #ca86a347c07ea3ba
+step 12 #d162e2fec56fd307
+step 13 #5325d9bfe187bddb
+step 14 #0580618246aa2f86
+step 15 #2e8fbabb05425258
+step 16 #c1c3f91438816b52
+step 17 #e680acba3d770b8a
+step 18 #ee82ba4ad1c6c3c4
+step 19 #3d3cb12116d0f2a8
+step 20 #9c30f2ed2dde5c07
+step 21 #7e269751f558b45f
+step 22 #bbb72bc0e3638e3c
+step 23 #72ce947ade47aca7
+step 24 #75d4028b14ef85c0
+step 25 #b05e5cab546c703a
+step 26 #f532932349073fa6
+step 27 #55793bcb4a3a2f7b
+step 28 #d78e56dedd6a6ebc
+step 29 #4477bb1c4a8a2824
+step 30 #5b86911d3a5aa6a8
+step 31 #4dae49c47386b052
+step 32 #a6a1305c3f1430cb
+step 33 #a9ea29f91df643c3
+step 34 #35a84fc71f324591
+step 35 #628fc0efd6e94ce6
+step 36 #a43f7b8bdab83f9b
+state #0cdce8ff99875e29
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #78bb558bb68fa721
-step 1 #83c7b88def3e6e16
-step 2 #0eaf49baf75b1309
-step 3 #34b673a5acaedf04
-step 4 #2024d3bc4988b144
-step 5 #83784ee4847fbd7e
-step 6 #52ea202d15440c5e
-step 7 #66faf1ea0e013242
-step 8 #821d5023811702ee
-step 9 #e3b89b0b29b0ff81
-step 10 #82694a632762563d
-step 11 #7c8e957a0f98b2a2
-step 12 #61e04b19a70ecc6d
-step 13 #faa0aeb05805a52c
-step 14 #efce8ae31c97a177
-step 15 #fd94b1dc7d449f52
-step 16 #a8f5c551ba9c3587
-step 17 #bd3d060194604ea3
-step 18 #aa68b74eff907a34
-step 19 #75190fad23314783
-step 20 #36be13c01e3bdd09
-step 21 #4921a032d258267f
-step 22 #fa62dc300581c658
-step 23 #fbf370472b2ccc32
-step 24 #8d958f99a081bcd0
-step 25 #ab81a4af9cf29715
-step 26 #8d34f8e3f0bcc7c7
-step 27 #e493fe66a74cff33
-step 28 #5b40dd9c6968fb37
-step 29 #c3d35f94e34a8152
-step 30 #63354c07dbc442c2
-step 31 #7d757054a365309c
-step 32 #3242112f89dc3d4c
-step 33 #107adc38a0f2924b
-step 34 #ac62b991c290f55e
-step 35 #69e9102a934707ae
-step 36 #f3d67f92e92ff5f2
-state #c31bcca11ec86d5a
+create {"finished":false,"deadlock":false} #b5cea2c834e91687
+step 1 #95b392aca74b6cfd
+step 2 #f35a04b18876b5bf
+step 3 #44f11f55a5885b7f
+step 4 #ae95edd3c17d2304
+step 5 #5b1503a2f7cfee38
+step 6 #3ba2815926aacb18
+step 7 #f482d0333be6cc1d
+step 8 #0d256ef220eec1d7
+step 9 #525e60a18ed42224
+step 10 #e99320852017eb09
+step 11 #4501fb4f86477afa
+step 12 #00d2df104aac53f4
+step 13 #fdc485e0266e8eaf
+step 14 #017bad72003dd2ba
+step 15 #cc5b69a97117be78
+step 16 #6d208b2158b11840
+step 17 #a544adeac150530b
+step 18 #55a7ef1a8b1945e7
+step 19 #11f828510645d241
+step 20 #ff9d6f364760e252
+step 21 #c47dc32b047e5981
+step 22 #04377d5c24f12b21
+step 23 #d7907f071e5aa1ef
+step 24 #6becabd12b2a2c43
+step 25 #658245037d4d130b
+step 26 #9ecda2a38ffb5cfc
+step 27 #bad2cc02e8343ec1
+step 28 #4ec4562cb77b4f92
+step 29 #6a2a5cc0e994f73b
+step 30 #6fefb9cc63c1f4cd
+step 31 #4bc0b9b5a8062853
+step 32 #e149af1c5e3fc6af
+step 33 #485e7f8bbe4b2d52
+step 34 #813928cd5855e9b2
+step 35 #74884006cb493c9d
+step 36 #0d2f85dbd7879e56
+state #dda47850d44e995c
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #8554ce5ec5a5d82b
-step 1 DECL A: bool ok = false | DECL B: bool ok = false | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #83c7b88def3e6e16
-step 2 DECL B: int aux = 0 | DECL A: int aux = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #aebc819c4abcbc43
-step 3 ASSIGN A: ok = false | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #469c374d88f213ff
-step 4 ENTER B: entra a Buffer.Recibir | BLOCKED A: espera para entrar a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #66de3b2dc8db2ca2
-step 5 ASSIGN B: Ok = false | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #1117624b1e70a56c
-step 6 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #b97a7395a20be752
-step 7 ASSIGN A: Ok = true | BLOCKED B: espera para entrar a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #4fa7ed2505d85153
-step 8 ASSIGN A: dato = 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #3012dbe8a3d4dfa1
-step 9 ASSIGN A: hayDato = true | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #b846184a2944058c
-step 10 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #005a3087d0e2ddab
-step 11 ASSIGN B: Ok = true | ASSIGN A: aux++ => 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #085b9c0786658714
-step 12 ASSIGN A: ok = false | ASSIGN B: R = 1 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #4fc54ff87b5a1ef2
-step 13 ASSIGN B: hayDato = false | BLOCKED A: espera para entrar a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #d99e56a80b96d6d6
-step 14 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #2fe5b7adda806d84
-step 15 ASSIGN A: Ok = true | WRITE B: write(recibí 1) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #2da0598f22f1a0f3
-step 16 ASSIGN B: for#2++ => 2 | ASSIGN A: dato = 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #d454246713e1954b
-step 17 ASSIGN A: hayDato = true | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #fdb063d00c7818f2
-step 18 BLOCKED B: espera para entrar a Buffer.Recibir | RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #f6c79e59f58fd611
-step 19 ASSIGN A: aux++ => 3 | ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #f2d11ce7de92741a
-step 20 ASSIGN B: R = 2 | ASSIGN A: ok = false | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #14accffe86074340
-step 21 BLOCKED A: espera para entrar a Buffer.Enviar | ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #105c2057546fa13c
-step 22 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #303394bc7edf4b18
-step 23 ASSIGN A: Ok = true | WRITE B: write(recibí 2) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #ee576e588ef077c2
-step 24 ASSIGN B: for#2++ => 3 | ASSIGN A: dato = 3 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #8097eed530df86f7
-step 25 ASSIGN A: hayDato = true | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #9d3fbc18095d1825
-step 26 BLOCKED B: espera para entrar a Buffer.Recibir | RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #34b09ad1f79a6ab6
-step 27 ASSIGN A: aux++ => 4 | ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #709dc9b94126bc31
-step 28 ASSIGN B: R = 3 | TERMINATED A: termina | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #7ee4741f4f735107
-step 29 ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #b9ca5bcfd49559e7
-step 30 RETURN B: retorna de Buffer.Recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #371cd396eba26658
-step 31 WRITE B: write(recibí 3) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #6e0c1a6ffa902a54
-step 32 ASSIGN B: for#2++ => 4 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #fdf73e10dd72b42d
-step 33 TERMINATED B: termina | {"finished":true,"deadlock":false,"instant":33,"waiting":false} #1ce425c9ccfb0a30
-state #84d1571c35c40db3
+create {"finished":false,"deadlock":false} #5503f249b70f4486
+step 1 DECL A: bool ok = false | DECL B: bool ok = false | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #95b392aca74b6cfd
+step 2 DECL B: int aux = 0 | DECL A: int aux = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #50af543b22a15e8d
+step 3 ASSIGN A: ok = false | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #ab63238be6a5cf57
+step 4 ENTER B: entra a Buffer.Recibir | BLOCKED A: espera para entrar a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #be1bc31d24486082
+step 5 ASSIGN B: Ok = false | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #fbe3226b8ef94b14
+step 6 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #218a0ac754c02b38
+step 7 ASSIGN A: Ok = true | BLOCKED B: espera para entrar a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #84f5b59f8b20c5ea
+step 8 ASSIGN A: dato = 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #1dde2efcd27f2458
+step 9 ASSIGN A: hayDato = true | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #37398e9ab3f5892f
+step 10 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #685af9894f1e70ea
+step 11 ASSIGN B: Ok = true | ASSIGN A: aux++ => 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #14c4562a95b9da67
+step 12 ASSIGN A: ok = false | ASSIGN B: R = 1 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #f0fedce8715af1c2
+step 13 ASSIGN B: hayDato = false | BLOCKED A: espera para entrar a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #66ddf193ab412bb4
+step 14 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #a978c3e7f9e1a3a3
+step 15 ASSIGN A: Ok = true | WRITE B: write(recibí 1) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #7f03b3f7c6277a39
+step 16 ASSIGN B: for#2++ => 2 | ASSIGN A: dato = 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #f9b43b52542b27d7
+step 17 ASSIGN A: hayDato = true | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #78ff313ba0c4c6e9
+step 18 BLOCKED B: espera para entrar a Buffer.Recibir | RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #bdc68b5c40579afa
+step 19 ASSIGN A: aux++ => 3 | ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #45b4249946a1dfe9
+step 20 ASSIGN B: R = 2 | ASSIGN A: ok = false | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #8199eaa9cc68be51
+step 21 BLOCKED A: espera para entrar a Buffer.Enviar | ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #25b1bec6a2c74107
+step 22 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #44064eba029aae07
+step 23 ASSIGN A: Ok = true | WRITE B: write(recibí 2) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #606d78cb4c815954
+step 24 ASSIGN B: for#2++ => 3 | ASSIGN A: dato = 3 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #cc5bb1dd59300509
+step 25 ASSIGN A: hayDato = true | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #05fdc8faebdbb92b
+step 26 BLOCKED B: espera para entrar a Buffer.Recibir | RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #106cbdee2ea4d762
+step 27 ASSIGN A: aux++ => 4 | ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #60b6fdcd56b74c3f
+step 28 ASSIGN B: R = 3 | TERMINATED A: termina | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #94588e93bf1d872e
+step 29 ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #0d518c1f7f2b3c9d
+step 30 RETURN B: retorna de Buffer.Recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #72c7d46f89b2045d
+step 31 WRITE B: write(recibí 3) | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #3f744b82ed0882aa
+step 32 ASSIGN B: for#2++ => 4 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #0d29c298d9b51df9
+step 33 TERMINATED B: termina | {"finished":true,"deadlock":false,"instant":33,"waiting":false} #401fe5f8a33c7149
+state #062ab0877b5f864d
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #1ee0604a38da8821
-step 1 #83c7b88def3e6e16
-step 2 #aebc819c4abcbc43
-step 3 #469c374d88f213ff
-step 4 #66de3b2dc8db2ca2
-step 5 #1117624b1e70a56c
-step 6 #b97a7395a20be752
-step 7 #4fa7ed2505d85153
-step 8 #3012dbe8a3d4dfa1
-step 9 #b846184a2944058c
-step 10 #005a3087d0e2ddab
-step 11 #085b9c0786658714
-step 12 #4fc54ff87b5a1ef2
-step 13 #d99e56a80b96d6d6
-step 14 #2fe5b7adda806d84
-step 15 #2da0598f22f1a0f3
-step 16 #d454246713e1954b
-step 17 #fdb063d00c7818f2
-step 18 #f6c79e59f58fd611
-step 19 #f2d11ce7de92741a
-step 20 #14accffe86074340
-step 21 #105c2057546fa13c
-step 22 #303394bc7edf4b18
-step 23 #ee576e588ef077c2
-step 24 #8097eed530df86f7
-step 25 #9d3fbc18095d1825
-step 26 #34b09ad1f79a6ab6
-step 27 #709dc9b94126bc31
-step 28 #7ee4741f4f735107
-step 29 #b9ca5bcfd49559e7
-step 30 #371cd396eba26658
-step 31 #6e0c1a6ffa902a54
-step 32 #fdf73e10dd72b42d
-step 33 #1ce425c9ccfb0a30
-state #84d1571c35c40db3
+create {"finished":false,"deadlock":false} #367fca89eb834048
+step 1 #95b392aca74b6cfd
+step 2 #50af543b22a15e8d
+step 3 #ab63238be6a5cf57
+step 4 #be1bc31d24486082
+step 5 #fbe3226b8ef94b14
+step 6 #218a0ac754c02b38
+step 7 #84f5b59f8b20c5ea
+step 8 #1dde2efcd27f2458
+step 9 #37398e9ab3f5892f
+step 10 #685af9894f1e70ea
+step 11 #14c4562a95b9da67
+step 12 #f0fedce8715af1c2
+step 13 #66ddf193ab412bb4
+step 14 #a978c3e7f9e1a3a3
+step 15 #7f03b3f7c6277a39
+step 16 #f9b43b52542b27d7
+step 17 #78ff313ba0c4c6e9
+step 18 #bdc68b5c40579afa
+step 19 #45b4249946a1dfe9
+step 20 #8199eaa9cc68be51
+step 21 #25b1bec6a2c74107
+step 22 #44064eba029aae07
+step 23 #606d78cb4c815954
+step 24 #cc5bb1dd59300509
+step 25 #05fdc8faebdbb92b
+step 26 #106cbdee2ea4d762
+step 27 #60b6fdcd56b74c3f
+step 28 #94588e93bf1d872e
+step 29 #0d518c1f7f2b3c9d
+step 30 #72c7d46f89b2045d
+step 31 #3f744b82ed0882aa
+step 32 #0d29c298d9b51df9
+step 33 #401fe5f8a33c7149
+state #062ab0877b5f864d
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #78bb558bb68fa721
-step 1 #83c7b88def3e6e16
-step 2 #aebc819c4abcbc43
-step 3 #469c374d88f213ff
-step 4 #66de3b2dc8db2ca2
-step 5 #1117624b1e70a56c
-step 6 #b97a7395a20be752
-step 7 #4fa7ed2505d85153
-step 8 #3012dbe8a3d4dfa1
-step 9 #b846184a2944058c
-step 10 #005a3087d0e2ddab
-step 11 #085b9c0786658714
-step 12 #4fc54ff87b5a1ef2
-step 13 #d99e56a80b96d6d6
-step 14 #2fe5b7adda806d84
-step 15 #2da0598f22f1a0f3
-step 16 #d454246713e1954b
-step 17 #fdb063d00c7818f2
-step 18 #f6c79e59f58fd611
-step 19 #f2d11ce7de92741a
-step 20 #14accffe86074340
-step 21 #105c2057546fa13c
-step 22 #303394bc7edf4b18
-step 23 #ee576e588ef077c2
-step 24 #8097eed530df86f7
-step 25 #9d3fbc18095d1825
-step 26 #34b09ad1f79a6ab6
-step 27 #709dc9b94126bc31
-step 28 #7ee4741f4f735107
-step 29 #b9ca5bcfd49559e7
-step 30 #371cd396eba26658
-step 31 #6e0c1a6ffa902a54
-step 32 #fdf73e10dd72b42d
-step 33 #1ce425c9ccfb0a30
-state #84d1571c35c40db3
+create {"finished":false,"deadlock":false} #b5cea2c834e91687
+step 1 #95b392aca74b6cfd
+step 2 #50af543b22a15e8d
+step 3 #ab63238be6a5cf57
+step 4 #be1bc31d24486082
+step 5 #fbe3226b8ef94b14
+step 6 #218a0ac754c02b38
+step 7 #84f5b59f8b20c5ea
+step 8 #1dde2efcd27f2458
+step 9 #37398e9ab3f5892f
+step 10 #685af9894f1e70ea
+step 11 #14c4562a95b9da67
+step 12 #f0fedce8715af1c2
+step 13 #66ddf193ab412bb4
+step 14 #a978c3e7f9e1a3a3
+step 15 #7f03b3f7c6277a39
+step 16 #f9b43b52542b27d7
+step 17 #78ff313ba0c4c6e9
+step 18 #bdc68b5c40579afa
+step 19 #45b4249946a1dfe9
+step 20 #8199eaa9cc68be51
+step 21 #25b1bec6a2c74107
+step 22 #44064eba029aae07
+step 23 #606d78cb4c815954
+step 24 #cc5bb1dd59300509
+step 25 #05fdc8faebdbb92b
+step 26 #106cbdee2ea4d762
+step 27 #60b6fdcd56b74c3f
+step 28 #94588e93bf1d872e
+step 29 #0d518c1f7f2b3c9d
+step 30 #72c7d46f89b2045d
+step 31 #3f744b82ed0882aa
+step 32 #0d29c298d9b51df9
+step 33 #401fe5f8a33c7149
+state #062ab0877b5f864d
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #8554ce5ec5a5d82b
-step 1 DECL B: bool ok = false | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #6ecea4fc0ae72a1f
-step 2 DECL A: bool ok = false | DECL B: int aux = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #b7e0e667fa137269
-step 3 DECL A: int aux = 0 | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #4069e286f9c06e05
-step 4 ASSIGN A: ok = false | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #053523e39af96f15
-step 5 ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #ec0d341f07d6e045
-step 6 BLOCKED A: espera para entrar a Buffer.Enviar | ASSIGN B: Ok = false | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #97decf77ef6d076f
-step 7 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #21e4199e463bbe62
-step 8 ASSIGN A: Ok = true | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #c6e84d048cc4f07d
-step 9 BLOCKED B: espera para entrar a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #e195c09269d42f8a
-step 10 ASSIGN A: dato = 1 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #8729bee8c99e5364
-step 11 ASSIGN A: hayDato = true | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #33ad769f2745f428
-step 12 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #1fea380621ed33ae
-step 13 ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #d79d2245d5c84bee
-step 14 ASSIGN B: R = 1 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #c88010b4c80f5e8a
-step 15 ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #64ef18dad693d48f
-step 16 ASSIGN A: aux++ => 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #500893a4d60dc81b
-step 17 RETURN B: retorna de Buffer.Recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #da6f9640b9c291e8
-step 18 ASSIGN A: ok = false | WRITE B: write(recibí 1) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #aae5440b52179607
-step 19 ASSIGN B: for#2++ => 2 | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #761d8ec9634345ad
-step 20 ASSIGN A: Ok = true | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #340a6308cf0633c0
-step 21 ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #4860d5ba67e9b0b5
-step 22 BLOCKED B: espera para entrar a Buffer.Recibir | ASSIGN A: dato = 2 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #c02b2f9747f6ad2c
-step 23 ASSIGN A: hayDato = true | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #eb2f0c9f08a0fcaa
-step 24 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #74f6f404a167d7c1
-step 25 ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #13a7a0250d3f344b
-step 26 ASSIGN A: aux++ => 3 | ASSIGN B: R = 2 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #c1910f3502b1c708
-step 27 ASSIGN A: ok = false | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #43d70b1b7870289c
-step 28 BLOCKED A: espera para entrar a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #996467601a3ae713
-step 29 ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #c9a2a6d3f553c1cf
-step 30 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #023b28908d991c4d
-step 31 WRITE B: write(recibí 2) | ASSIGN A: Ok = true | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #a8a0adfcb7979802
-step 32 ASSIGN A: dato = 3 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #06f303828f93799c
-step 33 ASSIGN B: for#2++ => 3 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #0da33a35bc6611b5
-step 34 ASSIGN A: hayDato = true | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #e66e2e093ce881a7
-step 35 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #608cf5bd9899ca71
-step 36 ASSIGN A: aux++ => 4 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #67471c41d1ea9794
-step 37 ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #6eb6de2047de9f31
-step 38 ASSIGN B: R = 3 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #00fa67922f7bf993
-step 39 TERMINATED A: termina | ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #0be08d0e28f3ab1b
-step 40 RETURN B: retorna de Buffer.Recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #e8d888791764a832
-step 41 WRITE B: write(recibí 3) | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #5a14ab1c161c9a56
-step 42 ASSIGN B: for#2++ => 4 | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #8d5f98e23e57cb5b
-step 43 TERMINATED B: termina | {"finished":true,"deadlock":false,"instant":43,"waiting":false} #2dbbc062dd324dbf
-state #cbfb47cb313fc060
+create {"finished":false,"deadlock":false} #5503f249b70f4486
+step 1 DECL B: bool ok = false | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #bb69ee100001915f
+step 2 DECL A: bool ok = false | DECL B: int aux = 0 | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #9fdac7930dd09eff
+step 3 DECL A: int aux = 0 | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #b42c169307fa1c2d
+step 4 ASSIGN A: ok = false | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #e536e3bb65861f6b
+step 5 ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #2a30d9d2634e65d4
+step 6 BLOCKED A: espera para entrar a Buffer.Enviar | ASSIGN B: Ok = false | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #38b964091e457029
+step 7 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #0f1c36f3a8589595
+step 8 ASSIGN A: Ok = true | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #6f7409308eb14798
+step 9 BLOCKED B: espera para entrar a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #0fe4fe6a997013cb
+step 10 ASSIGN A: dato = 1 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #59e0e7fce5fa1b39
+step 11 ASSIGN A: hayDato = true | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #b24c4c3ff3ec5f52
+step 12 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #8b6e229d2e530287
+step 13 ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #16168db570b553f7
+step 14 ASSIGN B: R = 1 | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #1c39db4b86af3c78
+step 15 ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #97d6b616040921cc
+step 16 ASSIGN A: aux++ => 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #0d670bc4215e44c7
+step 17 RETURN B: retorna de Buffer.Recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #bc3613d00330d8bd
+step 18 ASSIGN A: ok = false | WRITE B: write(recibí 1) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #bc445a1025482d91
+step 19 ASSIGN B: for#2++ => 2 | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #5362caa8a9e2ef92
+step 20 ASSIGN A: Ok = true | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #dfd9b33169122e2e
+step 21 ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #c4aaa43ac6f5da6a
+step 22 BLOCKED B: espera para entrar a Buffer.Recibir | ASSIGN A: dato = 2 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #62fe6faa897fdb18
+step 23 ASSIGN A: hayDato = true | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #d445357aa648b30c
+step 24 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #7fa35365d2c9a860
+step 25 ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #ffbd7e8d4b99c885
+step 26 ASSIGN A: aux++ => 3 | ASSIGN B: R = 2 | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #38bf2b883020c985
+step 27 ASSIGN A: ok = false | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #93ebaaaeb26254f0
+step 28 BLOCKED A: espera para entrar a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #3c17473d132ff776
+step 29 ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #11aef1663fb9a722
+step 30 RETURN B: retorna de Buffer.Recibir, libera el monitor | ENTER A: entra a Buffer.Enviar | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #1fc1dc0955c49931
+step 31 WRITE B: write(recibí 2) | ASSIGN A: Ok = true | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #d3d4edce20bd4578
+step 32 ASSIGN A: dato = 3 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #0fd5b40d3487d22f
+step 33 ASSIGN B: for#2++ => 3 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #24e6b61a3686c171
+step 34 ASSIGN A: hayDato = true | ASSIGN B: ok = false | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #fa3f1ccfa60e1d08
+step 35 RETURN A: retorna de Buffer.Enviar, libera el monitor | ENTER B: entra a Buffer.Recibir | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #3c44d4a1d0a132c3
+step 36 ASSIGN A: aux++ => 4 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #dcf04a464b3bfbf8
+step 37 ASSIGN B: Ok = true | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #55f0f6e56ea27a3d
+step 38 ASSIGN B: R = 3 | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #6dc377e8b96127eb
+step 39 TERMINATED A: termina | ASSIGN B: hayDato = false | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #fc716e4e05be6ce4
+step 40 RETURN B: retorna de Buffer.Recibir, libera el monitor | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #06f7ceeee0375113
+step 41 WRITE B: write(recibí 3) | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #e9e6b3a420c45edd
+step 42 ASSIGN B: for#2++ => 4 | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #eb06d26e8855001f
+step 43 TERMINATED B: termina | {"finished":true,"deadlock":false,"instant":43,"waiting":false} #ce8d7f9d0ecba31d
+state #befe3246c26a3fb6

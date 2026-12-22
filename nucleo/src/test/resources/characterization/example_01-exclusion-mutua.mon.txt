@@ -1,223 +1,223 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #bbdbd2524d8d36ec
-step 1 ENTER Persona[4]: entra a Cajero.PasarAlCajero | BLOCKED Persona[2]: espera para entrar a Cajero.PasarAlCajero | BLOCKED Persona[3]: espera para entrar a Cajero.PasarAlCajero | BLOCKED Persona[0]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #d68eab9d36304c60
-step 2 BLOCKED Persona[1]: espera para entrar a Cajero.PasarAlCajero | DELAY Persona[4]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":2,"waiting":true} #4eb9a5d5eef9a3ab
-step 3 {"finished":false,"deadlock":false,"instant":3,"waiting":true} #87e5c5dd2f4a9036
-step 4 {"finished":false,"deadlock":false,"instant":4,"waiting":true} #e9ccf51cd22c1d07
-step 5 ASSIGN Persona[4]: usos = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #5dd846bc352704ef
-step 6 RETURN Persona[4]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[1]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #8cb7347d85c34629
-step 7 WRITE Persona[4]: write(Persona 4: usé el cajero) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #72fd722a531d8f8e
-step 8 DELAY Persona[1]: delay(2) - se demora 2 instantes | TERMINATED Persona[4]: termina | {"finished":false,"deadlock":false,"instant":8,"waiting":true} #1c83c6a738975c58
-step 9 {"finished":false,"deadlock":false,"instant":9,"waiting":true} #8cfd14124befacf3
-step 10 {"finished":false,"deadlock":false,"instant":10,"waiting":true} #3e556362c6357075
-step 11 ASSIGN Persona[1]: usos = 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #68023f20d36025dc
-step 12 RETURN Persona[1]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[0]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #b9f270325ab361f8
-step 13 WRITE Persona[1]: write(Persona 1: usé el cajero) | DELAY Persona[0]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #82c25749e97a93bc
-step 14 TERMINATED Persona[1]: termina | {"finished":false,"deadlock":false,"instant":14,"waiting":true} #ff4debd4f7b68eeb
-step 15 {"finished":false,"deadlock":false,"instant":15,"waiting":true} #96ca8a77bf41002c
-step 16 ASSIGN Persona[0]: usos = 3 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #5caab9508b083065
-step 17 RETURN Persona[0]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[3]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #9313346126453ded
-step 18 WRITE Persona[0]: write(Persona 0: usé el cajero) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #6ecfcc090dfcf0b8
-step 19 TERMINATED Persona[0]: termina | DELAY Persona[3]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":19,"waiting":true} #4d1c53004c72558e
-step 20 {"finished":false,"deadlock":false,"instant":20,"waiting":true} #3f4391a29ffbd36d
-step 21 {"finished":false,"deadlock":false,"instant":21,"waiting":true} #b28b877e38cfcd4d
-step 22 ASSIGN Persona[3]: usos = 4 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #d188055dbd5ee988
-step 23 RETURN Persona[3]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[2]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #612b72d3c760adba
-step 24 DELAY Persona[2]: delay(2) - se demora 2 instantes | WRITE Persona[3]: write(Persona 3: usé el cajero) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #eb0543e28df3f726
-step 25 TERMINATED Persona[3]: termina | {"finished":false,"deadlock":false,"instant":25,"waiting":true} #3d88bf2056516b6f
-step 26 {"finished":false,"deadlock":false,"instant":26,"waiting":true} #993fceced6301225
-step 27 ASSIGN Persona[2]: usos = 5 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #d2871ef7a928be97
-step 28 RETURN Persona[2]: retorna de Cajero.PasarAlCajero, libera el monitor | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #ca757280ea2e4e6a
-step 29 WRITE Persona[2]: write(Persona 2: usé el cajero) | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #019fb50d5745c125
-step 30 TERMINATED Persona[2]: termina | {"finished":true,"deadlock":false,"instant":30,"waiting":false} #b40cfcec84d2703d
-state #c2ad6115cf96d567
+create {"finished":false,"deadlock":false} #47a71234f81ffe21
+step 1 ENTER Persona[4]: entra a Cajero.PasarAlCajero | BLOCKED Persona[2]: espera para entrar a Cajero.PasarAlCajero | BLOCKED Persona[3]: espera para entrar a Cajero.PasarAlCajero | BLOCKED Persona[0]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #829f86e06cad0e5b
+step 2 BLOCKED Persona[1]: espera para entrar a Cajero.PasarAlCajero | DELAY Persona[4]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":2,"waiting":true} #56398f9c34c005c5
+step 3 {"finished":false,"deadlock":false,"instant":3,"waiting":true} #d1f1c726435ebcda
+step 4 {"finished":false,"deadlock":false,"instant":4,"waiting":true} #02512b3ad93ce24b
+step 5 ASSIGN Persona[4]: usos = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #3791221db390cfd8
+step 6 RETURN Persona[4]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[1]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #80a3a2ca84898174
+step 7 WRITE Persona[4]: write(Persona 4: usé el cajero) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #68acd29051b562e2
+step 8 DELAY Persona[1]: delay(2) - se demora 2 instantes | TERMINATED Persona[4]: termina | {"finished":false,"deadlock":false,"instant":8,"waiting":true} #5565c6d1428b048e
+step 9 {"finished":false,"deadlock":false,"instant":9,"waiting":true} #a5902e9820cb41d8
+step 10 {"finished":false,"deadlock":false,"instant":10,"waiting":true} #34ce5f0028efeb17
+step 11 ASSIGN Persona[1]: usos = 2 | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #1760abd1e1255e6e
+step 12 RETURN Persona[1]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[0]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #4e16144a2892f85e
+step 13 WRITE Persona[1]: write(Persona 1: usé el cajero) | DELAY Persona[0]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #185ee5178653b335
+step 14 TERMINATED Persona[1]: termina | {"finished":false,"deadlock":false,"instant":14,"waiting":true} #c8709b982372cae3
+step 15 {"finished":false,"deadlock":false,"instant":15,"waiting":true} #6b47cd0bf8448f8e
+step 16 ASSIGN Persona[0]: usos = 3 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #73cbea2250e42f96
+step 17 RETURN Persona[0]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[3]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #371b66e15c23b8af
+step 18 WRITE Persona[0]: write(Persona 0: usé el cajero) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #1767cb8aa858ee77
+step 19 TERMINATED Persona[0]: termina | DELAY Persona[3]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":19,"waiting":true} #c16e34b0e6330b8d
+step 20 {"finished":false,"deadlock":false,"instant":20,"waiting":true} #4106cd124ef0c208
+step 21 {"finished":false,"deadlock":false,"instant":21,"waiting":true} #90b663ebbb78489e
+step 22 ASSIGN Persona[3]: usos = 4 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #2b541c9fc9aad9ee
+step 23 RETURN Persona[3]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[2]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #d21d78164350378e
+step 24 DELAY Persona[2]: delay(2) - se demora 2 instantes | WRITE Persona[3]: write(Persona 3: usé el cajero) | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #a8c090fdfb8ef73e
+step 25 TERMINATED Persona[3]: termina | {"finished":false,"deadlock":false,"instant":25,"waiting":true} #c4bb642d08b08998
+step 26 {"finished":false,"deadlock":false,"instant":26,"waiting":true} #39496af47c4bfb2f
+step 27 ASSIGN Persona[2]: usos = 5 | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #919435b444332d3a
+step 28 RETURN Persona[2]: retorna de Cajero.PasarAlCajero, libera el monitor | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #21507185b082293e
+step 29 WRITE Persona[2]: write(Persona 2: usé el cajero) | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #e29c9d178cd5a5f6
+step 30 TERMINATED Persona[2]: termina | {"finished":true,"deadlock":false,"instant":30,"waiting":false} #7afcdbe1ff8dcdb3
+state #0ce0c1d09db48b34
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #60525c9f79738c0e
-step 1 #64d7f719dc05c9ce
-step 2 #88c6ed534ea72f5b
-step 3 #7582e615dc7eec3c
-step 4 #dc03ca3174ad08b9
-step 5 #65e41055bb04437f
-step 6 #4b241d7fe94821e8
-step 7 #fcf206a4f2229345
-step 8 #d634bde03fcccd08
-step 9 #384eb5cacae8c32f
-step 10 #1ecfb6d3a31bc657
-step 11 #8af6bda570987e1c
-step 12 #d7916481b13898b7
-step 13 #aca65f65f82d514a
-step 14 #2c6e592269694b88
-step 15 #cb54de08373174a6
-step 16 #c5047cff56de9609
-step 17 #a406489c9da6038a
-step 18 #637b51b5fd97068b
-step 19 #d44f02e7ec31b2b8
-step 20 #cabaa62e6d95bed8
-step 21 #7f1f28f798196f0a
-step 22 #a257306aef176d04
-step 23 #e8af5be3528976c9
-step 24 #38fae32c7376bfa2
-step 25 #8426c8edc1d1f6d1
-step 26 #b08d54cf80de8df1
-step 27 #e5db3182405cc8f7
-step 28 #6f9babb35f39aed9
-state #7d20a61e989fd838
+create {"finished":false,"deadlock":false} #47aa183a905ec55c
+step 1 #2cf7c2598bf669df
+step 2 #565df2d069ffa854
+step 3 #8f94262751ff8441
+step 4 #896aa51459981fd5
+step 5 #47edb2da17650e66
+step 6 #273e01fd71387851
+step 7 #1d3810ffb02e1883
+step 8 #c0b6f7d6da8ab1fc
+step 9 #a1c624fe874a1529
+step 10 #d2b78b6e6319987a
+step 11 #c61497a24e6a0a10
+step 12 #7efe5032e6697fb5
+step 13 #1feaba4525b47e4a
+step 14 #0e53fe43d5358b8c
+step 15 #465f37dbb239ddc4
+step 16 #96b78b9de49aaca7
+step 17 #f6e554fd3c1e081f
+step 18 #8a12039ce161bd12
+step 19 #aadaea4db74a93bc
+step 20 #9ff19b5407268480
+step 21 #08ba2c059f1d4632
+step 22 #76154eaed67327b1
+step 23 #81a8ede0c749e022
+step 24 #9b3d899c1d57cfeb
+step 25 #5796e1c762cfcff4
+step 26 #c4038065992ae6d1
+step 27 #676d69778d8ec3b0
+step 28 #ca5856c0bf5dcbe2
+state #66a6877dd6840986
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #d306693b5f1a8142
-step 1 #0e17c3425652da46
-step 2 #3cfc55ddca82b3fa
-step 3 #127edcfe1fd60149
-step 4 #92e2cf319fa55b26
-step 5 #1e859a65d87b368e
-step 6 #9093bcd364c53c2f
-step 7 #f5f3e2522fc033d7
-step 8 #e0738a809f35dc55
-step 9 #49eed9ffb4e2b745
-step 10 #ed5bfd8dbf6d08ee
-step 11 #3bad13d7aaa07e4c
-step 12 #c172e2c877f9fd6b
-step 13 #e3c819394d2f76fc
-step 14 #372e43803ef5a044
-step 15 #e71d9c3ba64c9514
-step 16 #46f6fb930a21f6f0
-step 17 #cacd7cce873dfd9f
-step 18 #729aa11d44884552
-step 19 #7a6b5ad4c3071c6a
-step 20 #caa5dfdf8222512b
-step 21 #70ba9fb423ac79d0
-step 22 #f285059b5a6e5a62
-step 23 #136f8432db32b4a3
-step 24 #4a7146bd30dedd5e
-step 25 #f0369afda73f2d58
-step 26 #fa2d84d4426fc5e4
-step 27 #d7bb639e2ed6bac8
-step 28 #447ac89640574674
-step 29 #08e396e9e8a929f0
-state #11e82219cdc56fe7
+create {"finished":false,"deadlock":false} #b3fbd53bd0c85680
+step 1 #512f229661282836
+step 2 #6dadbc5a3147264b
+step 3 #5b9b880aa3dfb434
+step 4 #a189e3b23986e6ea
+step 5 #12a65e0ae4bbfe05
+step 6 #ad6e46d56ae2887f
+step 7 #abba5a96f7fb02d6
+step 8 #d30d9f2bc08273ed
+step 9 #ba1a162edf92133d
+step 10 #1ba8631e9924978a
+step 11 #48235f96899cdc98
+step 12 #d27f1a619ac4f017
+step 13 #ad762beb4a59bcd9
+step 14 #3e0ef5d3e776658a
+step 15 #b2ea2f21977ef23b
+step 16 #ad679d60fc61acfa
+step 17 #6c455d2e6b54dcb6
+step 18 #c2dedd3cb1db82fa
+step 19 #1becc10846939f77
+step 20 #a73e625ba839a140
+step 21 #65c356575ed93547
+step 22 #0e8668a5a5f918db
+step 23 #3d35cc15ccc8c6d0
+step 24 #99f07fc978c1d965
+step 25 #ebf0ce6736bd9f90
+step 26 #db170734dc70244d
+step 27 #50f0e3498bc7466e
+step 28 #59e6b60084630de1
+step 29 #888b1854a2586ce8
+state #05e267c075e37efa
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #bbdbd2524d8d36ec
-step 1 ENTER Persona[0]: entra a Cajero.PasarAlCajero | BLOCKED Persona[1]: espera para entrar a Cajero.PasarAlCajero | BLOCKED Persona[2]: espera para entrar a Cajero.PasarAlCajero | BLOCKED Persona[3]: espera para entrar a Cajero.PasarAlCajero | BLOCKED Persona[4]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #44db0ffd863ea886
-step 2 DELAY Persona[0]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":2,"waiting":true} #ddbab274ae97699a
-step 3 {"finished":false,"deadlock":false,"instant":3,"waiting":true} #813c8fcc4cae875a
-step 4 {"finished":false,"deadlock":false,"instant":4,"waiting":true} #71497853827241f2
-step 5 ASSIGN Persona[0]: usos = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #e5a59aad5f2b1ab8
-step 6 RETURN Persona[0]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[3]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #7c1ca7b7773013a6
-step 7 DELAY Persona[3]: delay(2) - se demora 2 instantes | WRITE Persona[0]: write(Persona 0: usé el cajero) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #e3c52921f3b18632
-step 8 TERMINATED Persona[0]: termina | {"finished":false,"deadlock":false,"instant":8,"waiting":true} #b8700154f11ce0bb
-step 9 {"finished":false,"deadlock":false,"instant":9,"waiting":true} #42ae04b643c2a035
-step 10 ASSIGN Persona[3]: usos = 2 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #3a962b5760fdf76a
-step 11 RETURN Persona[3]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[2]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #a2c96692bb4035a6
-step 12 DELAY Persona[2]: delay(2) - se demora 2 instantes | WRITE Persona[3]: write(Persona 3: usé el cajero) | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #e57182b7cb98ce37
-step 13 TERMINATED Persona[3]: termina | {"finished":false,"deadlock":false,"instant":13,"waiting":true} #64189e34e213f3d8
-step 14 {"finished":false,"deadlock":false,"instant":14,"waiting":true} #2bd9e67a6662a0e9
-step 15 ASSIGN Persona[2]: usos = 3 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #bb1da475154b7644
-step 16 RETURN Persona[2]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[1]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #79cd9218c0f8451c
-step 17 DELAY Persona[1]: delay(2) - se demora 2 instantes | WRITE Persona[2]: write(Persona 2: usé el cajero) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #a311a3aae48d1b82
-step 18 TERMINATED Persona[2]: termina | {"finished":false,"deadlock":false,"instant":18,"waiting":true} #488ea8d68be98bc4
-step 19 {"finished":false,"deadlock":false,"instant":19,"waiting":true} #cb2063e65b338698
-step 20 ASSIGN Persona[1]: usos = 4 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #4fc712c480621472
-step 21 RETURN Persona[1]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[4]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #e78dad45c26d9153
-step 22 DELAY Persona[4]: delay(2) - se demora 2 instantes | WRITE Persona[1]: write(Persona 1: usé el cajero) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #f87b4775e04839dd
-step 23 TERMINATED Persona[1]: termina | {"finished":false,"deadlock":false,"instant":23,"waiting":true} #b04e790ab5e4de22
-step 24 {"finished":false,"deadlock":false,"instant":24,"waiting":true} #141b1f7aed847f42
-step 25 ASSIGN Persona[4]: usos = 5 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #cc339db49b9785f1
-step 26 RETURN Persona[4]: retorna de Cajero.PasarAlCajero, libera el monitor | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #2170d34618df674c
-step 27 WRITE Persona[4]: write(Persona 4: usé el cajero) | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #e890244b8ce6f0ad
-step 28 TERMINATED Persona[4]: termina | {"finished":true,"deadlock":false,"instant":28,"waiting":false} #6c841f67a4f35757
-state #243afe8520bde2b7
+create {"finished":false,"deadlock":false} #47a71234f81ffe21
+step 1 ENTER Persona[0]: entra a Cajero.PasarAlCajero | BLOCKED Persona[1]: espera para entrar a Cajero.PasarAlCajero | BLOCKED Persona[2]: espera para entrar a Cajero.PasarAlCajero | BLOCKED Persona[3]: espera para entrar a Cajero.PasarAlCajero | BLOCKED Persona[4]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #b6a64aa01027bb5c
+step 2 DELAY Persona[0]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":2,"waiting":true} #364b3089a7316b74
+step 3 {"finished":false,"deadlock":false,"instant":3,"waiting":true} #fe31d8d96cf6a6ed
+step 4 {"finished":false,"deadlock":false,"instant":4,"waiting":true} #9885e3e676d6b6c7
+step 5 ASSIGN Persona[0]: usos = 1 | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #92c03c21e0f59ee2
+step 6 RETURN Persona[0]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[3]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #4893f7eb8b82866c
+step 7 DELAY Persona[3]: delay(2) - se demora 2 instantes | WRITE Persona[0]: write(Persona 0: usé el cajero) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #21f033928e7e8388
+step 8 TERMINATED Persona[0]: termina | {"finished":false,"deadlock":false,"instant":8,"waiting":true} #03a4d7e0b26dca65
+step 9 {"finished":false,"deadlock":false,"instant":9,"waiting":true} #ecdf0b040b4317fb
+step 10 ASSIGN Persona[3]: usos = 2 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #710bf44a67b7e16d
+step 11 RETURN Persona[3]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[2]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #fd341120b04283d8
+step 12 DELAY Persona[2]: delay(2) - se demora 2 instantes | WRITE Persona[3]: write(Persona 3: usé el cajero) | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #7251c60e598164c0
+step 13 TERMINATED Persona[3]: termina | {"finished":false,"deadlock":false,"instant":13,"waiting":true} #6e23430435996774
+step 14 {"finished":false,"deadlock":false,"instant":14,"waiting":true} #124934f2ff764763
+step 15 ASSIGN Persona[2]: usos = 3 | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #ca96cffecc83d585
+step 16 RETURN Persona[2]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[1]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #17f5bdbab475f3a7
+step 17 DELAY Persona[1]: delay(2) - se demora 2 instantes | WRITE Persona[2]: write(Persona 2: usé el cajero) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #dec41c7ecfa4fdb3
+step 18 TERMINATED Persona[2]: termina | {"finished":false,"deadlock":false,"instant":18,"waiting":true} #3d1bdbd9d91959ad
+step 19 {"finished":false,"deadlock":false,"instant":19,"waiting":true} #1816908d96ba5b99
+step 20 ASSIGN Persona[1]: usos = 4 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #24efccfce3cd923a
+step 21 RETURN Persona[1]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[4]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #1789b780df55dc38
+step 22 DELAY Persona[4]: delay(2) - se demora 2 instantes | WRITE Persona[1]: write(Persona 1: usé el cajero) | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #2daaa6fa7bb55f12
+step 23 TERMINATED Persona[1]: termina | {"finished":false,"deadlock":false,"instant":23,"waiting":true} #6885a02ac604b141
+step 24 {"finished":false,"deadlock":false,"instant":24,"waiting":true} #4b0de39e468045b3
+step 25 ASSIGN Persona[4]: usos = 5 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #db0165b45ff00a9a
+step 26 RETURN Persona[4]: retorna de Cajero.PasarAlCajero, libera el monitor | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #fa1155fc0de6acbe
+step 27 WRITE Persona[4]: write(Persona 4: usé el cajero) | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #7ea9d3849ae53709
+step 28 TERMINATED Persona[4]: termina | {"finished":true,"deadlock":false,"instant":28,"waiting":false} #66b265613db17094
+state #3af18334d4d2d31a
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #60525c9f79738c0e
-step 1 #44db0ffd863ea886
-step 2 #ddbab274ae97699a
-step 3 #813c8fcc4cae875a
-step 4 #71497853827241f2
-step 5 #e5a59aad5f2b1ab8
-step 6 #7c1ca7b7773013a6
-step 7 #e3c52921f3b18632
-step 8 #b8700154f11ce0bb
-step 9 #42ae04b643c2a035
-step 10 #3a962b5760fdf76a
-step 11 #a2c96692bb4035a6
-step 12 #e57182b7cb98ce37
-step 13 #64189e34e213f3d8
-step 14 #2bd9e67a6662a0e9
-step 15 #bb1da475154b7644
-step 16 #79cd9218c0f8451c
-step 17 #a311a3aae48d1b82
-step 18 #488ea8d68be98bc4
-step 19 #cb2063e65b338698
-step 20 #4fc712c480621472
-step 21 #e78dad45c26d9153
-step 22 #f87b4775e04839dd
-step 23 #b04e790ab5e4de22
-step 24 #141b1f7aed847f42
-step 25 #cc339db49b9785f1
-step 26 #2170d34618df674c
-step 27 #e890244b8ce6f0ad
-step 28 #6c841f67a4f35757
-state #243afe8520bde2b7
+create {"finished":false,"deadlock":false} #47aa183a905ec55c
+step 1 #b6a64aa01027bb5c
+step 2 #364b3089a7316b74
+step 3 #fe31d8d96cf6a6ed
+step 4 #9885e3e676d6b6c7
+step 5 #92c03c21e0f59ee2
+step 6 #4893f7eb8b82866c
+step 7 #21f033928e7e8388
+step 8 #03a4d7e0b26dca65
+step 9 #ecdf0b040b4317fb
+step 10 #710bf44a67b7e16d
+step 11 #fd341120b04283d8
+step 12 #7251c60e598164c0
+step 13 #6e23430435996774
+step 14 #124934f2ff764763
+step 15 #ca96cffecc83d585
+step 16 #17f5bdbab475f3a7
+step 17 #dec41c7ecfa4fdb3
+step 18 #3d1bdbd9d91959ad
+step 19 #1816908d96ba5b99
+step 20 #24efccfce3cd923a
+step 21 #1789b780df55dc38
+step 22 #2daaa6fa7bb55f12
+step 23 #6885a02ac604b141
+step 24 #4b0de39e468045b3
+step 25 #db0165b45ff00a9a
+step 26 #fa1155fc0de6acbe
+step 27 #7ea9d3849ae53709
+step 28 #66b265613db17094
+state #3af18334d4d2d31a
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #d306693b5f1a8142
-step 1 #44db0ffd863ea886
-step 2 #ddbab274ae97699a
-step 3 #813c8fcc4cae875a
-step 4 #71497853827241f2
-step 5 #e5a59aad5f2b1ab8
-step 6 #7c1ca7b7773013a6
-step 7 #e3c52921f3b18632
-step 8 #b8700154f11ce0bb
-step 9 #42ae04b643c2a035
-step 10 #3a962b5760fdf76a
-step 11 #b80c77b0dbde514b
-step 12 #37a33620ff12f726
-step 13 #2223f7bc28643d67
-step 14 #9c2559d316d812e4
-step 15 #56542f2a50e04ce4
-step 16 #b02a80bfab157ec1
-step 17 #ab4b324f16e6f0bb
-step 18 #3f67800a9821dc60
-step 19 #bf11bfe9dcb7985f
-step 20 #57a2e092bffab3ec
-step 21 #2094a7ed9aca0854
-step 22 #3239f7717d64e838
-step 23 #10f9fecaea210ed5
-step 24 #e83b902f849adc39
-step 25 #e64e175b28d1398c
-step 26 #8b6b1ce35b377dc2
-step 27 #557012743e4536c5
-step 28 #4b16fc0877fdc454
-state #6f457768cb603f08
+create {"finished":false,"deadlock":false} #b3fbd53bd0c85680
+step 1 #b6a64aa01027bb5c
+step 2 #364b3089a7316b74
+step 3 #fe31d8d96cf6a6ed
+step 4 #9885e3e676d6b6c7
+step 5 #92c03c21e0f59ee2
+step 6 #4893f7eb8b82866c
+step 7 #21f033928e7e8388
+step 8 #03a4d7e0b26dca65
+step 9 #ecdf0b040b4317fb
+step 10 #710bf44a67b7e16d
+step 11 #e7a8b412b0310503
+step 12 #af39b0a04be9d6e7
+step 13 #c76f60521aa8c59b
+step 14 #4ee89aa04e2689d3
+step 15 #207d366d663adeff
+step 16 #43aebbcfad072e46
+step 17 #acc6118d227277e4
+step 18 #6750a270efcd519c
+step 19 #97db27c8de1869c6
+step 20 #f1488884af88b33d
+step 21 #96e446284ad159f7
+step 22 #7e831afe3a803e9e
+step 23 #46b1e93eb4ddef64
+step 24 #4a0d2ec74731c9d1
+step 25 #d984338da8dec5d2
+step 26 #5c40a214e71884f8
+step 27 #5bcf459620a5d30a
+step 28 #db28ea1b20a9acdd
+state #3ab62a7d3bf24355
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #bbdbd2524d8d36ec
-step 1 ENTER Persona[1]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #21d1139395d90be7
-step 2 BLOCKED Persona[2]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #6dc63fe9c5c0b678
-step 3 BLOCKED Persona[3]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #41dcfd39e5eb4235
-step 4 BLOCKED Persona[0]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #824aa45126c66dac
-step 5 DELAY Persona[1]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #28aa824be7308c1f
-step 6 BLOCKED Persona[4]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":6,"waiting":true} #119e03c352468753
-step 7 {"finished":false,"deadlock":false,"instant":7,"waiting":true} #95b8b42b5c6ced45
-step 8 ASSIGN Persona[1]: usos = 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #5f2460a3706f6b11
-step 9 RETURN Persona[1]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[2]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #6c9e0b2ce0fd1836
-step 10 DELAY Persona[2]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #b9487872e78cf45d
-step 11 WRITE Persona[1]: write(Persona 1: usé el cajero) | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #a4f792f0dcd2e5ce
-step 12 TERMINATED Persona[1]: termina | {"finished":false,"deadlock":false,"instant":12,"waiting":true} #ac52eabae88ee742
-step 13 ASSIGN Persona[2]: usos = 2 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #2a2cf83f6defa36d
-step 14 RETURN Persona[2]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[4]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #f440aee7bac057b6
-step 15 DELAY Persona[4]: delay(2) - se demora 2 instantes | WRITE Persona[2]: write(Persona 2: usé el cajero) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #1826844bb1543517
-step 16 TERMINATED Persona[2]: termina | {"finished":false,"deadlock":false,"instant":16,"waiting":true} #aca29d13689de23f
-step 17 {"finished":false,"deadlock":false,"instant":17,"waiting":true} #f15d6faa70d72d4e
-step 18 ASSIGN Persona[4]: usos = 3 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #d8e48eb9bfe498c5
-step 19 RETURN Persona[4]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[0]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #bf336dffd172eaa1
-step 20 DELAY Persona[0]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #642a9f324afcadf9
-step 21 WRITE Persona[4]: write(Persona 4: usé el cajero) | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #a64924e24c4ad8f0
-step 22 TERMINATED Persona[4]: termina | {"finished":false,"deadlock":false,"instant":22,"waiting":true} #2e55c063b24f1851
-step 23 ASSIGN Persona[0]: usos = 4 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #76191ad693c1c4a2
-step 24 RETURN Persona[0]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[3]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #00d41e54d2682950
-step 25 DELAY Persona[3]: delay(2) - se demora 2 instantes | WRITE Persona[0]: write(Persona 0: usé el cajero) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #842191c89a050bee
-step 26 TERMINATED Persona[0]: termina | {"finished":false,"deadlock":false,"instant":26,"waiting":true} #d434810f7f4c8f38
-step 27 {"finished":false,"deadlock":false,"instant":27,"waiting":true} #168c599d9e31089d
-step 28 ASSIGN Persona[3]: usos = 5 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #04455e23e2cd85ae
-step 29 RETURN Persona[3]: retorna de Cajero.PasarAlCajero, libera el monitor | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #68920d36727b931a
-step 30 WRITE Persona[3]: write(Persona 3: usé el cajero) | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #619c78d0c836a50e
-step 31 TERMINATED Persona[3]: termina | {"finished":true,"deadlock":false,"instant":31,"waiting":false} #54cba2c1fbe4176b
-state #6731e23e62b1569c
+create {"finished":false,"deadlock":false} #47a71234f81ffe21
+step 1 ENTER Persona[1]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #f242dfca57cb940b
+step 2 BLOCKED Persona[2]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #aa999fe9b0ee7671
+step 3 BLOCKED Persona[3]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #c0331ed213dda258
+step 4 BLOCKED Persona[0]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #051c9ed1bd537e2a
+step 5 DELAY Persona[1]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #02e5ccda9d14a258
+step 6 BLOCKED Persona[4]: espera para entrar a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":6,"waiting":true} #f502882afa98b3bf
+step 7 {"finished":false,"deadlock":false,"instant":7,"waiting":true} #50cfa91329beb0d1
+step 8 ASSIGN Persona[1]: usos = 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #aa30a393a4d08063
+step 9 RETURN Persona[1]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[2]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #5d37ac315d91c153
+step 10 DELAY Persona[2]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #67157445038c964c
+step 11 WRITE Persona[1]: write(Persona 1: usé el cajero) | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #7c0d8358cbf2b038
+step 12 TERMINATED Persona[1]: termina | {"finished":false,"deadlock":false,"instant":12,"waiting":true} #a32f8f8fa8848c6f
+step 13 ASSIGN Persona[2]: usos = 2 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #507793fc166e0aad
+step 14 RETURN Persona[2]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[4]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #3c4d79324f47e642
+step 15 DELAY Persona[4]: delay(2) - se demora 2 instantes | WRITE Persona[2]: write(Persona 2: usé el cajero) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #115dcc37a6d2db32
+step 16 TERMINATED Persona[2]: termina | {"finished":false,"deadlock":false,"instant":16,"waiting":true} #b1d690dc021eaf8f
+step 17 {"finished":false,"deadlock":false,"instant":17,"waiting":true} #00295fab84d3bd67
+step 18 ASSIGN Persona[4]: usos = 3 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #0ebb605b335deb24
+step 19 RETURN Persona[4]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[0]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #7519381db21ec2f1
+step 20 DELAY Persona[0]: delay(2) - se demora 2 instantes | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #82bf7bcd946948bd
+step 21 WRITE Persona[4]: write(Persona 4: usé el cajero) | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #9c6e43d53470db6c
+step 22 TERMINATED Persona[4]: termina | {"finished":false,"deadlock":false,"instant":22,"waiting":true} #214ce526a1096155
+step 23 ASSIGN Persona[0]: usos = 4 | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #6c7a1d577ff661aa
+step 24 RETURN Persona[0]: retorna de Cajero.PasarAlCajero, libera el monitor | ENTER Persona[3]: entra a Cajero.PasarAlCajero | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #afc973da51575c7d
+step 25 DELAY Persona[3]: delay(2) - se demora 2 instantes | WRITE Persona[0]: write(Persona 0: usé el cajero) | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #02b2d1f7455e9fb0
+step 26 TERMINATED Persona[0]: termina | {"finished":false,"deadlock":false,"instant":26,"waiting":true} #4bd0c6bd7698fec5
+step 27 {"finished":false,"deadlock":false,"instant":27,"waiting":true} #91da0236a7e790d8
+step 28 ASSIGN Persona[3]: usos = 5 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #42abcf12cf615c2b
+step 29 RETURN Persona[3]: retorna de Cajero.PasarAlCajero, libera el monitor | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #9590089d96482a18
+step 30 WRITE Persona[3]: write(Persona 3: usé el cajero) | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #14d772729b401eec
+step 31 TERMINATED Persona[3]: termina | {"finished":true,"deadlock":false,"instant":31,"waiting":false} #a42154ad0ad97a2f
+state #c6e1c2b140ac2f81

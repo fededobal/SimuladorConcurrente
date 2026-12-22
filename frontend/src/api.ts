@@ -1,6 +1,7 @@
 import * as engine from './engine/simulador.js';
 import type {
   ApiError,
+  EntrantChoice,
   SchedulingPolicy,
   SimulationCreated,
   StepResponse,
@@ -39,6 +40,11 @@ export const api = {
 
   step(policy: SchedulingPolicy, chosenProcessId?: number): StepResponse {
     return parse<StepResponse>(engine.step(policy, chosenProcessId ?? -1));
+  },
+
+  /** Marca o desmarca al proceso como el proximo en entrar al monitor por el que compite. */
+  toggleChosenEntrant(processId: number): EntrantChoice {
+    return parse<EntrantChoice>(engine.toggleChosenEntrant(processId));
   },
 
   remove(): void {

@@ -33,8 +33,24 @@ Para armar a mano un entrelazado, se puede decidir qué proceso avanza en cada i
 3. Repetir con el proceso que corresponda. Solo se pueden elegir los procesos que están
    listos: de los demás se indica el estado.
 
+## Elegir quién entra al monitor
+
+Cuando un monitor se libera, entra en ese mismo instante uno de los procesos que compiten
+por él, elegido al azar ([Acceso al monitor](/ejecucion/acceso-al-monitor)). Para decidir
+cuál entra:
+
+1. Mientras el monitor está ocupado, abrir la flecha que está junto a **Paso**. Si hay
+   procesos compitiendo, el menú tiene una sección **Que entre primero al liberarse el
+   monitor…** con cada uno y el monitor por el que compite.
+2. Elegir un proceso. Queda marcado con un tilde. Esta elección no avanza el instante.
+3. Seguir con **Paso**, **Ejecutar** o eligiendo procesos. Cuando el monitor se libere,
+   entra el proceso marcado y la marca desaparece.
+
+Hay una marca por monitor: elegir a otro proceso reemplaza la anterior, y elegir otra vez
+el marcado la quita. Sin marca, el que entra se sigue sorteando.
+
 Para volver a ver una ejecución completa tal como fue, **Repetir** la reinicia con la misma
-semilla.
+semilla. Las elecciones hechas a mano no se repiten: hay que volver a hacerlas.
 
 ## Resultado esperado
 

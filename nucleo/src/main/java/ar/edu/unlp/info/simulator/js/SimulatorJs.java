@@ -93,6 +93,28 @@ public final class SimulatorJs {
         }
     }
 
+    /**
+     * Marca al proceso para que sea el proximo en entrar al monitor por el que compite, o lo
+     * desmarca (ADR 0011). No avanza el instante.
+     *
+     * @return JSON con forma {@code EntrantChoice}: el estado con la eleccion aplicada, o
+     *         {@code ApiError} si el proceso no esta esperando para entrar a un monitor
+     */
+    @JSExport
+    public static String toggleChosenEntrant(int processId) {
+        if (vm == null) return noSimulation();
+        try {
+            if (!vm.toggleChosenEntrant(processId)) {
+                return Json.error("Ese proceso no está esperando para entrar a un monitor", -1);
+            }
+            StringBuilder sb = new StringBuilder("{\"instant\":").append(vm.instant());
+            appendState(sb);
+            return sb.append('}').toString();
+        } catch (Throwable t) {
+            return discard();
+        }
+    }
+
     /** Estado actual y los ultimos eventos del log (para el historial). */
     @JSExport
     public static String state() {

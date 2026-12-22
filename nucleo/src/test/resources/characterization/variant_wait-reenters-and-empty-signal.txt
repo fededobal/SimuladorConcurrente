@@ -1,317 +1,317 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #6b4d316f644d06a6
-step 1 ENTER W[3]: entra a M.esperar | BLOCKED W[7]: espera para entrar a M.esperar | BLOCKED W[4]: espera para entrar a M.esperar | BLOCKED S: espera para entrar a M.avanzar | BLOCKED W[6]: espera para entrar a M.esperar | BLOCKED W[10]: espera para entrar a M.esperar | BLOCKED W[5]: espera para entrar a M.esperar | BLOCKED W[9]: espera para entrar a M.esperar | BLOCKED W[1]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #480b5ca9a2088cbd
-step 2 WAIT W[3]: wait(c) - libera el monitor y se demora | ENTER W[7]: entra a M.esperar | BLOCKED W[8]: espera para entrar a M.esperar | BLOCKED W[2]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #fbd1d045a548871d
-step 3 WAIT W[7]: wait(c) - libera el monitor y se demora | ENTER W[4]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #8f7a89134aa42495
-step 4 RETURN W[4]: retorna de M.esperar, libera el monitor | ENTER W[2]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #92fdc4c27538afc3
-step 5 WAIT W[2]: wait(c) - libera el monitor y se demora | ENTER W[9]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #f8ab46b6866d247c
-step 6 WAIT W[9]: wait(c) - libera el monitor y se demora | ENTER W[1]: entra a M.esperar | TERMINATED W[4]: termina | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #f188e502fcaaa6ff
-step 7 WAIT W[1]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #997ba33d7ba6366f
-step 8 SIGNAL S: signal(c) - despierta a W[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #dbe68131a01c3b12
-step 9 ASSIGN S: senales++ => 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #553f1dae606916aa
-step 10 ASSIGN S: turno++ => 1 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #8a9fb03a4bee9c80
-step 11 SIGNAL_ALL S: signal_all(c) - despierta a 4 proceso(s) | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #202dcab03ce3f509
-step 12 RETURN S: retorna de M.avanzar, libera el monitor | ENTER W[10]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #afa61d6ff54d2af9
-step 13 WAIT W[10]: wait(c) - libera el monitor y se demora | REENTER W[9]: reingresa a M | ASSIGN S: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #500ba5a87395a33d
-step 14 BLOCKED S: espera para entrar a M.avanzar | RETURN W[9]: retorna de M.esperar, libera el monitor | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #b6cd71c85573e065
-step 15 TERMINATED W[9]: termina | SIGNAL S: signal(c) - despierta a W[10] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #e1306be9f62cb22e
-step 16 ASSIGN S: senales++ => 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #402c2f22ab4ba9ff
-step 17 ASSIGN S: turno++ => 2 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #9dd28c1e781d88a5
-step 18 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #7bb7dfe60a73da6b
-step 19 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[2]: reingresa a M | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #06dc27b6b2333cba
-step 20 RETURN W[2]: retorna de M.esperar, libera el monitor | REENTER W[10]: reingresa a M | ASSIGN S: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #1a71f2713b175927
-step 21 RETURN W[10]: retorna de M.esperar, libera el monitor | REENTER W[1]: reingresa a M | TERMINATED W[2]: termina | BLOCKED S: espera para entrar a M.avanzar | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #a04fb73c550cbe40
-step 22 RETURN W[1]: retorna de M.esperar, libera el monitor | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #6db1841c3b31a3b1
-step 23 SIGNAL S: signal(c) - sin efecto (cola vacía) | TERMINATED W[10]: termina | TERMINATED W[1]: termina | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #84719d769c5d67ec
-step 24 ASSIGN S: senales++ => 3 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #1ebb09c54242e15c
-step 25 ASSIGN S: turno++ => 3 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #7cdc42d3c17850d0
-step 26 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #7699a52de78b8df0
-step 27 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[7]: reingresa a M | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #b4285c17dcd06145
-step 28 ASSIGN S: for#1++ => 4 | RETURN W[7]: retorna de M.esperar, libera el monitor | REENTER W[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #bcae506555953785
-step 29 BLOCKED S: espera para entrar a M.avanzar | RETURN W[3]: retorna de M.esperar, libera el monitor | ENTER S: entra a M.avanzar | TERMINATED W[7]: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #e61ac2edad93c253
-step 30 TERMINATED W[3]: termina | SIGNAL S: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #e10d7f4b0c6fd212
-step 31 ASSIGN S: senales++ => 4 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #359d7442aef6618a
-step 32 ASSIGN S: turno++ => 4 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #b34038c11053d276
-step 33 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #d19cb351d7b63451
-step 34 RETURN S: retorna de M.avanzar, libera el monitor | ENTER W[6]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #5a9211ac54674fb3
-step 35 RETURN W[6]: retorna de M.esperar, libera el monitor | ENTER W[5]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #74beb34954790a6b
-step 36 RETURN W[5]: retorna de M.esperar, libera el monitor | ENTER W[8]: entra a M.esperar | TERMINATED W[6]: termina | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #1b49451d9a6d4e57
-step 37 TERMINATED W[5]: termina | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #6a2ad8168377bb36
-step 38 ASSIGN S: for#1++ => 5 | RETURN W[8]: retorna de M.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #15262b2b5391326c
-step 39 TERMINATED W[8]: termina | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #c71e64aa45f2a144
-step 40 TERMINATED S: termina | {"finished":true,"deadlock":false,"instant":40,"waiting":false} #cc86e6cf17d89a80
-state #bb077841b72dc2ee
+create {"finished":false,"deadlock":false} #4baaf81212bb5530
+step 1 ENTER W[3]: entra a M.esperar | BLOCKED W[7]: espera para entrar a M.esperar | BLOCKED W[4]: espera para entrar a M.esperar | BLOCKED S: espera para entrar a M.avanzar | BLOCKED W[6]: espera para entrar a M.esperar | BLOCKED W[10]: espera para entrar a M.esperar | BLOCKED W[5]: espera para entrar a M.esperar | BLOCKED W[9]: espera para entrar a M.esperar | BLOCKED W[1]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #6a545e12ac32752e
+step 2 WAIT W[3]: wait(c) - libera el monitor y se demora | ENTER W[7]: entra a M.esperar | BLOCKED W[8]: espera para entrar a M.esperar | BLOCKED W[2]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #e18778840db44486
+step 3 WAIT W[7]: wait(c) - libera el monitor y se demora | ENTER W[4]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #8277c4042c1a4a8a
+step 4 RETURN W[4]: retorna de M.esperar, libera el monitor | ENTER W[2]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #fe6396daafec8c2f
+step 5 WAIT W[2]: wait(c) - libera el monitor y se demora | ENTER W[9]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #38751b82417b3497
+step 6 WAIT W[9]: wait(c) - libera el monitor y se demora | ENTER W[1]: entra a M.esperar | TERMINATED W[4]: termina | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #facc06e30fbcd65e
+step 7 WAIT W[1]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #354bd9e31b2250de
+step 8 SIGNAL S: signal(c) - despierta a W[3] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #b11fd54040b24a48
+step 9 ASSIGN S: senales++ => 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #796c62461475c9f1
+step 10 ASSIGN S: turno++ => 1 | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #e8eca37ebe906a31
+step 11 SIGNAL_ALL S: signal_all(c) - despierta a 4 proceso(s) | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #218af38716469354
+step 12 RETURN S: retorna de M.avanzar, libera el monitor | ENTER W[10]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #f171d7ae812ce845
+step 13 WAIT W[10]: wait(c) - libera el monitor y se demora | REENTER W[9]: reingresa a M | ASSIGN S: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #d0d591a744ae7e63
+step 14 BLOCKED S: espera para entrar a M.avanzar | RETURN W[9]: retorna de M.esperar, libera el monitor | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #d00db1e7d94ed5c4
+step 15 TERMINATED W[9]: termina | SIGNAL S: signal(c) - despierta a W[10] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #a28c4d6477d4fbfa
+step 16 ASSIGN S: senales++ => 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #c67855e33f06f82b
+step 17 ASSIGN S: turno++ => 2 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #451f8f7c3a98769e
+step 18 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #b63ab0d9ae0a1702
+step 19 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[2]: reingresa a M | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #1d9ba7a2477d24dc
+step 20 RETURN W[2]: retorna de M.esperar, libera el monitor | REENTER W[10]: reingresa a M | ASSIGN S: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #e1d155f55dab35f4
+step 21 RETURN W[10]: retorna de M.esperar, libera el monitor | REENTER W[1]: reingresa a M | TERMINATED W[2]: termina | BLOCKED S: espera para entrar a M.avanzar | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #6dfba1976aae0ece
+step 22 RETURN W[1]: retorna de M.esperar, libera el monitor | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #34eab06e40ed8338
+step 23 SIGNAL S: signal(c) - sin efecto (cola vacía) | TERMINATED W[10]: termina | TERMINATED W[1]: termina | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #99554a1d6ba842e7
+step 24 ASSIGN S: senales++ => 3 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #6ed3246ea1a5c831
+step 25 ASSIGN S: turno++ => 3 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #159bb34879438a04
+step 26 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #5f1b169b7b09d45e
+step 27 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[7]: reingresa a M | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #64137d55b95841e8
+step 28 ASSIGN S: for#1++ => 4 | RETURN W[7]: retorna de M.esperar, libera el monitor | REENTER W[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #f3d3641c8c5e4239
+step 29 BLOCKED S: espera para entrar a M.avanzar | RETURN W[3]: retorna de M.esperar, libera el monitor | ENTER S: entra a M.avanzar | TERMINATED W[7]: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #58636de081e0d103
+step 30 TERMINATED W[3]: termina | SIGNAL S: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #ce226b9b8c3a7c1a
+step 31 ASSIGN S: senales++ => 4 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #4d7cbf81567328c5
+step 32 ASSIGN S: turno++ => 4 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #870ebf8b55fda316
+step 33 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #5b3186aac53a351c
+step 34 RETURN S: retorna de M.avanzar, libera el monitor | ENTER W[6]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #55722f552a1f4aa0
+step 35 RETURN W[6]: retorna de M.esperar, libera el monitor | ENTER W[5]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #61984a4aebd5a1a0
+step 36 RETURN W[5]: retorna de M.esperar, libera el monitor | ENTER W[8]: entra a M.esperar | TERMINATED W[6]: termina | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #3e38301d45881ddc
+step 37 TERMINATED W[5]: termina | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #571a00cc30706780
+step 38 ASSIGN S: for#1++ => 5 | RETURN W[8]: retorna de M.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #0f1ca5f3627c0e07
+step 39 TERMINATED W[8]: termina | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #a45fba0c855be1aa
+step 40 TERMINATED S: termina | {"finished":true,"deadlock":false,"instant":40,"waiting":false} #2ffd27b8b8ff8779
+state #1ef4d3303c689a1e
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #0e88a5cb7fe3370c
-step 1 #c9e09f06795c6dbd
-step 2 #52da8e037343839b
-step 3 #9ed909b637c6da00
-step 4 #03b3ca0dc2c75acb
-step 5 #3a118a68d03c9fdb
-step 6 #cbbc79db61cfae1c
-step 7 #fe6885d935773c4f
-step 8 #85021fc2a5054925
-step 9 #a7577f9164dfb897
-step 10 #2975c525dc9055e3
-step 11 #c5ebecd415516bb5
-step 12 #f710296efabdb449
-step 13 #c56951c03fb0d3d0
-step 14 #2ce340c2d13a3331
-step 15 #f1741b7038132a22
-step 16 #469f51e4f1fee1f9
-step 17 #cfdb03049226de91
-step 18 #68f3d8867ca3fbe8
-step 19 #5830bb4d36e9b3d5
-step 20 #a545e5791c58dedf
-step 21 #33384c4f9a120527
-step 22 #0e1f4be08bdf5577
-step 23 #f1855a30c3e94d37
-step 24 #247ca0e6ce066d21
-step 25 #bbb1c8037120ec92
-step 26 #146b1b74540149e0
-step 27 #f281ccfbfc856f8b
-step 28 #92cf0ad929d69956
-step 29 #ab3c359512490557
-step 30 #48a63f5cda4e7cee
-step 31 #3f369b0ec58d7e9a
-step 32 #44f5f751869e7724
-step 33 #3083644877490087
-step 34 #f32a6d7fa0fd9db0
-step 35 #dd2eab02d3e138e7
-step 36 #4fb4ace932099e58
-step 37 #d63dec871dd957e2
-step 38 #6fdeafe05b8401e8
-step 39 #430ce17a50f0570f
-state #2c35bff8e08d414a
+create {"finished":false,"deadlock":false} #b111b8c46106ed6b
+step 1 #255f86955f3c6863
+step 2 #5cb39291be60daee
+step 3 #e50d9476b5a4b2c8
+step 4 #8a3fecec25add613
+step 5 #8e8f1969b2d4d583
+step 6 #2115ffb53bafeb2b
+step 7 #473c873e23976786
+step 8 #1b52c00998a10658
+step 9 #e53f15bf8548d6a9
+step 10 #9b3dc3da0d384ee7
+step 11 #8bdb971f48c5c570
+step 12 #492738a940017fcf
+step 13 #94f2dd3f0593f31d
+step 14 #0b63bb73032e9648
+step 15 #d789d06ca22a8e7d
+step 16 #144c184b1857fd37
+step 17 #f7ff80a29804cc06
+step 18 #f70a2ddb194cb25e
+step 19 #f3571a5edd14f62e
+step 20 #c3278c4a614dcad1
+step 21 #45ea1faf3b857f55
+step 22 #8ce071d4407445cf
+step 23 #3ea2b4fb87a52585
+step 24 #0351cdd44b8a0e68
+step 25 #18d487e431e5d947
+step 26 #4c5ef41357662509
+step 27 #afa2379dae32f9c4
+step 28 #766c2402193e1ecc
+step 29 #23430b884e0ecb00
+step 30 #0f705ebed8e3ebb9
+step 31 #60259388a0c9f400
+step 32 #e7bd47077d206003
+step 33 #690af2ad53ae2213
+step 34 #f170fa6bcacdade1
+step 35 #b327d5a54c668276
+step 36 #0be76a242212db69
+step 37 #0c31017f865a97c5
+step 38 #bfac1162e0c5c8d7
+step 39 #52672a37effe75bb
+state #d0b2c19a0587ef58
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #bb4cad9f227ba854
-step 1 #f1706983a8901248
-step 2 #3e116770ebe1ce70
-step 3 #2042d9292de04466
-step 4 #fc148c0f86e2e1db
-step 5 #30565afd4ae8bfc7
-step 6 #8d1359e8c5d91036
-step 7 #eb5e93ef85fa0422
-step 8 #afcb0233a4fce797
-step 9 #cfa7a949dcf2c645
-step 10 #b67546613e89d2aa
-step 11 #f5608fed4b283023
-step 12 #6f0c5de51a91f67e
-step 13 #e4340660516f8546
-step 14 #7d4a9c23eda201f6
-step 15 #e530bd3e47168964
-step 16 #435d46d72629a043
-step 17 #5be3e58c542ab1f8
-step 18 #18a486dff9993b1a
-step 19 #7931b2e18c36e26e
-step 20 #a81a4c5b66792e75
-step 21 #198f0d06e13f1c5e
-step 22 #604fd3cf3f8c14bd
-step 23 #5caeb6d4075c9699
-step 24 #ffffe64d4c342595
-step 25 #cb758f9dcb76fbe2
-step 26 #3c4f45d99aef3e4a
-step 27 #e5baf0205f97d9d2
-step 28 #fe2a72c712dbdb84
-step 29 #41cbcaae89163482
-step 30 #8e02fa4c57d7648b
-step 31 #2303345a008fcccc
-step 32 #8c2656cf005894b8
-step 33 #475aeec9fd09ae6d
-step 34 #3f99b9c5b945812c
-step 35 #1674bc87fc9c256a
-step 36 #5b3d10962ac5a4dd
-step 37 #af6540b001868b9d
-step 38 #4c3c08838b28f3dc
-step 39 #8627a89018b6db02
-step 40 #00416337dd8d687f
-step 41 #9896bd6d47dc0899
-step 42 #68a61ef4430787a0
-step 43 #3c5cb18548176826
-state #8000c7af48fb4d77
+create {"finished":false,"deadlock":false} #eff678ee08e8b294
+step 1 #930be08771e07179
+step 2 #9e83a7bf6acb09e6
+step 3 #d1330e3c1f9e2921
+step 4 #cbeca93621ae893b
+step 5 #58728cc0a0b1fdcb
+step 6 #8b76e14dde15e8a7
+step 7 #eb32194e2191f349
+step 8 #21a06a30dd23bbfe
+step 9 #53e465f86bfc71eb
+step 10 #3b0150bd4bf878db
+step 11 #9329b18c03bea1e4
+step 12 #3648b084b9cfae17
+step 13 #99a8378eeca861c3
+step 14 #aef0ff8fa2c6a812
+step 15 #47a7e793ea038ae7
+step 16 #7d34bfd6df17b80d
+step 17 #d43bba4503758b50
+step 18 #8bc948fc5b86e869
+step 19 #bc3f3dc137f7f569
+step 20 #737c47c494eff5bb
+step 21 #662ca0b3a0e12465
+step 22 #12fb3f71d051de9b
+step 23 #6ce227b702466012
+step 24 #04d2afa396d73890
+step 25 #7cd5459b0523d68e
+step 26 #ced81be7e954aa99
+step 27 #44cca04a33c4f5fb
+step 28 #7405625cafa17a6c
+step 29 #c74223c69b34beb6
+step 30 #6483f805f1a6806f
+step 31 #f4fd50a323bd02f2
+step 32 #9ce62242b7f13d7b
+step 33 #975cc509445ea8d2
+step 34 #7391492bbace2582
+step 35 #78c0726f331634d1
+step 36 #5bcd43c2e61d5c24
+step 37 #598bdc6630e136ce
+step 38 #ec68b76bdd027a8a
+step 39 #47210cdd8bb9f797
+step 40 #1c10e39f8e27f5b3
+step 41 #d3a0a70298839412
+step 42 #3ed4b4522cbc16aa
+step 43 #de87757d63204918
+state #24f7f205e7b8cc17
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #6b4d316f644d06a6
-step 1 ENTER W[1]: entra a M.esperar | BLOCKED W[2]: espera para entrar a M.esperar | BLOCKED W[3]: espera para entrar a M.esperar | BLOCKED W[4]: espera para entrar a M.esperar | BLOCKED W[5]: espera para entrar a M.esperar | BLOCKED W[6]: espera para entrar a M.esperar | BLOCKED W[7]: espera para entrar a M.esperar | BLOCKED W[8]: espera para entrar a M.esperar | BLOCKED W[9]: espera para entrar a M.esperar | BLOCKED W[10]: espera para entrar a M.esperar | BLOCKED S: espera para entrar a M.avanzar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #8157c3bc81b6a5b6
-step 2 WAIT W[1]: wait(c) - libera el monitor y se demora | ENTER W[2]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #594f0d166237c7d3
-step 3 WAIT W[2]: wait(c) - libera el monitor y se demora | ENTER W[10]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #bcbdc897076fbf75
-step 4 WAIT W[10]: wait(c) - libera el monitor y se demora | ENTER W[4]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #377673bd26bd6729
-step 5 RETURN W[4]: retorna de M.esperar, libera el monitor | ENTER W[6]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #a0897c21004220fa
-step 6 WAIT W[6]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | TERMINATED W[4]: termina | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #66eded31017acfc3
-step 7 SIGNAL S: signal(c) - despierta a W[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #44f069d26581abf0
-step 8 ASSIGN S: senales++ => 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #0a35ab70d4632320
-step 9 ASSIGN S: turno++ => 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #4e04ab44d7d268df
-step 10 SIGNAL_ALL S: signal_all(c) - despierta a 3 proceso(s) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #c7df6c0ae84418d3
-step 11 RETURN S: retorna de M.avanzar, libera el monitor | ENTER W[7]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #4c0735432c9d027e
-step 12 WAIT W[7]: wait(c) - libera el monitor y se demora | REENTER W[1]: reingresa a M | ASSIGN S: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #98bf14aa09293d0e
-step 13 BLOCKED S: espera para entrar a M.avanzar | RETURN W[1]: retorna de M.esperar, libera el monitor | ENTER W[3]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #a60d8230ca622155
-step 14 TERMINATED W[1]: termina | WAIT W[3]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #52151333bbec06c1
-step 15 SIGNAL S: signal(c) - despierta a W[7] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #9b895d4989b7b0b6
-step 16 ASSIGN S: senales++ => 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #398bf17b8ec22fe3
-step 17 ASSIGN S: turno++ => 2 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #e51f25beb1294b52
-step 18 SIGNAL_ALL S: signal_all(c) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #858757c2e98ec1a6
-step 19 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[7]: reingresa a M | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #d19cd78d02d672ff
-step 20 WAIT W[7]: wait(c) - libera el monitor y se demora | ENTER W[8]: entra a M.esperar | ASSIGN S: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #2457078667ac3a0b
-step 21 RETURN W[8]: retorna de M.esperar, libera el monitor | REENTER W[3]: reingresa a M | BLOCKED S: espera para entrar a M.avanzar | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #8e977118d725f207
-step 22 WAIT W[3]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | TERMINATED W[8]: termina | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #ea3122e9d5b92246
-step 23 SIGNAL S: signal(c) - despierta a W[7] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #a66c8c77a0f3a11b
-step 24 ASSIGN S: senales++ => 3 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #113a7993b266b5ac
-step 25 ASSIGN S: turno++ => 3 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #5b89915b0dda2db0
-step 26 SIGNAL_ALL S: signal_all(c) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #1c4c26b7fb0fbc15
-step 27 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[2]: reingresa a M | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #b0012bb2958d68ed
-step 28 RETURN W[2]: retorna de M.esperar, libera el monitor | REENTER W[3]: reingresa a M | ASSIGN S: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #be42b78083148b25
-step 29 RETURN W[3]: retorna de M.esperar, libera el monitor | REENTER W[7]: reingresa a M | BLOCKED S: espera para entrar a M.avanzar | TERMINATED W[2]: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #04f7f03db9592ca5
-step 30 RETURN W[7]: retorna de M.esperar, libera el monitor | ENTER S: entra a M.avanzar | TERMINATED W[3]: termina | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #0c18775666cb48e0
-step 31 SIGNAL S: signal(c) - sin efecto (cola vacía) | TERMINATED W[7]: termina | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #85ea5987dca4dc96
-step 32 ASSIGN S: senales++ => 4 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #c892b1a8801780b8
-step 33 ASSIGN S: turno++ => 4 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #06e852ae3fa02cf3
-step 34 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #2307fee8824ebc9b
-step 35 RETURN S: retorna de M.avanzar, libera el monitor | ENTER W[5]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #cf031285a188879b
-step 36 RETURN W[5]: retorna de M.esperar, libera el monitor | REENTER W[6]: reingresa a M | ASSIGN S: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #8935bc73225cacd6
-step 37 RETURN W[6]: retorna de M.esperar, libera el monitor | ENTER W[9]: entra a M.esperar | TERMINATED S: termina | TERMINATED W[5]: termina | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #c9018802abadfede
-step 38 RETURN W[9]: retorna de M.esperar, libera el monitor | REENTER W[10]: reingresa a M | TERMINATED W[6]: termina | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #88a7583fa3e492dc
-step 39 RETURN W[10]: retorna de M.esperar, libera el monitor | TERMINATED W[9]: termina | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #d97b1eec9915d5db
-step 40 TERMINATED W[10]: termina | {"finished":true,"deadlock":false,"instant":40,"waiting":false} #e4d9eb36d55820c6
-state #32ccfe4475692eb4
+create {"finished":false,"deadlock":false} #4baaf81212bb5530
+step 1 ENTER W[1]: entra a M.esperar | BLOCKED W[2]: espera para entrar a M.esperar | BLOCKED W[3]: espera para entrar a M.esperar | BLOCKED W[4]: espera para entrar a M.esperar | BLOCKED W[5]: espera para entrar a M.esperar | BLOCKED W[6]: espera para entrar a M.esperar | BLOCKED W[7]: espera para entrar a M.esperar | BLOCKED W[8]: espera para entrar a M.esperar | BLOCKED W[9]: espera para entrar a M.esperar | BLOCKED W[10]: espera para entrar a M.esperar | BLOCKED S: espera para entrar a M.avanzar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #2e187b4ec71fa55f
+step 2 WAIT W[1]: wait(c) - libera el monitor y se demora | ENTER W[2]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #aea3245844c6afe7
+step 3 WAIT W[2]: wait(c) - libera el monitor y se demora | ENTER W[10]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #2420d0731fb2c0a3
+step 4 WAIT W[10]: wait(c) - libera el monitor y se demora | ENTER W[4]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #3d071c3beaf475fc
+step 5 RETURN W[4]: retorna de M.esperar, libera el monitor | ENTER W[6]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #6457fcd7e5678aea
+step 6 WAIT W[6]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | TERMINATED W[4]: termina | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #171f894a3d05e584
+step 7 SIGNAL S: signal(c) - despierta a W[1] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #0cccdfcbe906d85b
+step 8 ASSIGN S: senales++ => 1 | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #2ee96a569e288b90
+step 9 ASSIGN S: turno++ => 1 | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #a46540ee261a796b
+step 10 SIGNAL_ALL S: signal_all(c) - despierta a 3 proceso(s) | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #9479f51afa0f4c31
+step 11 RETURN S: retorna de M.avanzar, libera el monitor | ENTER W[7]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #bc8504737c461282
+step 12 WAIT W[7]: wait(c) - libera el monitor y se demora | REENTER W[1]: reingresa a M | ASSIGN S: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #f9dd689dc9dc2d52
+step 13 BLOCKED S: espera para entrar a M.avanzar | RETURN W[1]: retorna de M.esperar, libera el monitor | ENTER W[3]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #8d6e096c2d675f99
+step 14 TERMINATED W[1]: termina | WAIT W[3]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #24b569926e2f0834
+step 15 SIGNAL S: signal(c) - despierta a W[7] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #3adadb1eea07cb35
+step 16 ASSIGN S: senales++ => 2 | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #c9199c16a7cc3fe0
+step 17 ASSIGN S: turno++ => 2 | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #406b1eaa62d4adfe
+step 18 SIGNAL_ALL S: signal_all(c) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #c64f4939c040da44
+step 19 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[7]: reingresa a M | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #2bb30c90a6a0354b
+step 20 WAIT W[7]: wait(c) - libera el monitor y se demora | ENTER W[8]: entra a M.esperar | ASSIGN S: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #fe294ceb8a856c64
+step 21 RETURN W[8]: retorna de M.esperar, libera el monitor | REENTER W[3]: reingresa a M | BLOCKED S: espera para entrar a M.avanzar | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #c55a768fd51a8bf3
+step 22 WAIT W[3]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | TERMINATED W[8]: termina | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #8b4f79489f60d27a
+step 23 SIGNAL S: signal(c) - despierta a W[7] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #993972c154a715db
+step 24 ASSIGN S: senales++ => 3 | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #b9188af957438de6
+step 25 ASSIGN S: turno++ => 3 | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #9928d8bb828c317c
+step 26 SIGNAL_ALL S: signal_all(c) - despierta a 1 proceso(s) | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #f39f716eaf3a9fc4
+step 27 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[2]: reingresa a M | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #d49c25c45803dc64
+step 28 RETURN W[2]: retorna de M.esperar, libera el monitor | REENTER W[3]: reingresa a M | ASSIGN S: for#1++ => 4 | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #31aa11d611242029
+step 29 RETURN W[3]: retorna de M.esperar, libera el monitor | REENTER W[7]: reingresa a M | BLOCKED S: espera para entrar a M.avanzar | TERMINATED W[2]: termina | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #5bff50026d8a5165
+step 30 RETURN W[7]: retorna de M.esperar, libera el monitor | ENTER S: entra a M.avanzar | TERMINATED W[3]: termina | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #6265bf0047476d77
+step 31 SIGNAL S: signal(c) - sin efecto (cola vacía) | TERMINATED W[7]: termina | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #6acd57ae25f0099a
+step 32 ASSIGN S: senales++ => 4 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #b682789b926c2288
+step 33 ASSIGN S: turno++ => 4 | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #652b69000d86b55f
+step 34 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #b3d8eade8a2b58d2
+step 35 RETURN S: retorna de M.avanzar, libera el monitor | ENTER W[5]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #c32c7ceb843803cf
+step 36 RETURN W[5]: retorna de M.esperar, libera el monitor | REENTER W[6]: reingresa a M | ASSIGN S: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #7a4f5d749830256a
+step 37 RETURN W[6]: retorna de M.esperar, libera el monitor | ENTER W[9]: entra a M.esperar | TERMINATED S: termina | TERMINATED W[5]: termina | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #543627a3c71e4c18
+step 38 RETURN W[9]: retorna de M.esperar, libera el monitor | REENTER W[10]: reingresa a M | TERMINATED W[6]: termina | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #5f75fc865fd4162c
+step 39 RETURN W[10]: retorna de M.esperar, libera el monitor | TERMINATED W[9]: termina | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #251def84977193ed
+step 40 TERMINATED W[10]: termina | {"finished":true,"deadlock":false,"instant":40,"waiting":false} #fc261ffef7da4d4f
+state #23f4ce1631f550f1
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #0e88a5cb7fe3370c
-step 1 #8157c3bc81b6a5b6
-step 2 #ffe25733136f441f
-step 3 #6974d56fecb59566
-step 4 #c3e2ca0e69050547
-step 5 #195546024ca652d5
-step 6 #66ca94163a55788c
-step 7 #f034161f3c8ec1e2
-step 8 #9edf3241270920ae
-step 9 #55dad2240e5cc481
-step 10 #128ca2ad7df3c0a1
-step 11 #c55d8bde3cde7765
-step 12 #2dd6b41c37e4ee66
-step 13 #6d0b73a9ffb7958b
-step 14 #989a948078f60f78
-step 15 #dbe4d833d3bd5c95
-step 16 #5c26673ef21b58bb
-step 17 #792c48dbfaf7adc2
-step 18 #3e80aaf8d5a381c6
-step 19 #8c4e946843e02304
-step 20 #9fbb9cef76789746
-step 21 #9447ce818ad62a92
-step 22 #a65cded5977c2075
-step 23 #ca655395be5f335f
-step 24 #515fc34d1e8baa46
-step 25 #fa93b8c9f4f901cb
-step 26 #74ce3ac37e00d381
-step 27 #d6d5d2801028f202
-step 28 #b47cf6b2781106c1
-step 29 #3496081fb943a11a
-step 30 #91e62866bde2588c
-step 31 #77b84cd9409aa4d4
-step 32 #2f3ee46d3ab17b7a
-step 33 #d4b8f9d636e541f2
-step 34 #563869ef5d92ef41
-step 35 #2e8118b3f461bb04
-step 36 #c143a554b0f18679
-step 37 #2112dafe46a22f1c
-step 38 #93a509886d0fb2f4
-step 39 #5a6a70e8afbd474c
-step 40 #cd104cbf37ef5296
-step 41 #690bafe079a6ddff
-step 42 #a65415f6b707ee2c
-state #287a7a0122f9fba2
+create {"finished":false,"deadlock":false} #b111b8c46106ed6b
+step 1 #2e187b4ec71fa55f
+step 2 #d1a5dd2d5533e5b4
+step 3 #fe38414398ac2260
+step 4 #c13e2a88d9bf277c
+step 5 #93444f195341ffff
+step 6 #9788763899216026
+step 7 #ee251919e07c0e20
+step 8 #6716cba480b18da7
+step 9 #8ecc756e7e7e74fb
+step 10 #fe4959b4745af47e
+step 11 #25f357ce67e12430
+step 12 #5088e5c336c4b8e3
+step 13 #d3cad02f20a82a18
+step 14 #e88014374c89e8ac
+step 15 #3a7274e086b062ab
+step 16 #7c25b41d4512d989
+step 17 #33396edabf662882
+step 18 #3389ad088425cd28
+step 19 #1692f75d84c1dd94
+step 20 #bb7d97b6244fb887
+step 21 #a6e942270eef813a
+step 22 #d03faa0a9cc1a41a
+step 23 #5ea4b0a53d7eaa86
+step 24 #5285e7e0611f35b8
+step 25 #9a6ca6bf8450e62f
+step 26 #cb3f486cb7047160
+step 27 #738aaeed37b02657
+step 28 #961f2e58d9ce8fc6
+step 29 #edaecae420fd89ce
+step 30 #bf587b5e4554cb1a
+step 31 #52402d94f78e187e
+step 32 #364b26ee9b5dfc6d
+step 33 #8cbf103ef2724caa
+step 34 #ca22a50249ecdeb6
+step 35 #8ddcad4da734f729
+step 36 #e104c6d47dc74f00
+step 37 #2003c1115e71f514
+step 38 #e29112fa79e38367
+step 39 #59cb9f2638040405
+step 40 #0d84943052f6865a
+step 41 #32294349a9a075f1
+step 42 #aeece024fd614d22
+state #4a412b82b4e8246e
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #bb4cad9f227ba854
-step 1 #8157c3bc81b6a5b6
-step 2 #239347344f6ce8af
-step 3 #91541fdd0076b25f
-step 4 #0c3c8fa42ec69460
-step 5 #1ac9a6710871dc71
-step 6 #76e27610143a8805
-step 7 #c4ea30bad3ecd50e
-step 8 #5fa5b8634135787e
-step 9 #cf4ea1d54f92fd31
-step 10 #2e28f63346835e3a
-step 11 #b4fc55eb1f7284d6
-step 12 #dfe7ff2f93f5bcf9
-step 13 #f49b07e549f04977
-step 14 #74ea74cbaf1a128e
-step 15 #a4b2eefedeac31f5
-step 16 #9c528cc8cb0b9c74
-step 17 #6de86dc5b148d480
-step 18 #c93a26cd82ecfea1
-step 19 #ff3951d59cb6acd8
-step 20 #6ff06ea4810a63aa
-step 21 #a7aa5a4b3d93d58e
-step 22 #c400d180caec0ab3
-step 23 #f3255deb2200053d
-step 24 #6f3b9359817268e5
-step 25 #667d11e752d1e680
-step 26 #c364d81fa28f239c
-step 27 #a9cf231cb4f93a2e
-step 28 #e4839a8829d31740
-step 29 #fa3c1363cf456b77
-step 30 #fef7f69a34a71372
-step 31 #c4584c4da2af7583
-step 32 #b3384f784ba7e7ed
-step 33 #95268bfd1474b8af
-step 34 #d2a6f756ea13ee04
-step 35 #4d33b8e1933e38ce
-step 36 #35d39c31633b99d8
-step 37 #a154791f4430a765
-step 38 #ec6246710fabc379
-state #be4bd49bd52496c9
+create {"finished":false,"deadlock":false} #eff678ee08e8b294
+step 1 #2e187b4ec71fa55f
+step 2 #f008971bdc6e066d
+step 3 #e9f0b82bf75bf4c1
+step 4 #06a7a336c745b107
+step 5 #01fee67a7dbea5fe
+step 6 #5882d1d6ea3fcd73
+step 7 #e1ca5f62125d9fd7
+step 8 #186f10964be1842d
+step 9 #cfe2f769f45c3fc8
+step 10 #1a8684a7a72d53e3
+step 11 #222d79d676d71a49
+step 12 #63a9cb95de2758ce
+step 13 #a274fe3560bf8734
+step 14 #8090ef49481630ff
+step 15 #6944cbdcd5a458b7
+step 16 #22ab2dd899345419
+step 17 #68802086420e238a
+step 18 #2cd466c387121078
+step 19 #f978b213be70ab16
+step 20 #bd2d6754951894f2
+step 21 #1f46cc8ed2506bfb
+step 22 #fa253e3e21dabbc7
+step 23 #8e7854ebcb2391ed
+step 24 #47a6017f6b3b9272
+step 25 #c0537bcb3d5cf5d3
+step 26 #368c1f77a59b8fd9
+step 27 #d9c4813be5cab0ee
+step 28 #cf8aa6d09c802d56
+step 29 #267ea56f0613a878
+step 30 #fb7e55cf233d2e1a
+step 31 #40732b584eff975c
+step 32 #99a5df106190ed4f
+step 33 #8fd7b949ac9b9748
+step 34 #8760239778400a49
+step 35 #d5b72a88d094ebdc
+step 36 #9398496bdccb1bc5
+step 37 #5aa4b37233551b81
+step 38 #a6381e444d34a71c
+state #f9c505629682110e
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #6b4d316f644d06a6
-step 1 ENTER W[2]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #33a8ad3b82609128
-step 2 BLOCKED W[3]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #ba986ed0145dbc32
-step 3 BLOCKED W[4]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #d14d94b039244994
-step 4 BLOCKED W[1]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #c16901e9e97df0bd
-step 5 WAIT W[2]: wait(c) - libera el monitor y se demora | ENTER W[3]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #d414b6e3665ca8ec
-step 6 WAIT W[3]: wait(c) - libera el monitor y se demora | ENTER W[1]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #5c3d678772ff1c5d
-step 7 BLOCKED W[8]: espera para entrar a M.esperar | BLOCKED S: espera para entrar a M.avanzar | WAIT W[1]: wait(c) - libera el monitor y se demora | ENTER W[4]: entra a M.esperar | BLOCKED W[10]: espera para entrar a M.esperar | BLOCKED W[7]: espera para entrar a M.esperar | BLOCKED W[6]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #8a48fc66055fd183
-step 8 BLOCKED W[5]: espera para entrar a M.esperar | BLOCKED W[9]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #1153c87c7d277e42
-step 9 RETURN W[4]: retorna de M.esperar, libera el monitor | ENTER W[10]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #3c0a0586ceb0e31d
-step 10 TERMINATED W[4]: termina | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #970c1536b8c5b501
-step 11 WAIT W[10]: wait(c) - libera el monitor y se demora | ENTER W[9]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #d4080447dc49c3af
-step 12 WAIT W[9]: wait(c) - libera el monitor y se demora | ENTER W[8]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #332e7dc590589357
-step 13 RETURN W[8]: retorna de M.esperar, libera el monitor | ENTER W[7]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #0a9b6949fd931038
-step 14 WAIT W[7]: wait(c) - libera el monitor y se demora | ENTER W[5]: entra a M.esperar | TERMINATED W[8]: termina | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #f76bb3590d01d8cc
-step 15 WAIT W[5]: wait(c) - libera el monitor y se demora | ENTER W[6]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #8c0063570c326c02
-step 16 WAIT W[6]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #750700131f176829
-step 17 SIGNAL S: signal(c) - despierta a W[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #aadb3497d00df408
-step 18 ASSIGN S: senales++ => 1 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #45906f35fcdf8caa
-step 19 ASSIGN S: turno++ => 1 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #4edbe3c4030568ad
-step 20 SIGNAL_ALL S: signal_all(c) - despierta a 7 proceso(s) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #a0286d88b5c44563
-step 21 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[7]: reingresa a M | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #f5c6d382438fc680
-step 22 WAIT W[7]: wait(c) - libera el monitor y se demora | REENTER W[2]: reingresa a M | ASSIGN S: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #ec7a942733e8f1f6
-step 23 BLOCKED S: espera para entrar a M.avanzar | WAIT W[2]: wait(c) - libera el monitor y se demora | REENTER W[5]: reingresa a M | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #59ddad4044805394
-step 24 RETURN W[5]: retorna de M.esperar, libera el monitor | REENTER W[6]: reingresa a M | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #29af3703c506b7b2
-step 25 TERMINATED W[5]: termina | WAIT W[6]: wait(c) - libera el monitor y se demora | REENTER W[10]: reingresa a M | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #c86c6a9ff3690b9d
-step 26 WAIT W[10]: wait(c) - libera el monitor y se demora | REENTER W[9]: reingresa a M | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #462e5425adcc1ff2
-step 27 RETURN W[9]: retorna de M.esperar, libera el monitor | REENTER W[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #353bd666fe9b6d4e
-step 28 TERMINATED W[9]: termina | WAIT W[3]: wait(c) - libera el monitor y se demora | REENTER W[1]: reingresa a M | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #0a4798c27248f21a
-step 29 RETURN W[1]: retorna de M.esperar, libera el monitor | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #ec10fb7bd48f8298
-step 30 SIGNAL S: signal(c) - despierta a W[7] (compite por el monitor) | TERMINATED W[1]: termina | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #f451c6a7982292d5
-step 31 ASSIGN S: senales++ => 2 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #b6bd9ff7365d7f63
-step 32 ASSIGN S: turno++ => 2 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #f8d3edc95d6f7c11
-step 33 SIGNAL_ALL S: signal_all(c) - despierta a 4 proceso(s) | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #63eedf10b17a5421
-step 34 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[6]: reingresa a M | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #0505ba7669f4209d
-step 35 RETURN W[6]: retorna de M.esperar, libera el monitor | REENTER W[10]: reingresa a M | ASSIGN S: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #6ee9a648d9d5d322
-step 36 BLOCKED S: espera para entrar a M.avanzar | RETURN W[10]: retorna de M.esperar, libera el monitor | REENTER W[2]: reingresa a M | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #51c2c9b4f9e8900a
-step 37 RETURN W[2]: retorna de M.esperar, libera el monitor | REENTER W[7]: reingresa a M | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #c95209c645c10457
-step 38 TERMINATED W[6]: termina | WAIT W[7]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | TERMINATED W[10]: termina | TERMINATED W[2]: termina | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #eae4ac60e37f9dac
-step 39 SIGNAL S: signal(c) - despierta a W[7] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #83df1991e186f827
-step 40 ASSIGN S: senales++ => 3 | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #9c4aca5d864be1a0
-step 41 ASSIGN S: turno++ => 3 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #4bd6c6029238ab62
-step 42 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #ef6d74859bc85f82
-step 43 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[7]: reingresa a M | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #89655a3981057b62
-step 44 ASSIGN S: for#1++ => 4 | RETURN W[7]: retorna de M.esperar, libera el monitor | REENTER W[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #73b753b9ca572d8a
-step 45 TERMINATED W[7]: termina | RETURN W[3]: retorna de M.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #714913604fa88546
-step 46 TERMINATED W[3]: termina | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #5dcc1903bab1200d
-step 47 ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #8c3ccfd662910748
-step 48 SIGNAL S: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #cac6ddba7a4ab54e
-step 49 ASSIGN S: senales++ => 4 | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #4510fefd18adf558
-step 50 ASSIGN S: turno++ => 4 | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #eb510f4aef1836f8
-step 51 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #d61cf366e22172e5
-step 52 RETURN S: retorna de M.avanzar, libera el monitor | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #9cbc8f5e3cb46996
-step 53 ASSIGN S: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #85b9e01408122d0e
-step 54 TERMINATED S: termina | {"finished":true,"deadlock":false,"instant":54,"waiting":false} #3e75b4a228ffd1f9
-state #0e05764e30a82ff6
+create {"finished":false,"deadlock":false} #4baaf81212bb5530
+step 1 ENTER W[2]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #d17dec9b71982051
+step 2 BLOCKED W[3]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #6609277b016ed87a
+step 3 BLOCKED W[4]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #a185a434f61a2eac
+step 4 BLOCKED W[1]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #75a78f7f9c8096f1
+step 5 WAIT W[2]: wait(c) - libera el monitor y se demora | ENTER W[3]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #748915d7a7389ad4
+step 6 WAIT W[3]: wait(c) - libera el monitor y se demora | ENTER W[1]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":6,"waiting":false} #763496febb808672
+step 7 BLOCKED W[8]: espera para entrar a M.esperar | BLOCKED S: espera para entrar a M.avanzar | WAIT W[1]: wait(c) - libera el monitor y se demora | ENTER W[4]: entra a M.esperar | BLOCKED W[10]: espera para entrar a M.esperar | BLOCKED W[7]: espera para entrar a M.esperar | BLOCKED W[6]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":7,"waiting":false} #78cec39dfef2f684
+step 8 BLOCKED W[5]: espera para entrar a M.esperar | BLOCKED W[9]: espera para entrar a M.esperar | {"finished":false,"deadlock":false,"instant":8,"waiting":false} #b796528673d8b297
+step 9 RETURN W[4]: retorna de M.esperar, libera el monitor | ENTER W[10]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":9,"waiting":false} #6b974fd67d221762
+step 10 TERMINATED W[4]: termina | {"finished":false,"deadlock":false,"instant":10,"waiting":false} #3e7f1310c1361af9
+step 11 WAIT W[10]: wait(c) - libera el monitor y se demora | ENTER W[9]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":11,"waiting":false} #3bc5550eab8297af
+step 12 WAIT W[9]: wait(c) - libera el monitor y se demora | ENTER W[8]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":12,"waiting":false} #33237b31110a026a
+step 13 RETURN W[8]: retorna de M.esperar, libera el monitor | ENTER W[7]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":13,"waiting":false} #75735c295c925d4a
+step 14 WAIT W[7]: wait(c) - libera el monitor y se demora | ENTER W[5]: entra a M.esperar | TERMINATED W[8]: termina | {"finished":false,"deadlock":false,"instant":14,"waiting":false} #a4f7a15798d132f3
+step 15 WAIT W[5]: wait(c) - libera el monitor y se demora | ENTER W[6]: entra a M.esperar | {"finished":false,"deadlock":false,"instant":15,"waiting":false} #15a86c6f4eca6369
+step 16 WAIT W[6]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":16,"waiting":false} #f435cba248702145
+step 17 SIGNAL S: signal(c) - despierta a W[2] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":17,"waiting":false} #fcda2f4c896ac219
+step 18 ASSIGN S: senales++ => 1 | {"finished":false,"deadlock":false,"instant":18,"waiting":false} #56f8d677ab8845ef
+step 19 ASSIGN S: turno++ => 1 | {"finished":false,"deadlock":false,"instant":19,"waiting":false} #b826895e480ca9b0
+step 20 SIGNAL_ALL S: signal_all(c) - despierta a 7 proceso(s) | {"finished":false,"deadlock":false,"instant":20,"waiting":false} #d628f3a47f3c04bf
+step 21 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[7]: reingresa a M | {"finished":false,"deadlock":false,"instant":21,"waiting":false} #8e610631df4c65f4
+step 22 WAIT W[7]: wait(c) - libera el monitor y se demora | REENTER W[2]: reingresa a M | ASSIGN S: for#1++ => 2 | {"finished":false,"deadlock":false,"instant":22,"waiting":false} #d66585c8b1377dc0
+step 23 BLOCKED S: espera para entrar a M.avanzar | WAIT W[2]: wait(c) - libera el monitor y se demora | REENTER W[5]: reingresa a M | {"finished":false,"deadlock":false,"instant":23,"waiting":false} #9b8ffa6a809ca1d8
+step 24 RETURN W[5]: retorna de M.esperar, libera el monitor | REENTER W[6]: reingresa a M | {"finished":false,"deadlock":false,"instant":24,"waiting":false} #a902266fd2d10787
+step 25 TERMINATED W[5]: termina | WAIT W[6]: wait(c) - libera el monitor y se demora | REENTER W[10]: reingresa a M | {"finished":false,"deadlock":false,"instant":25,"waiting":false} #4f13c594cfdd1a6e
+step 26 WAIT W[10]: wait(c) - libera el monitor y se demora | REENTER W[9]: reingresa a M | {"finished":false,"deadlock":false,"instant":26,"waiting":false} #21cb9dec4aa6cb69
+step 27 RETURN W[9]: retorna de M.esperar, libera el monitor | REENTER W[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":27,"waiting":false} #bf21d15596f0b2e2
+step 28 TERMINATED W[9]: termina | WAIT W[3]: wait(c) - libera el monitor y se demora | REENTER W[1]: reingresa a M | {"finished":false,"deadlock":false,"instant":28,"waiting":false} #6380eecabda0a714
+step 29 RETURN W[1]: retorna de M.esperar, libera el monitor | ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":29,"waiting":false} #8318bc0d586614b1
+step 30 SIGNAL S: signal(c) - despierta a W[7] (compite por el monitor) | TERMINATED W[1]: termina | {"finished":false,"deadlock":false,"instant":30,"waiting":false} #fb5b18341e7862d6
+step 31 ASSIGN S: senales++ => 2 | {"finished":false,"deadlock":false,"instant":31,"waiting":false} #6605262ceea3da91
+step 32 ASSIGN S: turno++ => 2 | {"finished":false,"deadlock":false,"instant":32,"waiting":false} #fad55e57e1e45677
+step 33 SIGNAL_ALL S: signal_all(c) - despierta a 4 proceso(s) | {"finished":false,"deadlock":false,"instant":33,"waiting":false} #598f163ee128354f
+step 34 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[6]: reingresa a M | {"finished":false,"deadlock":false,"instant":34,"waiting":false} #b76524719988e4bd
+step 35 RETURN W[6]: retorna de M.esperar, libera el monitor | REENTER W[10]: reingresa a M | ASSIGN S: for#1++ => 3 | {"finished":false,"deadlock":false,"instant":35,"waiting":false} #a527dd981792b33e
+step 36 BLOCKED S: espera para entrar a M.avanzar | RETURN W[10]: retorna de M.esperar, libera el monitor | REENTER W[2]: reingresa a M | {"finished":false,"deadlock":false,"instant":36,"waiting":false} #51a3413dc65648ec
+step 37 RETURN W[2]: retorna de M.esperar, libera el monitor | REENTER W[7]: reingresa a M | {"finished":false,"deadlock":false,"instant":37,"waiting":false} #1794f22a96601942
+step 38 TERMINATED W[6]: termina | WAIT W[7]: wait(c) - libera el monitor y se demora | ENTER S: entra a M.avanzar | TERMINATED W[10]: termina | TERMINATED W[2]: termina | {"finished":false,"deadlock":false,"instant":38,"waiting":false} #f3d8421f33302020
+step 39 SIGNAL S: signal(c) - despierta a W[7] (compite por el monitor) | {"finished":false,"deadlock":false,"instant":39,"waiting":false} #74e778701681c146
+step 40 ASSIGN S: senales++ => 3 | {"finished":false,"deadlock":false,"instant":40,"waiting":false} #1a369ddc33c251d3
+step 41 ASSIGN S: turno++ => 3 | {"finished":false,"deadlock":false,"instant":41,"waiting":false} #7412fefa2d4e89b5
+step 42 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":42,"waiting":false} #08aa16186928f8da
+step 43 RETURN S: retorna de M.avanzar, libera el monitor | REENTER W[7]: reingresa a M | {"finished":false,"deadlock":false,"instant":43,"waiting":false} #379f4d3f45b83c5c
+step 44 ASSIGN S: for#1++ => 4 | RETURN W[7]: retorna de M.esperar, libera el monitor | REENTER W[3]: reingresa a M | {"finished":false,"deadlock":false,"instant":44,"waiting":false} #ce95e3cbacda71b5
+step 45 TERMINATED W[7]: termina | RETURN W[3]: retorna de M.esperar, libera el monitor | {"finished":false,"deadlock":false,"instant":45,"waiting":false} #0053c0ac3cfafb3d
+step 46 TERMINATED W[3]: termina | {"finished":false,"deadlock":false,"instant":46,"waiting":false} #22a7b12fb48faf5e
+step 47 ENTER S: entra a M.avanzar | {"finished":false,"deadlock":false,"instant":47,"waiting":false} #b0c1717a65ddaa89
+step 48 SIGNAL S: signal(c) - sin efecto (cola vacía) | {"finished":false,"deadlock":false,"instant":48,"waiting":false} #73408b2219468a6a
+step 49 ASSIGN S: senales++ => 4 | {"finished":false,"deadlock":false,"instant":49,"waiting":false} #0de6fe40f014ec52
+step 50 ASSIGN S: turno++ => 4 | {"finished":false,"deadlock":false,"instant":50,"waiting":false} #82adae8cc8a19485
+step 51 SIGNAL_ALL S: signal_all(c) - despierta a 0 proceso(s) | {"finished":false,"deadlock":false,"instant":51,"waiting":false} #bb1f171f997414ad
+step 52 RETURN S: retorna de M.avanzar, libera el monitor | {"finished":false,"deadlock":false,"instant":52,"waiting":false} #b7aeb653342b777e
+step 53 ASSIGN S: for#1++ => 5 | {"finished":false,"deadlock":false,"instant":53,"waiting":false} #9d83e5607887e310
+step 54 TERMINATED S: termina | {"finished":true,"deadlock":false,"instant":54,"waiting":false} #97e7de5fac2914f7
+state #7d06443c2e3dcd0f

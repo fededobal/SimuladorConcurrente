@@ -1,62 +1,62 @@
 ## RANDOM seed=0
-create {"finished":false,"deadlock":false} #3b99fc749e14385a
-step 1 ENTER P: entra a A.f | BLOCKED Q: espera para entrar a A.h | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #e1124406e82bf595
-step 2 ENTER P: entra a B.g | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #2a3d334a916b99e8
-step 3 ERROR P: error de ejecución - P ya está dentro de A y no puede volver a llamarlo desde otro monitor | RELEASE P: libera A al terminar con error | ENTER Q: entra a A.h | RELEASE P: libera B al terminar con error | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #a3cdbe589069ff19
-step 4 SKIP Q: skip | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #666eb5452b06ec75
-step 5 RETURN Q: retorna de A.h, libera el monitor | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #d787f57022dec07d
-step 6 TERMINATED Q: termina | {"finished":true,"deadlock":false,"instant":6,"waiting":false} #fbcfabb0ca2ec012
-state #3bf54ec10a511141
+create {"finished":false,"deadlock":false} #0d93f2359aee588a
+step 1 ENTER P: entra a A.f | BLOCKED Q: espera para entrar a A.h | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #3b0c486ac3ec6d64
+step 2 ENTER P: entra a B.g | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #1655ced41abcc42f
+step 3 ERROR P: error de ejecución - P ya está dentro de A y no puede volver a llamarlo desde otro monitor | RELEASE P: libera A al terminar con error | ENTER Q: entra a A.h | RELEASE P: libera B al terminar con error | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #9fb6c8c3716beebc
+step 4 SKIP Q: skip | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #70593278f5934a40
+step 5 RETURN Q: retorna de A.h, libera el monitor | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #8eee866ab0e85fcf
+step 6 TERMINATED Q: termina | {"finished":true,"deadlock":false,"instant":6,"waiting":false} #49ce7d428855fb90
+state #8ce4bcd80c22d1d9
 ## RANDOM seed=1
-create {"finished":false,"deadlock":false} #bb50e73490355fe5
-step 1 #aa22d88721ae7ac2
-step 2 #2ff6065547f6b73a
-step 3 #9d229a01ab3fd74e
-step 4 #41f212a1b84cf934
-step 5 #ca6636db323cb171
-state #16978f476e4bd641
+create {"finished":false,"deadlock":false} #fc9eb2a8d426b400
+step 1 #eaf3f7b0bb528170
+step 2 #622a538eececa760
+step 3 #145a63421115e407
+step 4 #f926e9585bfe36e8
+step 5 #68f9906ddc61eac8
+state #5332243579daf423
 ## RANDOM seed=2
-create {"finished":false,"deadlock":false} #2002355716958aa8
-step 1 #e1124406e82bf595
-step 2 #2a3d334a916b99e8
-step 3 #a3cdbe589069ff19
-step 4 #666eb5452b06ec75
-step 5 #d787f57022dec07d
-step 6 #fbcfabb0ca2ec012
-state #3bf54ec10a511141
+create {"finished":false,"deadlock":false} #0fd85e48d16ec860
+step 1 #3b0c486ac3ec6d64
+step 2 #1655ced41abcc42f
+step 3 #9fb6c8c3716beebc
+step 4 #70593278f5934a40
+step 5 #8eee866ab0e85fcf
+step 6 #49ce7d428855fb90
+state #8ce4bcd80c22d1d9
 ## ROUND_ROBIN seed=0
-create {"finished":false,"deadlock":false} #3b99fc749e14385a
-step 1 ENTER P: entra a A.f | BLOCKED Q: espera para entrar a A.h | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #e1124406e82bf595
-step 2 ENTER P: entra a B.g | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #2a3d334a916b99e8
-step 3 ERROR P: error de ejecución - P ya está dentro de A y no puede volver a llamarlo desde otro monitor | RELEASE P: libera A al terminar con error | ENTER Q: entra a A.h | RELEASE P: libera B al terminar con error | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #a3cdbe589069ff19
-step 4 SKIP Q: skip | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #666eb5452b06ec75
-step 5 RETURN Q: retorna de A.h, libera el monitor | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #d787f57022dec07d
-step 6 TERMINATED Q: termina | {"finished":true,"deadlock":false,"instant":6,"waiting":false} #fbcfabb0ca2ec012
-state #3bf54ec10a511141
+create {"finished":false,"deadlock":false} #0d93f2359aee588a
+step 1 ENTER P: entra a A.f | BLOCKED Q: espera para entrar a A.h | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #3b0c486ac3ec6d64
+step 2 ENTER P: entra a B.g | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #1655ced41abcc42f
+step 3 ERROR P: error de ejecución - P ya está dentro de A y no puede volver a llamarlo desde otro monitor | RELEASE P: libera A al terminar con error | ENTER Q: entra a A.h | RELEASE P: libera B al terminar con error | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #9fb6c8c3716beebc
+step 4 SKIP Q: skip | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #70593278f5934a40
+step 5 RETURN Q: retorna de A.h, libera el monitor | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #8eee866ab0e85fcf
+step 6 TERMINATED Q: termina | {"finished":true,"deadlock":false,"instant":6,"waiting":false} #49ce7d428855fb90
+state #8ce4bcd80c22d1d9
 ## ROUND_ROBIN seed=1
-create {"finished":false,"deadlock":false} #bb50e73490355fe5
-step 1 #e1124406e82bf595
-step 2 #2a3d334a916b99e8
-step 3 #a3cdbe589069ff19
-step 4 #666eb5452b06ec75
-step 5 #d787f57022dec07d
-step 6 #fbcfabb0ca2ec012
-state #3bf54ec10a511141
+create {"finished":false,"deadlock":false} #fc9eb2a8d426b400
+step 1 #3b0c486ac3ec6d64
+step 2 #1655ced41abcc42f
+step 3 #9fb6c8c3716beebc
+step 4 #70593278f5934a40
+step 5 #8eee866ab0e85fcf
+step 6 #49ce7d428855fb90
+state #8ce4bcd80c22d1d9
 ## ROUND_ROBIN seed=2
-create {"finished":false,"deadlock":false} #2002355716958aa8
-step 1 #e1124406e82bf595
-step 2 #2a3d334a916b99e8
-step 3 #a3cdbe589069ff19
-step 4 #666eb5452b06ec75
-step 5 #d787f57022dec07d
-step 6 #fbcfabb0ca2ec012
-state #3bf54ec10a511141
+create {"finished":false,"deadlock":false} #0fd85e48d16ec860
+step 1 #3b0c486ac3ec6d64
+step 2 #1655ced41abcc42f
+step 3 #9fb6c8c3716beebc
+step 4 #70593278f5934a40
+step 5 #8eee866ab0e85fcf
+step 6 #49ce7d428855fb90
+state #8ce4bcd80c22d1d9
 ## step by step, RANDOM seed=0
-create {"finished":false,"deadlock":false} #3b99fc749e14385a
-step 1 ENTER Q: entra a A.h | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #aa22d88721ae7ac2
-step 2 BLOCKED P: espera para entrar a A.f | SKIP Q: skip | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #477c5854ed71012c
-step 3 RETURN Q: retorna de A.h, libera el monitor | ENTER P: entra a A.f | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #9d229a01ab3fd74e
-step 4 ENTER P: entra a B.g | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #02ccb6dde2ac165c
-step 5 TERMINATED Q: termina | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #468f7583de173303
-step 6 ERROR P: error de ejecución - P ya está dentro de A y no puede volver a llamarlo desde otro monitor | RELEASE P: libera A al terminar con error | RELEASE P: libera B al terminar con error | {"finished":true,"deadlock":false,"instant":6,"waiting":false} #74304b5ebb7ffde7
-state #3ebac6db986cc721
+create {"finished":false,"deadlock":false} #0d93f2359aee588a
+step 1 ENTER Q: entra a A.h | {"finished":false,"deadlock":false,"instant":1,"waiting":false} #eaf3f7b0bb528170
+step 2 BLOCKED P: espera para entrar a A.f | SKIP Q: skip | {"finished":false,"deadlock":false,"instant":2,"waiting":false} #ec327e1117e91ceb
+step 3 RETURN Q: retorna de A.h, libera el monitor | ENTER P: entra a A.f | {"finished":false,"deadlock":false,"instant":3,"waiting":false} #145a63421115e407
+step 4 ENTER P: entra a B.g | {"finished":false,"deadlock":false,"instant":4,"waiting":false} #deee73e6978dc0e0
+step 5 TERMINATED Q: termina | {"finished":false,"deadlock":false,"instant":5,"waiting":false} #52b18095fcb293c2
+step 6 ERROR P: error de ejecución - P ya está dentro de A y no puede volver a llamarlo desde otro monitor | RELEASE P: libera A al terminar con error | RELEASE P: libera B al terminar con error | {"finished":true,"deadlock":false,"instant":6,"waiting":false} #e1c2617c59a0df7c
+state #7939861bc67f8c3b

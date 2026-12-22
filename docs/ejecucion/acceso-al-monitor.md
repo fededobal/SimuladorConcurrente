@@ -23,6 +23,11 @@ azar: la cola de entrada no respeta el orden de llegada, como indica la explicac
 de la cátedra. Un proceso que espera desde hace más tiempo no tiene prioridad sobre uno que
 acaba de llegar.
 
+El sorteo se puede reemplazar por una elección: desde la flecha junto a **Paso** se marca,
+mientras el monitor está ocupado, cuál de los procesos que compiten entra cuando se libere
+([Elegir quién entra al monitor](/operacion/paso-a-paso#elegir-quien-entra-al-monitor)).
+Sirve para armar a mano uno de los órdenes posibles; no cambia la regla de la cátedra.
+
 Para que los procesos pasen en orden de llegada, el orden tiene que programarse: una cola
 con los identificadores y una variable condición por proceso, por ejemplo.
 

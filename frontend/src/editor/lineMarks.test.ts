@@ -105,7 +105,7 @@ describe('gutterChipsOf', () => {
 function process(name: string, extra: Partial<ProcessView> = {}): ProcessView {
   return {
     id: 1, name, color: '#123456', state: 'READY', line: 7, blockReason: null, blockedOn: null,
-    location: null, holding: [], delayRemaining: null, advanced: false, advanceOrder: -1,
+    location: null, holding: [], delayRemaining: null, chosenToEnter: false, advanced: false, advanceOrder: -1,
     error: null, locals: [], ...extra,
   };
 }

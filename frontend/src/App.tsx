@@ -271,6 +271,7 @@ export function App() {
         onPause={sim.pause}
         onStep={sim.step}
         onPrepare={sim.prepare}
+        onChooseEntrant={sim.toggleChosenEntrant}
         onStop={sim.stop}
         onReplay={sim.replay}
         onSpeed={sim.setSpeed}

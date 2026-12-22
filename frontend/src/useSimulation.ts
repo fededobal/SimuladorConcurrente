@@ -194,6 +194,21 @@ export function useSimulation(code: string) {
     doStep(chosenProcessId);
   }, [compile, doStep]);
 
+  /**
+   * Marca o desmarca al proceso como el proximo en entrar al monitor por el que compite
+   * (ADR 0011). No avanza: la eleccion se aplica cuando el monitor se libere.
+   */
+  const toggleChosenEntrant = useCallback((processId: number) => {
+    if (!activaRef.current) return;
+    try {
+      const res = api.toggleChosenEntrant(processId);
+      setSnapshot((prev) => (prev ? reuseUnchanged(prev, res.snapshot) : res.snapshot));
+    } catch (e) {
+      const err = e as ApiRequestError;
+      setError({ message: err.message, line: err.line ?? null });
+    }
+  }, []);
+
   const play = useCallback(() => {
     if (needsCompile() && !compile()) return;
     setStat('running');
@@ -234,6 +249,6 @@ export function useSimulation(code: string) {
     snapshot, timeline, status, error, waiting, entries, seed, deadlock,
     speed, setSpeed, speeds: SPEEDS,
     policy, setPolicy,
-    play, pause, step, stop, replay, prepare,
+    play, pause, step, stop, replay, prepare, toggleChosenEntrant,
   };
 }
